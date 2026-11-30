@@ -131,3 +131,23 @@ def test_supervisor_plans_before_the_contract_step():
     assert out["plan"]["path"] in ("light", "full") and out["plan"]["reasons"]
     assert out["usage"]["llm_calls"] == 0 and out["usage"]["ms"] >= 0    # gold inputs: no LLM, no cost
     assert SimpleNamespace(**out).status in ("paused", "done")
+
+
+# ------------------------------------------------------------------ hosted secrets that arrive after startup
+def test_secret_arriving_after_import_is_picked_up(monkeypatch):
+    """Streamlit Cloud: the app started before SUPABASE_DB_URL was available -> require() finds it later."""
+    from ledgerguard import config
+    monkeypatch.setattr(config, "settings", config.Settings(), raising=True)
+    object.__setattr__(config.settings, "db_url", "")                 # what the app saw at startup
+    monkeypatch.setenv("SUPABASE_DB_URL", "postgresql://u:p@host:5432/postgres")
+    config.require("db_url")                                          # no RuntimeError any more
+    assert config.settings.db_url == "postgresql://u:p@host:5432/postgres"
+
+
+def test_truly_missing_secret_names_the_variable(monkeypatch):
+    from ledgerguard import config
+    monkeypatch.setattr(config, "settings", config.Settings(), raising=True)
+    object.__setattr__(config.settings, "db_url", "")
+    monkeypatch.delenv("SUPABASE_DB_URL", raising=False)
+    with pytest.raises(RuntimeError, match="SUPABASE_DB_URL"):
+        config.require("db_url")

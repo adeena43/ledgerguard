@@ -77,10 +77,53 @@ class Settings:
 settings = Settings()
 
 
+# Keys that may arrive AFTER this module was imported (hosted apps: Streamlit Community Cloud / Hugging Face deliver
+# secrets to the running process, sometimes after the first import). Empty ones are looked up again when needed.
+_SECRET_FIELDS = {"groq_api_key": "GROQ_API_KEY", "jina_api_key": "JINA_API_KEY", "db_url": "SUPABASE_DB_URL",
+                  "unstructured_api_key": "UNSTRUCTURED_API_KEY", "langsmith_api_key": "LANGSMITH_API_KEY",
+                  "a2a_token": "A2A_TOKEN"}
+
+
+def _lookup(name: str) -> str:
+    """Environment first, then Streamlit secrets (only if Streamlit is already running in this process)."""
+    v = os.getenv(name, "").strip()
+    if v:
+        return v
+    import sys
+    st = sys.modules.get("streamlit")
+    if st is not None:
+        try:
+            v = str(st.secrets.get(name, "") or "").strip()
+        except Exception:  # noqa: BLE001   no secrets file (local run)
+            v = ""
+        if v:
+            os.environ[name] = v          # LangChain / LangSmith read os.environ themselves
+    return v
+
+
+def refresh_from_env() -> list[str]:
+    """Fill settings that were empty at import time but are available now. Returns the fields filled."""
+    filled = []
+    for field, env in _SECRET_FIELDS.items():
+        if not getattr(settings, field):
+            v = _lookup(env)
+            if v:
+                object.__setattr__(settings, field, v)
+                filled.append(field)
+    if not settings.langsmith_tracing and _lookup("LANGSMITH_TRACING").lower() == "true":
+        object.__setattr__(settings, "langsmith_tracing", True)
+        filled.append("langsmith_tracing")
+    return filled
+
+
 def require(*names: str) -> None:
     """Fail fast with a readable message if a required setting is empty."""
+    if any(not getattr(settings, n) for n in names):
+        refresh_from_env()
     missing = [n for n in names if not getattr(settings, n)]
     if missing:
+        env = ", ".join(_SECRET_FIELDS.get(n, n.upper()) for n in missing)
         raise RuntimeError(
-            f"Missing settings: {', '.join(missing)}. Fill them in your .env file."
+            f"Missing settings: {', '.join(missing)}. Set {env} in your .env file (local) or in the app's Secrets "
+            "(hosted), then restart the app."
         )

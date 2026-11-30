@@ -9,6 +9,7 @@ from typing import Any
 
 import hmac
 import os
+import sys
 import time
 
 import streamlit as st
@@ -72,8 +73,10 @@ def render_actions(actions: list[dict]) -> None:
 def page(title: str, icon: str = "🛡️") -> None:
     st.set_page_config(page_title=f"LedgerGuard - {title}", page_icon=icon, layout="wide")
     apply_theme()
+    _secrets_to_env()                     # every run: hosted secrets can arrive after the first import
+    if "ledgerguard.config" in sys.modules:
+        sys.modules["ledgerguard.config"].refresh_from_env()
     _password_gate()
-    import sys
     if "ledgerguard.app_service" not in sys.modules:      # first page of a fresh app: imports take a few seconds
         from ui.feedback import busy
         with busy("Starting LedgerGuard (loading the agents) …"):

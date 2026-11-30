@@ -22,6 +22,10 @@ import streamlit as st
 
 # ------------------------------------------------------------------ error explanations
 _RULES: list[tuple[tuple[str, ...], str, str]] = [
+    (("missing settings",),
+     "A required key is not set",
+     "The message below names the missing key. Locally: add it to `.env`. Deployed app: add it to the app's "
+     "Secrets (Streamlit Cloud: My apps → ⋮ → Settings → Secrets), save, then **Reboot app**."),
     (("getaddrinfo", "could not translate host name", "network is unreachable", "name or service not known",
       "nodename nor servname"),
      "Can't reach the database (Supabase) - no internet or DNS problem",
