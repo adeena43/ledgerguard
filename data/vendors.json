@@ -1,0 +1,491 @@
+[
+  {
+    "vendor_id": "V001",
+    "name": "Apex Office Supplies Ltd",
+    "short": "APX",
+    "address": "14 Shahrah-e-Faisal, Karachi",
+    "email": "billing@apx-supplies.example",
+    "bank_history": [
+      {
+        "bank_name": "Habib Metro Bank",
+        "account_number": "PK27 AJHH 1923193498493097",
+        "valid_from": "2025-01-01",
+        "valid_to": null,
+        "recorded_at": "2025-01-03T10:00:00Z",
+        "source": "onboarding",
+        "verified": true
+      }
+    ],
+    "disputes": [],
+    "history_invoices": [
+      {
+        "invoice_number": "INV-APX-00001",
+        "invoice_date": "2025-11-13",
+        "total": 712.98,
+        "status": "cleared",
+        "bank_account": "PK27 AJHH 1923193498493097"
+      },
+      {
+        "invoice_number": "INV-APX-00002",
+        "invoice_date": "2025-12-16",
+        "total": 514.42,
+        "status": "cleared",
+        "bank_account": "PK27 AJHH 1923193498493097"
+      },
+      {
+        "invoice_number": "INV-APX-00003",
+        "invoice_date": "2026-01-15",
+        "total": 1187.1,
+        "status": "cleared",
+        "bank_account": "PK27 AJHH 1923193498493097"
+      }
+    ],
+    "contracts": [
+      {
+        "contract_id": "C-V001-2026",
+        "vendor_id": "V001",
+        "doc_type": "contract",
+        "parent_contract_id": null,
+        "title": "Supply Agreement between Kestrel Retail Group (Pvt) Ltd and Apex Office Supplies Ltd",
+        "effective_from": "2026-01-01",
+        "effective_to": "2026-12-31",
+        "prices": {
+          "PAP-A4": 24.0,
+          "TON-85A": 58.5,
+          "PEN-BLU": 9.75,
+          "FLD-LGL": 15.2,
+          "STP-STD": 3.4
+        },
+        "terms_days": 30,
+        "discount_threshold": 100,
+        "discount_pct": 5.0,
+        "file": "contracts/C-V001-2026.pdf"
+      },
+      {
+        "contract_id": "C-V001-2026-A1",
+        "vendor_id": "V001",
+        "doc_type": "amendment",
+        "parent_contract_id": "C-V001-2026",
+        "title": "Amendment No. 1 to C-V001-2026",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-31",
+        "prices": {
+          "TON-85A": 52.65,
+          "PEN-BLU": 10.34
+        },
+        "terms_days": null,
+        "file": "contracts/C-V001-2026-A1.pdf"
+      }
+    ]
+  },
+  {
+    "vendor_id": "V002",
+    "name": "Northwind Industrial Parts Co",
+    "short": "NWP",
+    "address": "88 Industrial Estate Road, Lahore",
+    "email": "billing@nwp-supplies.example",
+    "bank_history": [
+      {
+        "bank_name": "Askari United Bank",
+        "account_number": "PK93 WAUG 5908399012219020",
+        "valid_from": "2025-01-01",
+        "valid_to": null,
+        "recorded_at": "2025-01-03T10:00:00Z",
+        "source": "onboarding",
+        "verified": true
+      }
+    ],
+    "disputes": [
+      {
+        "invoice_number": "INV-NWP-00001",
+        "issue_type": "unit_price",
+        "outcome": "upheld",
+        "decided_at": "2025-12-02"
+      },
+      {
+        "invoice_number": "INV-NWP-00002",
+        "issue_type": "quantity",
+        "outcome": "upheld",
+        "decided_at": "2026-02-11"
+      }
+    ],
+    "history_invoices": [
+      {
+        "invoice_number": "INV-NWP-00001",
+        "invoice_date": "2025-11-11",
+        "total": 1193.59,
+        "status": "cleared",
+        "bank_account": "PK93 WAUG 5908399012219020"
+      },
+      {
+        "invoice_number": "INV-NWP-00002",
+        "invoice_date": "2025-12-19",
+        "total": 1401.49,
+        "status": "cleared",
+        "bank_account": "PK93 WAUG 5908399012219020"
+      },
+      {
+        "invoice_number": "INV-NWP-00003",
+        "invoice_date": "2026-01-14",
+        "total": 3131.71,
+        "status": "cleared",
+        "bank_account": "PK93 WAUG 5908399012219020"
+      }
+    ],
+    "contracts": [
+      {
+        "contract_id": "C-V002-2026",
+        "vendor_id": "V002",
+        "doc_type": "contract",
+        "parent_contract_id": null,
+        "title": "Supply Agreement between Kestrel Retail Group (Pvt) Ltd and Northwind Industrial Parts Co",
+        "effective_from": "2026-01-01",
+        "effective_to": "2026-12-31",
+        "prices": {
+          "BRG-6204": 3.85,
+          "BLT-M10": 0.42,
+          "NUT-M10": 0.11,
+          "SEL-35": 2.1,
+          "BLT-V45": 6.75
+        },
+        "terms_days": 30,
+        "discount_threshold": 200,
+        "discount_pct": 4.0,
+        "file": "contracts/C-V002-2026.pdf"
+      },
+      {
+        "contract_id": "C-V002-2026-A1",
+        "vendor_id": "V002",
+        "doc_type": "amendment",
+        "parent_contract_id": "C-V002-2026",
+        "title": "Amendment No. 1 to C-V002-2026",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-31",
+        "prices": {
+          "BRG-6204": 3.39,
+          "BLT-M10": 0.44
+        },
+        "terms_days": 45,
+        "file": "contracts/C-V002-2026-A1.pdf"
+      }
+    ]
+  },
+  {
+    "vendor_id": "V003",
+    "name": "Crescent Packaging Solutions",
+    "short": "CPS",
+    "address": "5 Port Qasim Road, Karachi",
+    "email": "billing@cps-supplies.example",
+    "bank_history": [
+      {
+        "bank_name": "Meezan Commercial Bank",
+        "account_number": "PK29 ZPLJ 9621808469069179",
+        "valid_from": "2025-01-01",
+        "valid_to": "2026-05-31",
+        "recorded_at": "2025-01-03T10:00:00Z",
+        "source": "onboarding",
+        "verified": true
+      },
+      {
+        "bank_name": "Allied Trust Bank",
+        "account_number": "PK55 DCND 4098079514682387",
+        "valid_from": "2026-06-01",
+        "valid_to": null,
+        "recorded_at": "2026-05-27T09:30:00Z",
+        "source": "verified_change",
+        "verified": true
+      }
+    ],
+    "disputes": [],
+    "history_invoices": [
+      {
+        "invoice_number": "INV-CPS-00001",
+        "invoice_date": "2025-11-14",
+        "total": 1352.28,
+        "status": "cleared",
+        "bank_account": "PK29 ZPLJ 9621808469069179"
+      },
+      {
+        "invoice_number": "INV-CPS-00002",
+        "invoice_date": "2025-12-10",
+        "total": 3027.03,
+        "status": "cleared",
+        "bank_account": "PK29 ZPLJ 9621808469069179"
+      },
+      {
+        "invoice_number": "INV-CPS-00003",
+        "invoice_date": "2026-01-22",
+        "total": 849.37,
+        "status": "cleared",
+        "bank_account": "PK29 ZPLJ 9621808469069179"
+      }
+    ],
+    "contracts": [
+      {
+        "contract_id": "C-V003-2026",
+        "vendor_id": "V003",
+        "doc_type": "contract",
+        "parent_contract_id": null,
+        "title": "Supply Agreement between Kestrel Retail Group (Pvt) Ltd and Crescent Packaging Solutions",
+        "effective_from": "2026-01-01",
+        "effective_to": "2026-12-31",
+        "prices": {
+          "BOX-S": 0.95,
+          "BOX-M": 1.45,
+          "BOX-L": 2.2,
+          "TAP-48": 1.8,
+          "WRP-500": 14.9
+        },
+        "terms_days": 45,
+        "discount_threshold": 150,
+        "discount_pct": 6.0,
+        "file": "contracts/C-V003-2026.pdf"
+      }
+    ]
+  },
+  {
+    "vendor_id": "V004",
+    "name": "Meridian Lab Equipment",
+    "short": "MLE",
+    "address": "21 Jail Road, Lahore",
+    "email": "billing@mle-supplies.example",
+    "bank_history": [
+      {
+        "bank_name": "Faysal National Bank",
+        "account_number": "PK89 CUKX 8761568052606767",
+        "valid_from": "2025-01-01",
+        "valid_to": null,
+        "recorded_at": "2025-01-03T10:00:00Z",
+        "source": "onboarding",
+        "verified": true
+      }
+    ],
+    "disputes": [
+      {
+        "invoice_number": "INV-MLE-00002",
+        "issue_type": "payment_terms",
+        "outcome": "rejected",
+        "decided_at": "2026-01-20"
+      }
+    ],
+    "history_invoices": [
+      {
+        "invoice_number": "INV-MLE-00001",
+        "invoice_date": "2025-11-10",
+        "total": 2478.47,
+        "status": "cleared",
+        "bank_account": "PK89 CUKX 8761568052606767"
+      },
+      {
+        "invoice_number": "INV-MLE-00002",
+        "invoice_date": "2025-12-11",
+        "total": 564.97,
+        "status": "cleared",
+        "bank_account": "PK89 CUKX 8761568052606767"
+      },
+      {
+        "invoice_number": "INV-MLE-00003",
+        "invoice_date": "2026-01-17",
+        "total": 3183.05,
+        "status": "cleared",
+        "bank_account": "PK89 CUKX 8761568052606767"
+      }
+    ],
+    "contracts": [
+      {
+        "contract_id": "C-V004-2026",
+        "vendor_id": "V004",
+        "doc_type": "contract",
+        "parent_contract_id": null,
+        "title": "Supply Agreement between Kestrel Retail Group (Pvt) Ltd and Meridian Lab Equipment",
+        "effective_from": "2026-01-01",
+        "effective_to": "2026-12-31",
+        "prices": {
+          "GLV-NIT-M": 7.4,
+          "TIP-200": 5.6,
+          "TUB-15": 11.25,
+          "SLD-STD": 6.3,
+          "ETH-1L": 4.95
+        },
+        "terms_days": 60,
+        "discount_threshold": 50,
+        "discount_pct": 5.0,
+        "file": "contracts/C-V004-2026.pdf"
+      },
+      {
+        "contract_id": "C-V004-2026-A1",
+        "vendor_id": "V004",
+        "doc_type": "amendment",
+        "parent_contract_id": "C-V004-2026",
+        "title": "Amendment No. 1 to C-V004-2026",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-31",
+        "prices": {
+          "GLV-NIT-M": 6.66,
+          "TIP-200": 6.05
+        },
+        "terms_days": null,
+        "file": "contracts/C-V004-2026-A1.pdf"
+      }
+    ]
+  },
+  {
+    "vendor_id": "V005",
+    "name": "Summit Electrical Traders",
+    "short": "SET",
+    "address": "3 Hall Road, Lahore",
+    "email": "billing@set-supplies.example",
+    "bank_history": [
+      {
+        "bank_name": "Habib Metro Bank",
+        "account_number": "PK68 HDNJ 8513000042575663",
+        "valid_from": "2025-01-01",
+        "valid_to": "2026-05-31",
+        "recorded_at": "2025-01-03T10:00:00Z",
+        "source": "onboarding",
+        "verified": true
+      },
+      {
+        "bank_name": "Allied Trust Bank",
+        "account_number": "PK95 FMMG 7321432797161605",
+        "valid_from": "2026-06-01",
+        "valid_to": null,
+        "recorded_at": "2026-05-27T09:30:00Z",
+        "source": "verified_change",
+        "verified": true
+      }
+    ],
+    "disputes": [],
+    "history_invoices": [
+      {
+        "invoice_number": "INV-SET-00001",
+        "invoice_date": "2025-11-06",
+        "total": 2592.87,
+        "status": "cleared",
+        "bank_account": "PK68 HDNJ 8513000042575663"
+      },
+      {
+        "invoice_number": "INV-SET-00002",
+        "invoice_date": "2025-12-12",
+        "total": 2322.9,
+        "status": "cleared",
+        "bank_account": "PK68 HDNJ 8513000042575663"
+      },
+      {
+        "invoice_number": "INV-SET-00003",
+        "invoice_date": "2026-01-17",
+        "total": 988.25,
+        "status": "cleared",
+        "bank_account": "PK68 HDNJ 8513000042575663"
+      }
+    ],
+    "contracts": [
+      {
+        "contract_id": "C-V005-2026",
+        "vendor_id": "V005",
+        "doc_type": "contract",
+        "parent_contract_id": null,
+        "title": "Supply Agreement between Kestrel Retail Group (Pvt) Ltd and Summit Electrical Traders",
+        "effective_from": "2026-01-01",
+        "effective_to": "2026-12-31",
+        "prices": {
+          "CBL-2.5": 41.0,
+          "MCB-16A": 4.3,
+          "SWT-1G": 1.15,
+          "LED-12W": 1.6,
+          "DB-8W": 22.5
+        },
+        "terms_days": 30,
+        "discount_threshold": 100,
+        "discount_pct": 3.0,
+        "file": "contracts/C-V005-2026.pdf"
+      },
+      {
+        "contract_id": "C-V005-2026-A1",
+        "vendor_id": "V005",
+        "doc_type": "amendment",
+        "parent_contract_id": "C-V005-2026",
+        "title": "Amendment No. 1 to C-V005-2026",
+        "effective_from": "2026-07-01",
+        "effective_to": "2026-12-31",
+        "prices": {
+          "CBL-2.5": 37.31,
+          "MCB-16A": 4.47
+        },
+        "terms_days": 45,
+        "file": "contracts/C-V005-2026-A1.pdf"
+      }
+    ]
+  },
+  {
+    "vendor_id": "V006",
+    "name": "Greenleaf Cleaning Supplies",
+    "short": "GCS",
+    "address": "40 University Road, Peshawar",
+    "email": "billing@gcs-supplies.example",
+    "bank_history": [
+      {
+        "bank_name": "Faysal National Bank",
+        "account_number": "PK38 JXZU 3920881349386543",
+        "valid_from": "2025-01-01",
+        "valid_to": null,
+        "recorded_at": "2025-01-03T10:00:00Z",
+        "source": "onboarding",
+        "verified": true
+      }
+    ],
+    "disputes": [
+      {
+        "invoice_number": "INV-GCS-00003",
+        "issue_type": "duplicate",
+        "outcome": "upheld",
+        "decided_at": "2026-03-05"
+      }
+    ],
+    "history_invoices": [
+      {
+        "invoice_number": "INV-GCS-00001",
+        "invoice_date": "2025-11-05",
+        "total": 1224.57,
+        "status": "cleared",
+        "bank_account": "PK38 JXZU 3920881349386543"
+      },
+      {
+        "invoice_number": "INV-GCS-00002",
+        "invoice_date": "2025-12-10",
+        "total": 3298.16,
+        "status": "cleared",
+        "bank_account": "PK38 JXZU 3920881349386543"
+      },
+      {
+        "invoice_number": "INV-GCS-00003",
+        "invoice_date": "2026-01-20",
+        "total": 1363.87,
+        "status": "cleared",
+        "bank_account": "PK38 JXZU 3920881349386543"
+      }
+    ],
+    "contracts": [
+      {
+        "contract_id": "C-V006-2026",
+        "vendor_id": "V006",
+        "doc_type": "contract",
+        "parent_contract_id": null,
+        "title": "Supply Agreement between Kestrel Retail Group (Pvt) Ltd and Greenleaf Cleaning Supplies",
+        "effective_from": "2026-01-01",
+        "effective_to": "2026-12-31",
+        "prices": {
+          "DET-5L": 6.8,
+          "SAN-500": 2.25,
+          "MOP-IND": 4.1,
+          "BAG-90L": 3.05,
+          "TWL-PPR": 7.9
+        },
+        "terms_days": 30,
+        "discount_threshold": 100,
+        "discount_pct": 5.0,
+        "file": "contracts/C-V006-2026.pdf"
+      }
+    ]
+  }
+]

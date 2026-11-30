@@ -1,0 +1,251 @@
+{
+  "set_id": "SET-0030",
+  "purchase_order": {
+    "po_number": {
+      "value": "PO-2026-0130",
+      "page": 1,
+      "quote": "PO Number: PO-2026-0130"
+    },
+    "po_date": {
+      "value": "2026-02-25",
+      "page": 1,
+      "quote": "PO Date: 2026-02-25"
+    },
+    "vendor_name": {
+      "value": "Apex Office Supplies Ltd",
+      "page": 1,
+      "quote": "Vendor: Apex Office Supplies Ltd (Vendor ID V001)"
+    },
+    "vendor_id": {
+      "value": "V001",
+      "page": 1,
+      "quote": "Vendor: Apex Office Supplies Ltd (Vendor ID V001)"
+    },
+    "contract_reference": {
+      "value": "C-V001-2026",
+      "page": 1,
+      "quote": "Contract Reference: C-V001-2026"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 30.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 30 as per contract C-V001-2026"
+    },
+    "total": {
+      "value": 3957.95,
+      "page": 1,
+      "quote": "PO Total (USD): 3,957.95"
+    },
+    "lines": [
+      {
+        "sku": "FLD-LGL",
+        "description": "Legal folders, pack of 100",
+        "quantity": 72,
+        "unit_price": 15.2,
+        "amount": 1094.4,
+        "page": 1,
+        "quote": "FLD-LGL    | Legal folders, pack of 100     |     72 |      15.20 |    1,094.40"
+      },
+      {
+        "sku": "STP-STD",
+        "description": "Staples, box of 5000",
+        "quantity": 137,
+        "unit_price": 3.4,
+        "amount": 465.8,
+        "page": 1,
+        "quote": "STP-STD    | Staples, box of 5000           |    137 |       3.40 |      465.80"
+      },
+      {
+        "sku": "PEN-BLU",
+        "description": "Blue ballpoint pens, pk 50",
+        "quantity": 49,
+        "unit_price": 9.75,
+        "amount": 477.75,
+        "page": 1,
+        "quote": "PEN-BLU    | Blue ballpoint pens, pk 50     |     49 |       9.75 |      477.75"
+      },
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box of 5 reams",
+        "quantity": 80,
+        "unit_price": 24.0,
+        "amount": 1920.0,
+        "page": 1,
+        "quote": "PAP-A4     | A4 paper, box of 5 reams       |     80 |      24.00 |    1,920.00"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "goods_receipt": {
+    "grn_number": {
+      "value": "GRN-2026-0130",
+      "page": 1,
+      "quote": "GRN Number: GRN-2026-0130"
+    },
+    "receipt_date": {
+      "value": "2026-02-28",
+      "page": 1,
+      "quote": "Receipt Date: 2026-02-28"
+    },
+    "po_reference": {
+      "value": "PO-2026-0130",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0130"
+    },
+    "supplier_name": {
+      "value": "Apex Office Supplies Ltd",
+      "page": 1,
+      "quote": "Supplier: Apex Office Supplies Ltd"
+    },
+    "lines": [
+      {
+        "sku": "FLD-LGL",
+        "quantity_ordered": 72,
+        "quantity_received": 72,
+        "condition": "Good",
+        "page": 1,
+        "quote": "FLD-LGL    | Legal folders, pack of 100     |       72 |       72 | Good"
+      },
+      {
+        "sku": "STP-STD",
+        "quantity_ordered": 137,
+        "quantity_received": 137,
+        "condition": "Good",
+        "page": 1,
+        "quote": "STP-STD    | Staples, box of 5000           |      137 |      137 | Good"
+      },
+      {
+        "sku": "PEN-BLU",
+        "quantity_ordered": 49,
+        "quantity_received": 49,
+        "condition": "Good",
+        "page": 1,
+        "quote": "PEN-BLU    | Blue ballpoint pens, pk 50     |       49 |       49 | Good"
+      },
+      {
+        "sku": "PAP-A4",
+        "quantity_ordered": 80,
+        "quantity_received": 80,
+        "condition": "Good",
+        "page": 1,
+        "quote": "PAP-A4     | A4 paper, box of 5 reams       |       80 |       80 | Good"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "invoice": {
+    "invoice_number": {
+      "value": "INV-APX-00130",
+      "page": 1,
+      "quote": "Invoice Number: INV-APX-00130"
+    },
+    "invoice_date": {
+      "value": "2026-03-01",
+      "page": 1,
+      "quote": "Invoice Date: 2026-03-01"
+    },
+    "po_reference": {
+      "value": "PO-2026-0130",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0130"
+    },
+    "vendor_name": {
+      "value": "Apex Offlce Supplies Ltd",
+      "page": 1,
+      "quote": "INVOICE"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 90.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 90 (due 2026-05-30)"
+    },
+    "due_date": {
+      "value": "2026-05-30",
+      "page": 1,
+      "quote": "Payment Terms: Net 90 (due 2026-05-30)"
+    },
+    "bank_name": {
+      "value": "Allied Trust Bank",
+      "page": 1,
+      "quote": "Remit to: Allied Trust Bank, Account PK49 MZRJ 3076501803269577"
+    },
+    "bank_account": {
+      "value": "PK49 MZRJ 3076501803269577",
+      "page": 1,
+      "quote": "Remit to: Allied Trust Bank, Account PK49 MZRJ 3076501803269577"
+    },
+    "total": {
+      "value": 3934.66,
+      "page": 1,
+      "quote": "Total Amount Due (USD): 3,934.66"
+    },
+    "lines": [
+      {
+        "sku": "FLD-LGL",
+        "description": "Legal folders, pack of 100",
+        "quantity": 72,
+        "unit_price": 15.2,
+        "discount_pct": 0.0,
+        "line_total": 1094.4,
+        "page": 1,
+        "quote": "FLD-LGL    | Legal folders, pack of 100   |    72 |      15.20 |   0.0 |   1,094.40"
+      },
+      {
+        "sku": "STP-STD",
+        "description": "Staples, box of 5000",
+        "quantity": 137,
+        "unit_price": 3.4,
+        "discount_pct": 5.0,
+        "line_total": 442.51,
+        "page": 1,
+        "quote": "STP-STD    | Staples, box of 5000         |   137 |       3.40 |   5.0 |     442.51"
+      },
+      {
+        "sku": "PEN-BLU",
+        "description": "Blue ballpoint pens, pk 50",
+        "quantity": 49,
+        "unit_price": 9.75,
+        "discount_pct": 0.0,
+        "line_total": 477.75,
+        "page": 1,
+        "quote": "PEN-BLU    | Blue ballpoint pens, pk 50   |    49 |       9.75 |   0.0 |     477.75"
+      },
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box of 5 reams",
+        "quantity": 80,
+        "unit_price": 24.0,
+        "discount_pct": 0.0,
+        "line_total": 1920.0,
+        "page": 1,
+        "quote": "PAP-A4     | A4 paper, box of 5 reams     |    80 |      24.00 |   0.0 |   1,920.00"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "citation_check": {
+    "checked": 34,
+    "valid": 33,
+    "invalid": [
+      {
+        "doc": "invoice",
+        "field": "vendor_name",
+        "page": 1,
+        "quote": "INVOICE",
+        "error": "value(s) ['Apex Offlce Supplies Ltd'] not in quote"
+      }
+    ]
+  },
+  "injection_hits": [],
+  "latency_ms": 4328
+}

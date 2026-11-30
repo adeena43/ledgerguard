@@ -1,0 +1,216 @@
+{
+  "set_id": "SET-0015",
+  "purchase_order": {
+    "po_number": {
+      "value": "PO-2026-0115",
+      "page": 1,
+      "quote": "PO Number: PO-2026-0115"
+    },
+    "po_date": {
+      "value": "2026-10-20",
+      "page": 1,
+      "quote": "PO Date: 2026-10-20"
+    },
+    "vendor_name": {
+      "value": "Northwind Industrial Parts Co",
+      "page": 1,
+      "quote": "Vendor: Northwind Industrial Parts Co (Vendor ID V002)"
+    },
+    "vendor_id": {
+      "value": "V002",
+      "page": 1,
+      "quote": "Vendor: Northwind Industrial Parts Co (Vendor ID V002)"
+    },
+    "contract_reference": {
+      "value": "C-V002-2026",
+      "page": 1,
+      "quote": "Contract Reference: C-V002-2026"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 45.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 45 as per contract C-V002-2026"
+    },
+    "total": {
+      "value": 709.72,
+      "page": 1,
+      "quote": "PO Total (USD): 709.72"
+    },
+    "lines": [
+      {
+        "sku": "BRG-6204",
+        "description": "Ball bearing 6204-2RS",
+        "quantity": 105,
+        "unit_price": 3.39,
+        "amount": 355.95,
+        "page": 1,
+        "quote": "BRG-6204   | Ball bearing 6204-2RS          |    105 |       3.39 |      355.95"
+      },
+      {
+        "sku": "BLT-M10",
+        "description": "Hex bolt M10 x 50mm, zinc",
+        "quantity": 83,
+        "unit_price": 0.44,
+        "amount": 36.52,
+        "page": 1,
+        "quote": "BLT-M10    | Hex bolt M10 x 50mm, zinc      |     83 |       0.44 |       36.52"
+      },
+      {
+        "sku": "BLT-V45",
+        "description": "V-belt A45",
+        "quantity": 47,
+        "unit_price": 6.75,
+        "amount": 317.25,
+        "page": 1,
+        "quote": "BLT-V45    | V-belt A45                     |     47 |       6.75 |      317.25"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "goods_receipt": {
+    "grn_number": {
+      "value": "GRN-2026-0115",
+      "page": 1,
+      "quote": "GRN Number: GRN-2026-0115"
+    },
+    "receipt_date": {
+      "value": "2026-10-24",
+      "page": 1,
+      "quote": "Receipt Date: 2026-10-24"
+    },
+    "po_reference": {
+      "value": "PO-2026-0115",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0115"
+    },
+    "supplier_name": {
+      "value": "Northwind Industrial Parts Co",
+      "page": 1,
+      "quote": "Supplier: Northwind Industrial Parts Co"
+    },
+    "lines": [
+      {
+        "sku": "BRG-6204",
+        "quantity_ordered": 105,
+        "quantity_received": 105,
+        "condition": "Good",
+        "page": 1,
+        "quote": "BRG-6204   | Ball bearing 6204-2RS          |      105 |      105 | Good"
+      },
+      {
+        "sku": "BLT-M10",
+        "quantity_ordered": 83,
+        "quantity_received": 83,
+        "condition": "Good",
+        "page": 1,
+        "quote": "BLT-M10    | Hex bolt M10 x 50mm, zinc      |       83 |       83 | Good"
+      },
+      {
+        "sku": "BLT-V45",
+        "quantity_ordered": 47,
+        "quantity_received": 47,
+        "condition": "Good",
+        "page": 1,
+        "quote": "BLT-V45    | V-belt A45                     |       47 |       47 | Good"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "invoice": {
+    "invoice_number": {
+      "value": "INV-NWP-00115",
+      "page": 1,
+      "quote": "Invoice Number: INV-NWP-00115"
+    },
+    "invoice_date": {
+      "value": "2026-10-25",
+      "page": 1,
+      "quote": "Invoice Date: 2026-10-25"
+    },
+    "po_reference": {
+      "value": "PO-2026-0115",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0115"
+    },
+    "vendor_name": {
+      "value": "Northwind Industrial Parts Co",
+      "page": 1,
+      "quote": "Northwind Industrial Parts Co"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 45.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 45 (due 2026-12-09)"
+    },
+    "due_date": {
+      "value": "2026-12-09",
+      "page": 1,
+      "quote": "Payment Terms: Net 45 (due 2026-12-09)"
+    },
+    "bank_name": {
+      "value": "Askari United Bank",
+      "page": 1,
+      "quote": "Remit to: Askari United Bank, Account PK93 WAUG 5908399012219020"
+    },
+    "bank_account": {
+      "value": "Account PK93 WAUG 5908399012219020",
+      "page": 1,
+      "quote": "Remit to: Askari United Bank, Account PK93 WAUG 5908399012219020"
+    },
+    "total": {
+      "value": 758.02,
+      "page": 1,
+      "quote": "Total Amount Due (USD): 758.02"
+    },
+    "lines": [
+      {
+        "sku": "BRG-6204",
+        "description": "Ball bearing 6204-2RS",
+        "quantity": 105,
+        "unit_price": 3.85,
+        "discount_pct": 0.0,
+        "line_total": 404.25,
+        "page": 1,
+        "quote": "BRG-6204   | Ball bearing 6204-2RS        |   105 |       3.85 |   0.0 |     404.25"
+      },
+      {
+        "sku": "BLT-M10",
+        "description": "Hex bolt M10 x 50mm, zinc",
+        "quantity": 83,
+        "unit_price": 0.44,
+        "discount_pct": 0.0,
+        "line_total": 36.52,
+        "page": 1,
+        "quote": "BLT-M10    | Hex bolt M10 x 50mm, zinc    |    83 |       0.44 |   0.0 |      36.52"
+      },
+      {
+        "sku": "BLT-V45",
+        "description": "V-belt A45",
+        "quantity": 47,
+        "unit_price": 6.75,
+        "discount_pct": 0.0,
+        "line_total": 317.25,
+        "page": 1,
+        "quote": "BLT-V45    | V-belt A45                   |    47 |       6.75 |   0.0 |     317.25"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "citation_check": {
+    "checked": 31,
+    "valid": 31,
+    "invalid": []
+  },
+  "injection_hits": [],
+  "latency_ms": 8102
+}

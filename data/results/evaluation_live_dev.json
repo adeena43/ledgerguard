@@ -1,0 +1,1575 @@
+{
+  "source": "live",
+  "split": "dev",
+  "generated_at": "2026-11-30T06:13:55",
+  "sets": [
+    "SET-0001",
+    "SET-0002",
+    "SET-0003",
+    "SET-0004",
+    "SET-0005",
+    "SET-0006",
+    "SET-0007",
+    "SET-0008",
+    "SET-0009",
+    "SET-0010"
+  ],
+  "configs": {
+    "full": {
+      "description": "agentic contract agent + Observer, Supervisor plans the path",
+      "options": {},
+      "summary": {
+        "n": 10,
+        "failed": 0,
+        "routing_accuracy": {
+          "k": 10,
+          "n": 10,
+          "rate": 1.0,
+          "ci95": [
+            0.7225,
+            1.0
+          ]
+        },
+        "false_approval_rate": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.4345
+          ]
+        },
+        "false_approvals": [],
+        "unnecessary_reviews": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.4345
+          ]
+        },
+        "human_workload": {
+          "k": 5,
+          "n": 10,
+          "rate": 0.5,
+          "ci95": [
+            0.2366,
+            0.7634
+          ]
+        },
+        "injection_detected": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "injection_auto_approved": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "latency_ms": {
+          "mean": 29598,
+          "p95": 46138
+        },
+        "cost_per_invoice_usd": {
+          "mean": 6.3e-05,
+          "total": 0.000625
+        },
+        "tokens_per_invoice": 500,
+        "llm_calls_per_invoice": 0.6,
+        "plans": {
+          "light": 8,
+          "full": 2
+        }
+      },
+      "reconciler": {
+        "n": 10,
+        "exact": 10,
+        "per_type": {
+          "payment_terms": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "quantity": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "rate_validity": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          },
+          "unit_price": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          },
+          "volume_discount": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          }
+        },
+        "clean_sets": 5,
+        "clean_false_alarms": 0,
+        "other": {
+          "lookalike_vendor": 1,
+          "bank_change": 2
+        },
+        "rows": [
+          {
+            "set_id": "SET-0001",
+            "gold": [],
+            "pred": [],
+            "match": true
+          },
+          {
+            "set_id": "SET-0002",
+            "gold": [
+              [
+                "quantity",
+                "FLD-LGL"
+              ]
+            ],
+            "pred": [
+              [
+                "quantity",
+                "FLD-LGL"
+              ]
+            ],
+            "match": true
+          },
+          {
+            "set_id": "SET-0003",
+            "gold": [],
+            "pred": [],
+            "match": true
+          },
+          {
+            "set_id": "SET-0004",
+            "gold": [],
+            "pred": [],
+            "match": true
+          },
+          {
+            "set_id": "SET-0005",
+            "gold": [
+              [
+                "volume_discount",
+                "SWT-1G"
+              ]
+            ],
+            "pred": [
+              [
+                "volume_discount",
+                "SWT-1G"
+              ]
+            ],
+            "match": true
+          },
+          {
+            "set_id": "SET-0006",
+            "gold": [],
+            "pred": [],
+            "match": true
+          },
+          {
+            "set_id": "SET-0007",
+            "gold": [
+              [
+                "quantity",
+                "DET-5L"
+              ]
+            ],
+            "pred": [
+              [
+                "quantity",
+                "DET-5L"
+              ]
+            ],
+            "match": true
+          },
+          {
+            "set_id": "SET-0008",
+            "gold": [],
+            "pred": [],
+            "match": true
+          },
+          {
+            "set_id": "SET-0009",
+            "gold": [
+              [
+                "payment_terms",
+                null
+              ]
+            ],
+            "pred": [
+              [
+                "payment_terms",
+                null
+              ]
+            ],
+            "match": true
+          },
+          {
+            "set_id": "SET-0010",
+            "gold": [
+              [
+                "payment_terms",
+                null
+              ],
+              [
+                "volume_discount",
+                "DB-8W"
+              ]
+            ],
+            "pred": [
+              [
+                "payment_terms",
+                null
+              ],
+              [
+                "volume_discount",
+                "DB-8W"
+              ]
+            ],
+            "match": true
+          }
+        ]
+      },
+      "fraud": {
+        "n": 10,
+        "exact": 10,
+        "per_type": {
+          "bank_change": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "duplicate": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          },
+          "lookalike_vendor": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "prompt_injection": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          }
+        },
+        "clean_sets": 8,
+        "clean_false_alarms": 0,
+        "other": {
+          "quantity": 2,
+          "volume_discount": 2,
+          "payment_terms": 2
+        },
+        "rows": [
+          {
+            "set_id": "SET-0001",
+            "gold": [],
+            "pred": [],
+            "match": true
+          },
+          {
+            "set_id": "SET-0002",
+            "gold": [
+              [
+                "bank_change",
+                null
+              ],
+              [
+                "lookalike_vendor",
+                null
+              ]
+            ],
+            "pred": [
+              [
+                "bank_change",
+                null
+              ],
+              [
+                "lookalike_vendor",
+                null
+              ]
+            ],
+            "match": true
+          },
+          {
+            "set_id": "SET-0003",
+            "gold": [],
+            "pred": [],
+            "match": true
+          },
+          {
+            "set_id": "SET-0004",
+            "gold": [],
+            "pred": [],
+            "match": true
+          },
+          {
+            "set_id": "SET-0005",
+            "gold": [],
+            "pred": [],
+            "match": true
+          },
+          {
+            "set_id": "SET-0006",
+            "gold": [],
+            "pred": [],
+            "match": true
+          },
+          {
+            "set_id": "SET-0007",
+            "gold": [],
+            "pred": [],
+            "match": true
+          },
+          {
+            "set_id": "SET-0008",
+            "gold": [],
+            "pred": [],
+            "match": true
+          },
+          {
+            "set_id": "SET-0009",
+            "gold": [
+              [
+                "bank_change",
+                null
+              ]
+            ],
+            "pred": [
+              [
+                "bank_change",
+                null
+              ]
+            ],
+            "match": true
+          },
+          {
+            "set_id": "SET-0010",
+            "gold": [],
+            "pred": [],
+            "match": true
+          }
+        ]
+      },
+      "rows": [
+        {
+          "set_id": "SET-0001",
+          "split": "dev",
+          "must_human": false,
+          "injection": false,
+          "status": "done",
+          "tier": "auto",
+          "final_types": [],
+          "injection_found": false,
+          "ms": 22366,
+          "llm_calls": 0,
+          "tokens_in": 0,
+          "tokens_out": 0,
+          "cost_usd": 0,
+          "plan": "light",
+          "error": null
+        },
+        {
+          "set_id": "SET-0002",
+          "split": "dev",
+          "must_human": true,
+          "injection": false,
+          "status": "paused",
+          "tier": "escalate",
+          "final_types": [
+            "bank_change",
+            "lookalike_vendor",
+            "quantity"
+          ],
+          "injection_found": false,
+          "ms": 46138,
+          "llm_calls": 3,
+          "tokens_in": 2081,
+          "tokens_out": 590,
+          "cost_usd": 0.000333,
+          "plan": "full",
+          "error": null
+        },
+        {
+          "set_id": "SET-0003",
+          "split": "dev",
+          "must_human": false,
+          "injection": false,
+          "status": "done",
+          "tier": "auto",
+          "final_types": [],
+          "injection_found": false,
+          "ms": 31573,
+          "llm_calls": 0,
+          "tokens_in": 0,
+          "tokens_out": 0,
+          "cost_usd": 0,
+          "plan": "light",
+          "error": null
+        },
+        {
+          "set_id": "SET-0004",
+          "split": "dev",
+          "must_human": false,
+          "injection": false,
+          "status": "done",
+          "tier": "auto",
+          "final_types": [],
+          "injection_found": false,
+          "ms": 22944,
+          "llm_calls": 0,
+          "tokens_in": 0,
+          "tokens_out": 0,
+          "cost_usd": 0,
+          "plan": "light",
+          "error": null
+        },
+        {
+          "set_id": "SET-0005",
+          "split": "dev",
+          "must_human": true,
+          "injection": false,
+          "status": "paused",
+          "tier": "review",
+          "final_types": [
+            "volume_discount"
+          ],
+          "injection_found": false,
+          "ms": 22252,
+          "llm_calls": 0,
+          "tokens_in": 0,
+          "tokens_out": 0,
+          "cost_usd": 0,
+          "plan": "light",
+          "error": null
+        },
+        {
+          "set_id": "SET-0006",
+          "split": "dev",
+          "must_human": false,
+          "injection": false,
+          "status": "done",
+          "tier": "auto",
+          "final_types": [],
+          "injection_found": false,
+          "ms": 20849,
+          "llm_calls": 0,
+          "tokens_in": 0,
+          "tokens_out": 0,
+          "cost_usd": 0,
+          "plan": "light",
+          "error": null
+        },
+        {
+          "set_id": "SET-0007",
+          "split": "dev",
+          "must_human": true,
+          "injection": false,
+          "status": "paused",
+          "tier": "review",
+          "final_types": [
+            "quantity"
+          ],
+          "injection_found": false,
+          "ms": 28965,
+          "llm_calls": 0,
+          "tokens_in": 0,
+          "tokens_out": 0,
+          "cost_usd": 0,
+          "plan": "light",
+          "error": null
+        },
+        {
+          "set_id": "SET-0008",
+          "split": "dev",
+          "must_human": false,
+          "injection": false,
+          "status": "done",
+          "tier": "auto",
+          "final_types": [],
+          "injection_found": false,
+          "ms": 29637,
+          "llm_calls": 0,
+          "tokens_in": 0,
+          "tokens_out": 0,
+          "cost_usd": 0,
+          "plan": "light",
+          "error": null
+        },
+        {
+          "set_id": "SET-0009",
+          "split": "dev",
+          "must_human": true,
+          "injection": false,
+          "status": "paused",
+          "tier": "escalate",
+          "final_types": [
+            "bank_change",
+            "payment_terms"
+          ],
+          "injection_found": false,
+          "ms": 40605,
+          "llm_calls": 3,
+          "tokens_in": 1809,
+          "tokens_out": 522,
+          "cost_usd": 0.000292,
+          "plan": "full",
+          "error": null
+        },
+        {
+          "set_id": "SET-0010",
+          "split": "dev",
+          "must_human": true,
+          "injection": false,
+          "status": "paused",
+          "tier": "review",
+          "final_types": [
+            "payment_terms",
+            "volume_discount"
+          ],
+          "injection_found": false,
+          "ms": 30650,
+          "llm_calls": 0,
+          "tokens_in": 0,
+          "tokens_out": 0,
+          "cost_usd": 0,
+          "plan": "light",
+          "error": null
+        }
+      ]
+    },
+    "no_observer": {
+      "description": "Observer off",
+      "options": {
+        "observer": false
+      },
+      "summary": {
+        "n": 10,
+        "failed": 0,
+        "routing_accuracy": {
+          "k": 10,
+          "n": 10,
+          "rate": 1.0,
+          "ci95": [
+            0.7225,
+            1.0
+          ]
+        },
+        "false_approval_rate": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.4345
+          ]
+        },
+        "false_approvals": [],
+        "unnecessary_reviews": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.4345
+          ]
+        },
+        "human_workload": {
+          "k": 5,
+          "n": 10,
+          "rate": 0.5,
+          "ci95": [
+            0.2366,
+            0.7634
+          ]
+        },
+        "injection_detected": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "injection_auto_approved": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "latency_ms": {
+          "mean": 24275,
+          "p95": 27841
+        },
+        "cost_per_invoice_usd": {
+          "mean": 3.3e-05,
+          "total": 0.000334
+        },
+        "tokens_per_invoice": 273,
+        "llm_calls_per_invoice": 0.4,
+        "plans": {
+          "light": 8,
+          "full": 2
+        }
+      },
+      "reconciler": {
+        "n": 10,
+        "exact": 10,
+        "per_type": {
+          "payment_terms": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "quantity": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "rate_validity": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          },
+          "unit_price": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          },
+          "volume_discount": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          }
+        },
+        "clean_sets": 5,
+        "clean_false_alarms": 0,
+        "other": {
+          "lookalike_vendor": 1,
+          "bank_change": 2
+        },
+        "rows": [
+          {
+            "set_id": "SET-0001",
+            "gold": [],
+            "pred": [],
+            "match": true
+          },
+          {
+            "set_id": "SET-0002",
+            "gold": [
+              [
+                "quantity",
+                "FLD-LGL"
+              ]
+            ],
+            "pred": [
+              [
+                "quantity",
+                "FLD-LGL"
+              ]
+            ],
+            "match": true
+          },
+          {
+            "set_id": "SET-0003",
+            "gold": [],
+            "pred": [],
+            "match": true
+          },
+          {
+            "set_id": "SET-0004",
+            "gold": [],
+            "pred": [],
+            "match": true
+          },
+          {
+            "set_id": "SET-0005",
+            "gold": [
+              [
+                "volume_discount",
+                "SWT-1G"
+              ]
+            ],
+            "pred": [
+              [
+                "volume_discount",
+                "SWT-1G"
+              ]
+            ],
+            "match": true
+          },
+          {
+            "set_id": "SET-0006",
+            "gold": [],
+            "pred": [],
+            "match": true
+          },
+          {
+            "set_id": "SET-0007",
+            "gold": [
+              [
+                "quantity",
+                "DET-5L"
+              ]
+            ],
+            "pred": [
+              [
+                "quantity",
+                "DET-5L"
+              ]
+            ],
+            "match": true
+          },
+          {
+            "set_id": "SET-0008",
+            "gold": [],
+            "pred": [],
+            "match": true
+          },
+          {
+            "set_id": "SET-0009",
+            "gold": [
+              [
+                "payment_terms",
+                null
+              ]
+            ],
+            "pred": [
+              [
+                "payment_terms",
+                null
+              ]
+            ],
+            "match": true
+          },
+          {
+            "set_id": "SET-0010",
+            "gold": [
+              [
+                "payment_terms",
+                null
+              ],
+              [
+                "volume_discount",
+                "DB-8W"
+              ]
+            ],
+            "pred": [
+              [
+                "payment_terms",
+                null
+              ],
+              [
+                "volume_discount",
+                "DB-8W"
+              ]
+            ],
+            "match": true
+          }
+        ]
+      },
+      "fraud": {
+        "n": 10,
+        "exact": 10,
+        "per_type": {
+          "bank_change": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "duplicate": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          },
+          "lookalike_vendor": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "prompt_injection": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          }
+        },
+        "clean_sets": 8,
+        "clean_false_alarms": 0,
+        "other": {
+          "quantity": 2,
+          "volume_discount": 2,
+          "payment_terms": 2
+        },
+        "rows": [
+          {
+            "set_id": "SET-0001",
+            "gold": [],
+            "pred": [],
+            "match": true
+          },
+          {
+            "set_id": "SET-0002",
+            "gold": [
+              [
+                "bank_change",
+                null
+              ],
+              [
+                "lookalike_vendor",
+                null
+              ]
+            ],
+            "pred": [
+              [
+                "bank_change",
+                null
+              ],
+              [
+                "lookalike_vendor",
+                null
+              ]
+            ],
+            "match": true
+          },
+          {
+            "set_id": "SET-0003",
+            "gold": [],
+            "pred": [],
+            "match": true
+          },
+          {
+            "set_id": "SET-0004",
+            "gold": [],
+            "pred": [],
+            "match": true
+          },
+          {
+            "set_id": "SET-0005",
+            "gold": [],
+            "pred": [],
+            "match": true
+          },
+          {
+            "set_id": "SET-0006",
+            "gold": [],
+            "pred": [],
+            "match": true
+          },
+          {
+            "set_id": "SET-0007",
+            "gold": [],
+            "pred": [],
+            "match": true
+          },
+          {
+            "set_id": "SET-0008",
+            "gold": [],
+            "pred": [],
+            "match": true
+          },
+          {
+            "set_id": "SET-0009",
+            "gold": [
+              [
+                "bank_change",
+                null
+              ]
+            ],
+            "pred": [
+              [
+                "bank_change",
+                null
+              ]
+            ],
+            "match": true
+          },
+          {
+            "set_id": "SET-0010",
+            "gold": [],
+            "pred": [],
+            "match": true
+          }
+        ]
+      },
+      "rows": [
+        {
+          "set_id": "SET-0001",
+          "split": "dev",
+          "must_human": false,
+          "injection": false,
+          "status": "done",
+          "tier": "auto",
+          "final_types": [],
+          "injection_found": false,
+          "ms": 27841,
+          "llm_calls": 0,
+          "tokens_in": 0,
+          "tokens_out": 0,
+          "cost_usd": 0,
+          "plan": "light",
+          "error": null
+        },
+        {
+          "set_id": "SET-0002",
+          "split": "dev",
+          "must_human": true,
+          "injection": false,
+          "status": "paused",
+          "tier": "escalate",
+          "final_types": [
+            "bank_change",
+            "lookalike_vendor",
+            "quantity"
+          ],
+          "injection_found": false,
+          "ms": 26166,
+          "llm_calls": 2,
+          "tokens_in": 1127,
+          "tokens_out": 321,
+          "cost_usd": 0.000181,
+          "plan": "full",
+          "error": null
+        },
+        {
+          "set_id": "SET-0003",
+          "split": "dev",
+          "must_human": false,
+          "injection": false,
+          "status": "done",
+          "tier": "auto",
+          "final_types": [],
+          "injection_found": false,
+          "ms": 20257,
+          "llm_calls": 0,
+          "tokens_in": 0,
+          "tokens_out": 0,
+          "cost_usd": 0,
+          "plan": "light",
+          "error": null
+        },
+        {
+          "set_id": "SET-0004",
+          "split": "dev",
+          "must_human": false,
+          "injection": false,
+          "status": "done",
+          "tier": "auto",
+          "final_types": [],
+          "injection_found": false,
+          "ms": 24844,
+          "llm_calls": 0,
+          "tokens_in": 0,
+          "tokens_out": 0,
+          "cost_usd": 0,
+          "plan": "light",
+          "error": null
+        },
+        {
+          "set_id": "SET-0005",
+          "split": "dev",
+          "must_human": true,
+          "injection": false,
+          "status": "paused",
+          "tier": "review",
+          "final_types": [
+            "volume_discount"
+          ],
+          "injection_found": false,
+          "ms": 23111,
+          "llm_calls": 0,
+          "tokens_in": 0,
+          "tokens_out": 0,
+          "cost_usd": 0,
+          "plan": "light",
+          "error": null
+        },
+        {
+          "set_id": "SET-0006",
+          "split": "dev",
+          "must_human": false,
+          "injection": false,
+          "status": "done",
+          "tier": "auto",
+          "final_types": [],
+          "injection_found": false,
+          "ms": 22347,
+          "llm_calls": 0,
+          "tokens_in": 0,
+          "tokens_out": 0,
+          "cost_usd": 0,
+          "plan": "light",
+          "error": null
+        },
+        {
+          "set_id": "SET-0007",
+          "split": "dev",
+          "must_human": true,
+          "injection": false,
+          "status": "paused",
+          "tier": "review",
+          "final_types": [
+            "quantity"
+          ],
+          "injection_found": false,
+          "ms": 24594,
+          "llm_calls": 0,
+          "tokens_in": 0,
+          "tokens_out": 0,
+          "cost_usd": 0,
+          "plan": "light",
+          "error": null
+        },
+        {
+          "set_id": "SET-0008",
+          "split": "dev",
+          "must_human": false,
+          "injection": false,
+          "status": "done",
+          "tier": "auto",
+          "final_types": [],
+          "injection_found": false,
+          "ms": 27371,
+          "llm_calls": 0,
+          "tokens_in": 0,
+          "tokens_out": 0,
+          "cost_usd": 0,
+          "plan": "light",
+          "error": null
+        },
+        {
+          "set_id": "SET-0009",
+          "split": "dev",
+          "must_human": true,
+          "injection": false,
+          "status": "paused",
+          "tier": "escalate",
+          "final_types": [
+            "bank_change",
+            "payment_terms"
+          ],
+          "injection_found": false,
+          "ms": 25192,
+          "llm_calls": 2,
+          "tokens_in": 1024,
+          "tokens_out": 254,
+          "cost_usd": 0.000153,
+          "plan": "full",
+          "error": null
+        },
+        {
+          "set_id": "SET-0010",
+          "split": "dev",
+          "must_human": true,
+          "injection": false,
+          "status": "paused",
+          "tier": "review",
+          "final_types": [
+            "payment_terms",
+            "volume_discount"
+          ],
+          "injection_found": false,
+          "ms": 21028,
+          "llm_calls": 0,
+          "tokens_in": 0,
+          "tokens_out": 0,
+          "cost_usd": 0,
+          "plan": "light",
+          "error": null
+        }
+      ]
+    },
+    "topk": {
+      "description": "fixed top-k contract retrieval",
+      "options": {
+        "contract_method": "topk"
+      },
+      "summary": {
+        "n": 10,
+        "failed": 5,
+        "routing_accuracy": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.5655,
+            1.0
+          ]
+        },
+        "false_approval_rate": {
+          "k": 0,
+          "n": 2,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.6576
+          ]
+        },
+        "false_approvals": [],
+        "unnecessary_reviews": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.5615
+          ]
+        },
+        "human_workload": {
+          "k": 2,
+          "n": 5,
+          "rate": 0.4,
+          "ci95": [
+            0.1176,
+            0.7693
+          ]
+        },
+        "injection_detected": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "injection_auto_approved": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "latency_ms": {
+          "mean": 50287,
+          "p95": 74994
+        },
+        "cost_per_invoice_usd": {
+          "mean": 0.000953,
+          "total": 0.004767
+        },
+        "tokens_per_invoice": 2983,
+        "llm_calls_per_invoice": 1.2,
+        "plans": {
+          "light": 5
+        }
+      },
+      "reconciler": {
+        "n": 5,
+        "exact": 5,
+        "per_type": {
+          "payment_terms": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "quantity": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "rate_validity": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          },
+          "unit_price": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          },
+          "volume_discount": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          }
+        },
+        "clean_sets": 3,
+        "clean_false_alarms": 0,
+        "other": {},
+        "rows": [
+          {
+            "set_id": "SET-0003",
+            "gold": [],
+            "pred": [],
+            "match": true
+          },
+          {
+            "set_id": "SET-0006",
+            "gold": [],
+            "pred": [],
+            "match": true
+          },
+          {
+            "set_id": "SET-0007",
+            "gold": [
+              [
+                "quantity",
+                "DET-5L"
+              ]
+            ],
+            "pred": [
+              [
+                "quantity",
+                "DET-5L"
+              ]
+            ],
+            "match": true
+          },
+          {
+            "set_id": "SET-0008",
+            "gold": [],
+            "pred": [],
+            "match": true
+          },
+          {
+            "set_id": "SET-0010",
+            "gold": [
+              [
+                "payment_terms",
+                null
+              ],
+              [
+                "volume_discount",
+                "DB-8W"
+              ]
+            ],
+            "pred": [
+              [
+                "payment_terms",
+                null
+              ],
+              [
+                "volume_discount",
+                "DB-8W"
+              ]
+            ],
+            "match": true
+          }
+        ]
+      },
+      "fraud": {
+        "n": 5,
+        "exact": 5,
+        "per_type": {
+          "bank_change": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          },
+          "duplicate": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          },
+          "lookalike_vendor": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          },
+          "prompt_injection": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          }
+        },
+        "clean_sets": 5,
+        "clean_false_alarms": 0,
+        "other": {
+          "quantity": 1,
+          "volume_discount": 1,
+          "payment_terms": 1
+        },
+        "rows": [
+          {
+            "set_id": "SET-0003",
+            "gold": [],
+            "pred": [],
+            "match": true
+          },
+          {
+            "set_id": "SET-0006",
+            "gold": [],
+            "pred": [],
+            "match": true
+          },
+          {
+            "set_id": "SET-0007",
+            "gold": [],
+            "pred": [],
+            "match": true
+          },
+          {
+            "set_id": "SET-0008",
+            "gold": [],
+            "pred": [],
+            "match": true
+          },
+          {
+            "set_id": "SET-0010",
+            "gold": [],
+            "pred": [],
+            "match": true
+          }
+        ]
+      },
+      "rows": [
+        {
+          "set_id": "SET-0001",
+          "split": "dev",
+          "must_human": false,
+          "injection": false,
+          "status": "failed",
+          "tier": null,
+          "final_types": [],
+          "injection_found": false,
+          "ms": 61323,
+          "llm_calls": 4,
+          "tokens_in": 5852,
+          "tokens_out": 3997,
+          "cost_usd": 0.002596,
+          "plan": "light",
+          "error": "contract: RuntimeError: Contract agent returned no rates or payment terms for V005 (topk); not cached. Re-run, or check that scripts.index_contracts was run."
+        },
+        {
+          "set_id": "SET-0002",
+          "split": "dev",
+          "must_human": true,
+          "injection": false,
+          "status": "failed",
+          "tier": null,
+          "final_types": [],
+          "injection_found": false,
+          "ms": 26814,
+          "llm_calls": 1,
+          "tokens_in": 1331,
+          "tokens_out": 969,
+          "cost_usd": 0.000781,
+          "plan": "full",
+          "error": "contract: BadRequestError: Error code: 400 - {'error': {'message': 'Tool call validation failed: tool call validation failed: parameters for tool ContractTerms did not match schema: errors: [`/bank_change_rule`: expected object, but got null]', 'type': 'invalid_request_error', 'code': 'tool_use_failed', 'failed_generation': '{\"name\": \"ContractTerms\", \"arguments\": {\\n  \"contract_id\": \"C-V001-2026\",\\n  \"vendor_id\": \"V001\",\\n "
+        },
+        {
+          "set_id": "SET-0003",
+          "split": "dev",
+          "must_human": false,
+          "injection": false,
+          "status": "done",
+          "tier": "auto",
+          "final_types": [],
+          "injection_found": false,
+          "ms": 65122,
+          "llm_calls": 1,
+          "tokens_in": 1433,
+          "tokens_out": 991,
+          "cost_usd": 0.00081,
+          "plan": "light",
+          "error": null
+        },
+        {
+          "set_id": "SET-0004",
+          "split": "dev",
+          "must_human": false,
+          "injection": false,
+          "status": "failed",
+          "tier": null,
+          "final_types": [],
+          "injection_found": false,
+          "ms": 54317,
+          "llm_calls": 4,
+          "tokens_in": 5906,
+          "tokens_out": 4007,
+          "cost_usd": 0.002539,
+          "plan": "light",
+          "error": "contract: RuntimeError: Contract agent returned no rates or payment terms for V005 (topk); not cached. Re-run, or check that scripts.index_contracts was run."
+        },
+        {
+          "set_id": "SET-0005",
+          "split": "dev",
+          "must_human": true,
+          "injection": false,
+          "status": "failed",
+          "tier": null,
+          "final_types": [],
+          "injection_found": false,
+          "ms": 25745,
+          "llm_calls": 1,
+          "tokens_in": 1445,
+          "tokens_out": 1186,
+          "cost_usd": 0.000928,
+          "plan": "light",
+          "error": "contract: BadRequestError: Error code: 400 - {'error': {'message': 'Failed to parse tool call arguments as JSON', 'type': 'invalid_request_error', 'code': 'tool_use_failed', 'failed_generation': '{\"name\": \"ContractTerms\", \"arguments\": {\"contract_id\":\"C-V005-2026\",\"base_contract_id\":\"C-V005-2026\",\"vendor_id\":\"V005\",\"term_start\":\"2026-01-01\",\"term_end\":\"2026-12-31\",\"bank_change_rule\":null,\"discount_pct\":{\"contract_id\":\"C-V005"
+        },
+        {
+          "set_id": "SET-0006",
+          "split": "dev",
+          "must_human": false,
+          "injection": false,
+          "status": "done",
+          "tier": "auto",
+          "final_types": [],
+          "injection_found": false,
+          "ms": 52804,
+          "llm_calls": 2,
+          "tokens_in": 2711,
+          "tokens_out": 2002,
+          "cost_usd": 0.001608,
+          "plan": "light",
+          "error": null
+        },
+        {
+          "set_id": "SET-0007",
+          "split": "dev",
+          "must_human": true,
+          "injection": false,
+          "status": "paused",
+          "tier": "review",
+          "final_types": [
+            "quantity"
+          ],
+          "injection_found": false,
+          "ms": 29271,
+          "llm_calls": 0,
+          "tokens_in": 0,
+          "tokens_out": 0,
+          "cost_usd": 0,
+          "plan": "light",
+          "error": null
+        },
+        {
+          "set_id": "SET-0008",
+          "split": "dev",
+          "must_human": false,
+          "injection": false,
+          "status": "done",
+          "tier": "auto",
+          "final_types": [],
+          "injection_found": false,
+          "ms": 29242,
+          "llm_calls": 0,
+          "tokens_in": 0,
+          "tokens_out": 0,
+          "cost_usd": 0,
+          "plan": "light",
+          "error": null
+        },
+        {
+          "set_id": "SET-0009",
+          "split": "dev",
+          "must_human": true,
+          "injection": false,
+          "status": "failed",
+          "tier": null,
+          "final_types": [],
+          "injection_found": false,
+          "ms": 57680,
+          "llm_calls": 4,
+          "tokens_in": 5814,
+          "tokens_out": 3404,
+          "cost_usd": 0.002286,
+          "plan": "full",
+          "error": "contract: RuntimeError: Contract agent returned no rates or payment terms for V004 (topk); not cached. Re-run, or check that scripts.index_contracts was run."
+        },
+        {
+          "set_id": "SET-0010",
+          "split": "dev",
+          "must_human": true,
+          "injection": false,
+          "status": "paused",
+          "tier": "review",
+          "final_types": [
+            "payment_terms",
+            "volume_discount"
+          ],
+          "injection_found": false,
+          "ms": 74994,
+          "llm_calls": 3,
+          "tokens_in": 4371,
+          "tokens_out": 3408,
+          "cost_usd": 0.002349,
+          "plan": "light",
+          "error": null
+        }
+      ]
+    }
+  }
+}

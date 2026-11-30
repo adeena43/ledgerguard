@@ -1,0 +1,31 @@
+# --- Agent framework + monitoring ---
+langgraph>=1.0
+langgraph-checkpoint-postgres>=2.0
+langchain-core>=1.0
+langchain-groq>=1.0
+langsmith>=0.4
+
+# --- Database (Supabase = Postgres + pgvector) ---
+psycopg[binary]>=3.2
+psycopg-pool>=3.2
+
+# --- Documents ---
+pymupdf>=1.24            # PDF checks in verify_env
+pypdf>=4.0               # parsing with page + line data (citations) - used by ledgerguard/parsing.py
+reportlab>=4.0           # synthetic PDF generation (ledgerguard/pdfgen.py)
+unstructured-client>=0.30 # Unstructured API: partitioning + chunk_by_title for contracts
+
+# --- Validation / utils ---
+pydantic>=2.7
+python-dotenv>=1.0
+requests>=2.31
+rapidfuzz>=3.6           # look-alike vendor names
+tenacity>=8.2            # retries on Groq rate limits
+
+# --- Tools / UI / tests ---
+mcp>=1.10                # local MCP server for simulated actions
+starlette>=0.37          # A2A server (also installed by mcp)
+uvicorn>=0.29            # runs the A2A server
+httpx>=0.27              # A2A client
+streamlit>=1.40          # UI: ingestion, review queue, runs, vendors & contracts (ui/Home.py)
+pytest>=8.0

@@ -1,0 +1,123 @@
+{
+  "vendor_id": "V001",
+  "method": "agent",
+  "terms": {
+    "vendor_id": "V001",
+    "base_contract_id": "C-V001-2026",
+    "term_start": "2026-01-01",
+    "term_end": "2026-12-31",
+    "rates": [
+      {
+        "sku": "PAP-A4",
+        "unit_price": 24.0,
+        "valid_from": "2026-01-01",
+        "contract_id": "C-V001-2026",
+        "section_id": "C-V001-2026 section 3 PRICING",
+        "page": 1,
+        "quote": "PAP-A4     | A4 paper, box of 5 reams       | each  |       24.00"
+      },
+      {
+        "sku": "TON-85A",
+        "unit_price": 58.5,
+        "valid_from": "2026-01-01",
+        "contract_id": "C-V001-2026",
+        "section_id": "C-V001-2026 section 3 PRICING",
+        "page": 1,
+        "quote": "TON-85A    | Toner cartridge 85A            | each  |       58.50"
+      },
+      {
+        "sku": "PEN-BLU",
+        "unit_price": 9.75,
+        "valid_from": "2026-01-01",
+        "contract_id": "C-V001-2026",
+        "section_id": "C-V001-2026 section 3 PRICING",
+        "page": 1,
+        "quote": "PEN-BLU    | Blue ballpoint pens, pk 50     | each  |        9.75"
+      },
+      {
+        "sku": "FLD-LGL",
+        "unit_price": 15.2,
+        "valid_from": "2026-01-01",
+        "contract_id": "C-V001-2026",
+        "section_id": "C-V001-2026 section 3 PRICING",
+        "page": 1,
+        "quote": "FLD-LGL    | Legal folders, pack of 100     | each  |       15.20"
+      },
+      {
+        "sku": "STP-STD",
+        "unit_price": 3.4,
+        "valid_from": "2026-01-01",
+        "contract_id": "C-V001-2026",
+        "section_id": "C-V001-2026 section 3 PRICING",
+        "page": 1,
+        "quote": "STP-STD    | Staples, box of 5000           | each  |        3.40"
+      },
+      {
+        "sku": "TON-85A",
+        "unit_price": 52.65,
+        "valid_from": "2026-07-01",
+        "contract_id": "C-V001-2026-A1",
+        "section_id": "C-V001-2026-A1 section 2 AMENDED PRICING",
+        "page": 1,
+        "quote": "TON-85A    | Toner cartridge 85A            |      58.50 |      52.65"
+      },
+      {
+        "sku": "PEN-BLU",
+        "unit_price": 10.34,
+        "valid_from": "2026-07-01",
+        "contract_id": "C-V001-2026-A1",
+        "section_id": "C-V001-2026-A1 section 2 AMENDED PRICING",
+        "page": 1,
+        "quote": "PEN-BLU    | Blue ballpoint pens, pk 50     |       9.75 |      10.34"
+      }
+    ],
+    "payment_terms": [
+      {
+        "days": 30,
+        "valid_from": "2026-01-01",
+        "contract_id": "C-V001-2026",
+        "section_id": "C-V001-2026 section 5 PAYMENT TERMS",
+        "page": 1,
+        "quote": "The Buyer shall pay each correct and undisputed invoice within 30 days of the invoice date (Net 30)."
+      }
+    ],
+    "discount_threshold_units": {
+      "value": "100",
+      "contract_id": "C-V001-2026",
+      "section_id": "C-V001-2026 section 4 VOLUME DISCOUNTS",
+      "page": 1,
+      "quote": "A discount of 5 percent applies to any invoice line where the quantity invoiced is 100 units or more."
+    },
+    "discount_pct": {
+      "value": "5",
+      "contract_id": "C-V001-2026",
+      "section_id": "C-V001-2026 section 4 VOLUME DISCOUNTS",
+      "page": 1,
+      "quote": "A discount of 5 percent applies to any invoice line where the quantity invoiced is 100 units or more."
+    },
+    "bank_change_rule": {
+      "value": "Any change of bank details must be requested in writing on company letterhead and confirmed by a call-back to a known contact before it takes effect.",
+      "contract_id": "C-V001-2026",
+      "section_id": "C-V001-2026 section 6 INVOICING REQUIREMENTS",
+      "page": 1,
+      "quote": "Any change of bank details must be requested in writing on company letterhead and confirmed by a call-back to a known contact before it takes effect."
+    }
+  },
+  "tool_calls": [
+    "list_contracts()",
+    "read_clause(contract_id=C-V001-2026, section_id=2)",
+    "read_clause(contract_id=C-V001-2026, section_id=3)",
+    "read_clause(contract_id=C-V001-2026, section_id=4)",
+    "read_clause(contract_id=C-V001-2026, section_id=5)",
+    "read_clause(contract_id=C-V001-2026, section_id=6)",
+    "read_clause(contract_id=C-V001-2026-A1, section_id=2)"
+  ],
+  "citation_check": {
+    "checked": 11,
+    "valid": 11,
+    "invalid": [],
+    "completeness_gaps": []
+  },
+  "latency_ms": 78605,
+  "cached": false
+}

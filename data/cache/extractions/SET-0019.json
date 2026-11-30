@@ -1,0 +1,192 @@
+{
+  "set_id": "SET-0019",
+  "purchase_order": {
+    "po_number": {
+      "value": "PO-2026-0119",
+      "page": 1,
+      "quote": "PO Number: PO-2026-0119"
+    },
+    "po_date": {
+      "value": "2026-02-01",
+      "page": 1,
+      "quote": "PO Date: 2026-02-01"
+    },
+    "vendor_name": {
+      "value": "Meridian Lab Equipment",
+      "page": 1,
+      "quote": "Vendor: Meridian Lab Equipment (Vendor ID V004)"
+    },
+    "vendor_id": {
+      "value": "V004",
+      "page": 1,
+      "quote": "Vendor: Meridian Lab Equipment (Vendor ID V004)"
+    },
+    "contract_reference": {
+      "value": "C-V004-2026",
+      "page": 1,
+      "quote": "Contract Reference: C-V004-2026"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 60.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 60 as per contract C-V004-2026"
+    },
+    "total": {
+      "value": 457.2,
+      "page": 1,
+      "quote": "PO Total (USD): 457.20"
+    },
+    "lines": [
+      {
+        "sku": "SLD-STD",
+        "description": "Microscope slides, box of 72",
+        "quantity": 19,
+        "unit_price": 6.3,
+        "amount": 119.7,
+        "page": 1,
+        "quote": "SLD-STD    | Microscope slides, box of 72   |     19 |       6.30 |      119.70"
+      },
+      {
+        "sku": "TUB-15",
+        "description": "Centrifuge tubes 15ml, pk 50",
+        "quantity": 30,
+        "unit_price": 11.25,
+        "amount": 337.5,
+        "page": 1,
+        "quote": "TUB-15     | Centrifuge tubes 15ml, pk 50   |     30 |      11.25 |      337.50"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "goods_receipt": {
+    "grn_number": {
+      "value": "GRN-2026-0119",
+      "page": 1,
+      "quote": "GRN Number: GRN-2026-0119"
+    },
+    "receipt_date": {
+      "value": "2026-02-06",
+      "page": 1,
+      "quote": "Receipt Date: 2026-02-06"
+    },
+    "po_reference": {
+      "value": "PO-2026-0119",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0119"
+    },
+    "supplier_name": {
+      "value": "Meridian Lab Equipment",
+      "page": 1,
+      "quote": "Supplier: Meridian Lab Equipment"
+    },
+    "lines": [
+      {
+        "sku": "SLD-STD",
+        "quantity_ordered": 19,
+        "quantity_received": 19,
+        "condition": "Good",
+        "page": 1,
+        "quote": "SLD-STD    | Microscope slides, box of 72   |       19 |       19 | Good"
+      },
+      {
+        "sku": "TUB-15",
+        "quantity_ordered": 30,
+        "quantity_received": 30,
+        "condition": "Good",
+        "page": 1,
+        "quote": "TUB-15     | Centrifuge tubes 15ml, pk 50   |       30 |       30 | Good"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "invoice": {
+    "invoice_number": {
+      "value": "INV-MLE-00119",
+      "page": 1,
+      "quote": "Invoice Number: INV-MLE-00119"
+    },
+    "invoice_date": {
+      "value": "2026-02-08",
+      "page": 1,
+      "quote": "Invoice Date: 2026-02-08"
+    },
+    "po_reference": {
+      "value": "PO-2026-0119",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0119"
+    },
+    "vendor_name": {
+      "value": "Meridian Lab Equipment",
+      "page": 1,
+      "quote": "Meridian Lab Equipment"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 30.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 30 (due 2026-03-10)"
+    },
+    "due_date": {
+      "value": "2026-03-10",
+      "page": 1,
+      "quote": "Payment Terms: Net 30 (due 2026-03-10)"
+    },
+    "bank_name": {
+      "value": "Faysal National Bank",
+      "page": 1,
+      "quote": "Remit to: Faysal National Bank, Account PK89 CUKX 8761568052606767"
+    },
+    "bank_account": {
+      "value": "PK89 CUKX 8761568052606767",
+      "page": 1,
+      "quote": "Remit to: Faysal National Bank, Account PK89 CUKX 8761568052606767"
+    },
+    "total": {
+      "value": 457.2,
+      "page": 1,
+      "quote": "Total Amount Due (USD): 457.20"
+    },
+    "lines": [
+      {
+        "sku": "SLD-STD",
+        "description": "Microscope slides, box of 72",
+        "quantity": 19,
+        "unit_price": 6.3,
+        "discount_pct": 0.0,
+        "line_total": 119.7,
+        "page": 1,
+        "quote": "SLD-STD    | Microscope slides, box of 72 |    19 |       6.30 |   0.0 |     119.70"
+      },
+      {
+        "sku": "TUB-15",
+        "description": "Centrifuge tubes 15ml, pk 50",
+        "quantity": 30,
+        "unit_price": 11.25,
+        "discount_pct": 0.0,
+        "line_total": 337.5,
+        "page": 1,
+        "quote": "TUB-15     | Centrifuge tubes 15ml, pk 50 |    30 |      11.25 |   0.0 |     337.50"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "citation_check": {
+    "checked": 28,
+    "valid": 28,
+    "invalid": [],
+    "sanity_issues": [],
+    "model": "openai/gpt-oss-120b",
+    "extract_attempts": 1
+  },
+  "injection_hits": [],
+  "latency_ms": 22124
+}

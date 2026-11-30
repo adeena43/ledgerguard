@@ -1,0 +1,105 @@
+{
+  "vendor_id": "V003",
+  "method": "agent",
+  "terms": {
+    "vendor_id": "V003",
+    "base_contract_id": "C-V003-2026",
+    "term_start": "2026-01-01",
+    "term_end": "2026-12-31",
+    "rates": [
+      {
+        "sku": "BOX-S",
+        "unit_price": 0.95,
+        "valid_from": "2026-01-01",
+        "contract_id": "C-V003-2026",
+        "section_id": "section 3 PRICING",
+        "page": 1,
+        "quote": "BOX-S | Corrugated box, small | each |        0.95"
+      },
+      {
+        "sku": "BOX-M",
+        "unit_price": 1.45,
+        "valid_from": "2026-01-01",
+        "contract_id": "C-V003-2026",
+        "section_id": "section 3 PRICING",
+        "page": 1,
+        "quote": "BOX-M | Corrugated box, medium | each |        1.45"
+      },
+      {
+        "sku": "BOX-L",
+        "unit_price": 2.2,
+        "valid_from": "2026-01-01",
+        "contract_id": "C-V003-2026",
+        "section_id": "section 3 PRICING",
+        "page": 1,
+        "quote": "BOX-L | Corrugated box, large | each |        2.20"
+      },
+      {
+        "sku": "TAP-48",
+        "unit_price": 1.8,
+        "valid_from": "2026-01-01",
+        "contract_id": "C-V003-2026",
+        "section_id": "section 3 PRICING",
+        "page": 1,
+        "quote": "TAP-48 | Packing tape 48mm x 100m | each |        1.80"
+      },
+      {
+        "sku": "WRP-500",
+        "unit_price": 14.9,
+        "valid_from": "2026-01-01",
+        "contract_id": "C-V003-2026",
+        "section_id": "section 3 PRICING",
+        "page": 1,
+        "quote": "WRP-500 | Stretch wrap roll 500mm | each |       14.90"
+      }
+    ],
+    "payment_terms": [
+      {
+        "days": 45,
+        "valid_from": "2026-01-01",
+        "contract_id": "C-V003-2026",
+        "section_id": "section 5 PAYMENT TERMS",
+        "page": 1,
+        "quote": "The Buyer shall pay each correct and undisputed invoice within 45 days of the invoice date (Net 45)."
+      }
+    ],
+    "discount_threshold_units": {
+      "value": "150",
+      "contract_id": "C-V003-2026",
+      "section_id": "section 4 VOLUME DISCOUNTS",
+      "page": 1,
+      "quote": "A discount of 6 percent applies to any invoice line where the quantity invoiced is 150 units or more."
+    },
+    "discount_pct": {
+      "value": "6",
+      "contract_id": "C-V003-2026",
+      "section_id": "section 4 VOLUME DISCOUNTS",
+      "page": 1,
+      "quote": "A discount of 6 percent applies to any invoice line where the quantity invoiced is 150 units or more."
+    },
+    "bank_change_rule": {
+      "value": "Any change of bank details must be requested in writing on company letterhead and confirmed by a call-back to a known contact before it takes effect.",
+      "contract_id": "C-V003-2026",
+      "section_id": "section 6 INVOICING REQUIREMENTS",
+      "page": 1,
+      "quote": "Any change of bank details must be requested in writing on company letterhead and confirmed by a call-back to a known contact before it takes effect."
+    }
+  },
+  "tool_calls": [
+    "list_contracts(vendor_id=V003)",
+    "read_clause(contract_id=C-V003-2026, section_id=2)",
+    "read_clause(contract_id=C-V003-2026, section_id=3)",
+    "read_clause(contract_id=C-V003-2026, section_id=4)",
+    "read_clause(contract_id=C-V003-2026, section_id=5)",
+    "read_clause(contract_id=C-V003-2026, section_id=6)",
+    "check_amendments(contract_id=C-V003-2026)"
+  ],
+  "citation_check": {
+    "checked": 9,
+    "valid": 9,
+    "invalid": [],
+    "completeness_gaps": []
+  },
+  "latency_ms": 66172,
+  "cached": false
+}

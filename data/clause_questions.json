@@ -1,0 +1,218 @@
+[
+  {
+    "vendor_id": "V001",
+    "question": "What is the contracted unit price of PAP-A4 for a purchase order dated 2026-03-10?",
+    "gold_contract_id": "C-V001-2026",
+    "gold_section_id": "3"
+  },
+  {
+    "vendor_id": "V001",
+    "question": "What volume discount applies and at what quantity threshold?",
+    "gold_contract_id": "C-V001-2026",
+    "gold_section_id": "4"
+  },
+  {
+    "vendor_id": "V001",
+    "question": "What are the payment terms for an invoice dated 2026-04-15?",
+    "gold_contract_id": "C-V001-2026",
+    "gold_section_id": "5"
+  },
+  {
+    "vendor_id": "V001",
+    "question": "How must a change of the supplier's bank details be confirmed?",
+    "gold_contract_id": "C-V001-2026",
+    "gold_section_id": "6"
+  },
+  {
+    "vendor_id": "V001",
+    "question": "When does the supply agreement expire?",
+    "gold_contract_id": "C-V001-2026",
+    "gold_section_id": "2"
+  },
+  {
+    "vendor_id": "V001",
+    "question": "What is the unit price of TON-85A for a purchase order dated 2026-09-01?",
+    "gold_contract_id": "C-V001-2026-A1",
+    "gold_section_id": "2"
+  },
+  {
+    "vendor_id": "V002",
+    "question": "What is the contracted unit price of BRG-6204 for a purchase order dated 2026-03-10?",
+    "gold_contract_id": "C-V002-2026",
+    "gold_section_id": "3"
+  },
+  {
+    "vendor_id": "V002",
+    "question": "What volume discount applies and at what quantity threshold?",
+    "gold_contract_id": "C-V002-2026",
+    "gold_section_id": "4"
+  },
+  {
+    "vendor_id": "V002",
+    "question": "What are the payment terms for an invoice dated 2026-04-15?",
+    "gold_contract_id": "C-V002-2026",
+    "gold_section_id": "5"
+  },
+  {
+    "vendor_id": "V002",
+    "question": "How must a change of the supplier's bank details be confirmed?",
+    "gold_contract_id": "C-V002-2026",
+    "gold_section_id": "6"
+  },
+  {
+    "vendor_id": "V002",
+    "question": "When does the supply agreement expire?",
+    "gold_contract_id": "C-V002-2026",
+    "gold_section_id": "2"
+  },
+  {
+    "vendor_id": "V002",
+    "question": "What is the unit price of BRG-6204 for a purchase order dated 2026-09-01?",
+    "gold_contract_id": "C-V002-2026-A1",
+    "gold_section_id": "2"
+  },
+  {
+    "vendor_id": "V002",
+    "question": "What are the payment terms for an invoice dated 2026-10-01?",
+    "gold_contract_id": "C-V002-2026-A1",
+    "gold_section_id": "3"
+  },
+  {
+    "vendor_id": "V003",
+    "question": "What is the contracted unit price of BOX-S for a purchase order dated 2026-03-10?",
+    "gold_contract_id": "C-V003-2026",
+    "gold_section_id": "3"
+  },
+  {
+    "vendor_id": "V003",
+    "question": "What volume discount applies and at what quantity threshold?",
+    "gold_contract_id": "C-V003-2026",
+    "gold_section_id": "4"
+  },
+  {
+    "vendor_id": "V003",
+    "question": "What are the payment terms for an invoice dated 2026-04-15?",
+    "gold_contract_id": "C-V003-2026",
+    "gold_section_id": "5"
+  },
+  {
+    "vendor_id": "V003",
+    "question": "How must a change of the supplier's bank details be confirmed?",
+    "gold_contract_id": "C-V003-2026",
+    "gold_section_id": "6"
+  },
+  {
+    "vendor_id": "V003",
+    "question": "When does the supply agreement expire?",
+    "gold_contract_id": "C-V003-2026",
+    "gold_section_id": "2"
+  },
+  {
+    "vendor_id": "V004",
+    "question": "What is the contracted unit price of GLV-NIT-M for a purchase order dated 2026-03-10?",
+    "gold_contract_id": "C-V004-2026",
+    "gold_section_id": "3"
+  },
+  {
+    "vendor_id": "V004",
+    "question": "What volume discount applies and at what quantity threshold?",
+    "gold_contract_id": "C-V004-2026",
+    "gold_section_id": "4"
+  },
+  {
+    "vendor_id": "V004",
+    "question": "What are the payment terms for an invoice dated 2026-04-15?",
+    "gold_contract_id": "C-V004-2026",
+    "gold_section_id": "5"
+  },
+  {
+    "vendor_id": "V004",
+    "question": "How must a change of the supplier's bank details be confirmed?",
+    "gold_contract_id": "C-V004-2026",
+    "gold_section_id": "6"
+  },
+  {
+    "vendor_id": "V004",
+    "question": "When does the supply agreement expire?",
+    "gold_contract_id": "C-V004-2026",
+    "gold_section_id": "2"
+  },
+  {
+    "vendor_id": "V004",
+    "question": "What is the unit price of GLV-NIT-M for a purchase order dated 2026-09-01?",
+    "gold_contract_id": "C-V004-2026-A1",
+    "gold_section_id": "2"
+  },
+  {
+    "vendor_id": "V005",
+    "question": "What is the contracted unit price of CBL-2.5 for a purchase order dated 2026-03-10?",
+    "gold_contract_id": "C-V005-2026",
+    "gold_section_id": "3"
+  },
+  {
+    "vendor_id": "V005",
+    "question": "What volume discount applies and at what quantity threshold?",
+    "gold_contract_id": "C-V005-2026",
+    "gold_section_id": "4"
+  },
+  {
+    "vendor_id": "V005",
+    "question": "What are the payment terms for an invoice dated 2026-04-15?",
+    "gold_contract_id": "C-V005-2026",
+    "gold_section_id": "5"
+  },
+  {
+    "vendor_id": "V005",
+    "question": "How must a change of the supplier's bank details be confirmed?",
+    "gold_contract_id": "C-V005-2026",
+    "gold_section_id": "6"
+  },
+  {
+    "vendor_id": "V005",
+    "question": "When does the supply agreement expire?",
+    "gold_contract_id": "C-V005-2026",
+    "gold_section_id": "2"
+  },
+  {
+    "vendor_id": "V005",
+    "question": "What is the unit price of CBL-2.5 for a purchase order dated 2026-09-01?",
+    "gold_contract_id": "C-V005-2026-A1",
+    "gold_section_id": "2"
+  },
+  {
+    "vendor_id": "V005",
+    "question": "What are the payment terms for an invoice dated 2026-10-01?",
+    "gold_contract_id": "C-V005-2026-A1",
+    "gold_section_id": "3"
+  },
+  {
+    "vendor_id": "V006",
+    "question": "What is the contracted unit price of DET-5L for a purchase order dated 2026-03-10?",
+    "gold_contract_id": "C-V006-2026",
+    "gold_section_id": "3"
+  },
+  {
+    "vendor_id": "V006",
+    "question": "What volume discount applies and at what quantity threshold?",
+    "gold_contract_id": "C-V006-2026",
+    "gold_section_id": "4"
+  },
+  {
+    "vendor_id": "V006",
+    "question": "What are the payment terms for an invoice dated 2026-04-15?",
+    "gold_contract_id": "C-V006-2026",
+    "gold_section_id": "5"
+  },
+  {
+    "vendor_id": "V006",
+    "question": "How must a change of the supplier's bank details be confirmed?",
+    "gold_contract_id": "C-V006-2026",
+    "gold_section_id": "6"
+  },
+  {
+    "vendor_id": "V006",
+    "question": "When does the supply agreement expire?",
+    "gold_contract_id": "C-V006-2026",
+    "gold_section_id": "2"
+  }
+]

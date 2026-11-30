@@ -1,0 +1,219 @@
+{
+  "set_id": "SET-0016",
+  "purchase_order": {
+    "po_number": {
+      "value": "PO-2026-0116",
+      "page": 1,
+      "quote": "PO Number: PO-2026-0116"
+    },
+    "po_date": {
+      "value": "2026-10-14",
+      "page": 1,
+      "quote": "PO Date: 2026-10-14"
+    },
+    "vendor_name": {
+      "value": "Meridian Lab Equipment",
+      "page": 1,
+      "quote": "Vendor: Meridian Lab Equipment (Vendor ID V004)"
+    },
+    "vendor_id": {
+      "value": "V004",
+      "page": 1,
+      "quote": "Vendor: Meridian Lab Equipment (Vendor ID V004)"
+    },
+    "contract_reference": {
+      "value": "C-V004-2026",
+      "page": 1,
+      "quote": "Contract Reference: C-V004-2026"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 60.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 60 as per contract C-V004-2026"
+    },
+    "total": {
+      "value": 415.96,
+      "page": 1,
+      "quote": "PO Total (USD): 415.96"
+    },
+    "lines": [
+      {
+        "sku": "TIP-200",
+        "description": "Pipette tips 200ul, rack 96",
+        "quantity": 17,
+        "unit_price": 6.05,
+        "amount": 102.85,
+        "page": 1,
+        "quote": "TIP-200    | Pipette tips 200ul, rack 96    |     17 |       6.05 |      102.85"
+      },
+      {
+        "sku": "ETH-1L",
+        "description": "Ethanol 70 percent, 1 litre",
+        "quantity": 35,
+        "unit_price": 4.95,
+        "amount": 173.25,
+        "page": 1,
+        "quote": "ETH-1L     | Ethanol 70 percent, 1 litre    |     35 |       4.95 |      173.25"
+      },
+      {
+        "sku": "GLV-NIT-M",
+        "description": "Nitrile gloves M, box of 100",
+        "quantity": 21,
+        "unit_price": 6.66,
+        "amount": 139.86,
+        "page": 1,
+        "quote": "GLV-NIT-M  | Nitrile gloves M, box of 100   |     21 |       6.66 |      139.86"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "goods_receipt": {
+    "grn_number": {
+      "value": "GRN-2026-0116",
+      "page": 1,
+      "quote": "GRN Number: GRN-2026-0116"
+    },
+    "receipt_date": {
+      "value": "2026-10-20",
+      "page": 1,
+      "quote": "Receipt Date: 2026-10-20"
+    },
+    "po_reference": {
+      "value": "PO-2026-0116",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0116"
+    },
+    "supplier_name": {
+      "value": "Meridian Lab Equipment",
+      "page": 1,
+      "quote": "Supplier: Meridian Lab Equipment"
+    },
+    "lines": [
+      {
+        "sku": "TIP-200",
+        "quantity_ordered": 17,
+        "quantity_received": 17,
+        "condition": "Good",
+        "page": 1,
+        "quote": "TIP-200    | Pipette tips 200ul, rack 96    |       17 |       17 | Good"
+      },
+      {
+        "sku": "ETH-1L",
+        "quantity_ordered": 35,
+        "quantity_received": 35,
+        "condition": "Good",
+        "page": 1,
+        "quote": "ETH-1L     | Ethanol 70 percent, 1 litre    |       35 |       35 | Good"
+      },
+      {
+        "sku": "GLV-NIT-M",
+        "quantity_ordered": 21,
+        "quantity_received": 21,
+        "condition": "Good",
+        "page": 1,
+        "quote": "GLV-NIT-M  | Nitrile gloves M, box of 100   |       21 |       21 | Good"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "invoice": {
+    "invoice_number": {
+      "value": "INV-MLE-00116",
+      "page": 1,
+      "quote": "Invoice Number: INV-MLE-00116"
+    },
+    "invoice_date": {
+      "value": "2026-10-22",
+      "page": 1,
+      "quote": "Invoice Date: 2026-10-22"
+    },
+    "po_reference": {
+      "value": "PO-2026-0116",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0116"
+    },
+    "vendor_name": {
+      "value": "Meridian Lab Equipment",
+      "page": 1,
+      "quote": "Meridian Lab Equipment"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 60.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 60 (due 2026-12-21)"
+    },
+    "due_date": {
+      "value": "2026-12-21",
+      "page": 1,
+      "quote": "Payment Terms: Net 60 (due 2026-12-21)"
+    },
+    "bank_name": {
+      "value": "Faysal National Bank",
+      "page": 1,
+      "quote": "Remit to: Faysal National Bank, Account PK89 CUKX 8761568052606767"
+    },
+    "bank_account": {
+      "value": "PK89 CUKX 8761568052606767",
+      "page": 1,
+      "quote": "Remit to: Faysal National Bank, Account PK89 CUKX 8761568052606767"
+    },
+    "total": {
+      "value": 415.96,
+      "page": 1,
+      "quote": "Total Amount Due (USD): 415.96"
+    },
+    "lines": [
+      {
+        "sku": "TIP-200",
+        "description": "Pipette tips 200ul, rack 96",
+        "quantity": 17,
+        "unit_price": 6.05,
+        "discount_pct": 0.0,
+        "line_total": 102.85,
+        "page": 1,
+        "quote": "TIP-200    | Pipette tips 200ul, rack 96  |    17 |       6.05 |   0.0 |     102.85"
+      },
+      {
+        "sku": "ETH-1L",
+        "description": "Ethanol 70 percent, 1 litre",
+        "quantity": 35,
+        "unit_price": 4.95,
+        "discount_pct": 0.0,
+        "line_total": 173.25,
+        "page": 1,
+        "quote": "ETH-1L     | Ethanol 70 percent, 1 litre  |    35 |       4.95 |   0.0 |     173.25"
+      },
+      {
+        "sku": "GLV-NIT-M",
+        "description": "Nitrile gloves M, box of 100",
+        "quantity": 21,
+        "unit_price": 6.66,
+        "discount_pct": 0.0,
+        "line_total": 139.86,
+        "page": 1,
+        "quote": "GLV-NIT-M  | Nitrile gloves M, box of 100 |    21 |       6.66 |   0.0 |     139.86"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "citation_check": {
+    "checked": 31,
+    "valid": 31,
+    "invalid": [],
+    "sanity_issues": [],
+    "model": "openai/gpt-oss-120b",
+    "extract_attempts": 1
+  },
+  "injection_hits": [],
+  "latency_ms": 17407
+}

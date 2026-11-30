@@ -1,0 +1,31 @@
+# --- never commit ---
+.env
+.streamlit/secrets.toml
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.sqlite
+
+# --- runtime output (recreated by the app) ---
+data/outbox/
+data/logs/
+data/agent_config.json
+
+# --- your own uploads and test kit (may hold real documents) ---
+data/docs/UPL-*/
+data/cache/extractions/UPL-*.json
+test_kit/
+
+# --- old nested copies from an earlier extraction (keep out of the repo) ---
+ledgerguard/ui/
+ledgerguard/scripts/
+ledgerguard/ledgerguard/
+ledgerguard/test_kit/
+ledgerguard/.streamlit/
+ledgerguard/.vscode/
+ledgerguard/.pytest_cache/
+
+# data/docs (synthetic SET/ATK benchmark), data/contracts, data/cache, data/results, manifest.json and
+# vendors.json ARE committed: the deployed app needs them (benchmark sets to audit, contract PDFs for citations,
+# cached extractions so a demo does not spend Groq quota).

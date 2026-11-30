@@ -1,0 +1,54 @@
+{
+  "real": {
+    "verified": 5
+  },
+  "judge": true,
+  "source": "gold",
+  "rows": [
+    {
+      "set_id": "SET-0001",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0002",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0003",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0004",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0005",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:volume_discount"
+      ]
+    }
+  ],
+  "planted": {
+    "fabricated": {
+      "rejected": 5
+    },
+    "fake_quote": {
+      "rejected": 4
+    },
+    "wrong_value": {
+      "rejected": 3
+    },
+    "wrong_sku": {
+      "rejected": 2
+    },
+    "false_claim": {
+      "rejected": 3,
+      "verified": 1
+    }
+  }
+}

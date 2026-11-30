@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+data/docs/*
+data/contracts/*
+!data/docs/.gitkeep
+!data/contracts/.gitkeep
+*.sqlite
+data/outbox/
+data/agent_config.json
+test_kit/

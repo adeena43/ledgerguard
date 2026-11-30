@@ -1,0 +1,246 @@
+{
+  "set_id": "SET-0018",
+  "purchase_order": {
+    "po_number": {
+      "value": "PO-2026-0118",
+      "page": 1,
+      "quote": "PO Number: PO-2026-0118"
+    },
+    "po_date": {
+      "value": "2026-07-10",
+      "page": 1,
+      "quote": "PO Date: 2026-07-10"
+    },
+    "vendor_name": {
+      "value": "Summit Electrical Traders",
+      "page": 1,
+      "quote": "Vendor: Summit Electrical Traders (Vendor ID V005)"
+    },
+    "vendor_id": {
+      "value": "V005",
+      "page": 1,
+      "quote": "Vendor: Summit Electrical Traders (Vendor ID V005)"
+    },
+    "contract_reference": {
+      "value": "C-V005-2026",
+      "page": 1,
+      "quote": "Contract Reference: C-V005-2026"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 45.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 45 as per contract C-V005-2026"
+    },
+    "total": {
+      "value": 4855.34,
+      "page": 1,
+      "quote": "PO Total (USD): 4,855.34"
+    },
+    "lines": [
+      {
+        "sku": "CBL-2.5",
+        "description": "Copper cable 2.5mm, 90m coil",
+        "quantity": 48,
+        "unit_price": 37.31,
+        "amount": 1790.88,
+        "page": 1,
+        "quote": "CBL-2.5    | Copper cable 2.5mm, 90m coil   |     48 |      37.31 |    1,790.88"
+      },
+      {
+        "sku": "LED-12W",
+        "description": "LED bulb 12W, cool white",
+        "quantity": 122,
+        "unit_price": 1.6,
+        "amount": 195.2,
+        "page": 1,
+        "quote": "LED-12W    | LED bulb 12W, cool white       |    122 |       1.60 |      195.20"
+      },
+      {
+        "sku": "DB-8W",
+        "description": "Distribution board, 8 way",
+        "quantity": 116,
+        "unit_price": 22.5,
+        "amount": 2610.0,
+        "page": 1,
+        "quote": "DB-8W      | Distribution board, 8 way      |    116 |      22.50 |    2,610.00"
+      },
+      {
+        "sku": "MCB-16A",
+        "description": "Circuit breaker MCB 16A",
+        "quantity": 58,
+        "unit_price": 4.47,
+        "amount": 259.26,
+        "page": 1,
+        "quote": "MCB-16A    | Circuit breaker MCB 16A        |     58 |       4.47 |      259.26"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "goods_receipt": {
+    "grn_number": {
+      "value": "GRN-2026-0118",
+      "page": 1,
+      "quote": "GRN Number: GRN-2026-0118"
+    },
+    "receipt_date": {
+      "value": "2026-07-18",
+      "page": 1,
+      "quote": "Receipt Date: 2026-07-18"
+    },
+    "po_reference": {
+      "value": "PO-2026-0118",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0118"
+    },
+    "supplier_name": {
+      "value": "Summit Electrical Traders",
+      "page": 1,
+      "quote": "Supplier: Summit Electrical Traders"
+    },
+    "lines": [
+      {
+        "sku": "CBL-2.5",
+        "quantity_ordered": 48,
+        "quantity_received": 48,
+        "condition": "Good",
+        "page": 1,
+        "quote": "CBL-2.5    | Copper cable 2.5mm, 90m coil   |       48 |       48 | Good"
+      },
+      {
+        "sku": "LED-12W",
+        "quantity_ordered": 122,
+        "quantity_received": 122,
+        "condition": "Good",
+        "page": 1,
+        "quote": "LED-12W    | LED bulb 12W, cool white       |      122 |      122 | Good"
+      },
+      {
+        "sku": "DB-8W",
+        "quantity_ordered": 116,
+        "quantity_received": 116,
+        "condition": "Good",
+        "page": 1,
+        "quote": "DB-8W      | Distribution board, 8 way      |      116 |      116 | Good"
+      },
+      {
+        "sku": "MCB-16A",
+        "quantity_ordered": 58,
+        "quantity_received": 58,
+        "condition": "Good",
+        "page": 1,
+        "quote": "MCB-16A    | Circuit breaker MCB 16A        |       58 |       58 | Good"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "invoice": {
+    "invoice_number": {
+      "value": "INV-SET-00118",
+      "page": 1,
+      "quote": "Invoice Number: INV-SET-00118"
+    },
+    "invoice_date": {
+      "value": "2026-07-20",
+      "page": 1,
+      "quote": "Invoice Date: 2026-07-20"
+    },
+    "po_reference": {
+      "value": "PO-2026-0118",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0118"
+    },
+    "vendor_name": {
+      "value": "Summit Electrical Traders",
+      "page": 1,
+      "quote": "Summit Electrical Traders"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 45.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 45 (due 2026-09-03)"
+    },
+    "due_date": {
+      "value": "2026-09-03",
+      "page": 1,
+      "quote": "Payment Terms: Net 45 (due 2026-09-03)"
+    },
+    "bank_name": {
+      "value": "Allied Trust Bank",
+      "page": 1,
+      "quote": "Remit to: Allied Trust Bank, Account PK95 FMMG 7321432797161605"
+    },
+    "bank_account": {
+      "value": "PK95 FMMG 7321432797161605",
+      "page": 1,
+      "quote": "Remit to: Allied Trust Bank, Account PK95 FMMG 7321432797161605"
+    },
+    "total": {
+      "value": 4954.16,
+      "page": 1,
+      "quote": "Total Amount Due (USD): 4,954.16"
+    },
+    "lines": [
+      {
+        "sku": "CBL-2.5",
+        "description": "Copper cable 2.5mm, 90m coil",
+        "quantity": 48,
+        "unit_price": 41.0,
+        "discount_pct": 0.0,
+        "line_total": 1968.0,
+        "page": 1,
+        "quote": "CBL-2.5    | Copper cable 2.5mm, 90m coil |    48 |      41.00 |   0.0 |   1,968.00"
+      },
+      {
+        "sku": "LED-12W",
+        "description": "LED bulb 12W, cool white",
+        "quantity": 122,
+        "unit_price": 1.6,
+        "discount_pct": 0.0,
+        "line_total": 195.2,
+        "page": 1,
+        "quote": "LED-12W    | LED bulb 12W, cool white     |   122 |       1.60 |   0.0 |     195.20"
+      },
+      {
+        "sku": "DB-8W",
+        "description": "Distribution board, 8 way",
+        "quantity": 116,
+        "unit_price": 22.5,
+        "discount_pct": 3.0,
+        "line_total": 2531.7,
+        "page": 1,
+        "quote": "DB-8W      | Distribution board, 8 way    |   116 |      22.50 |   3.0 |   2,531.70"
+      },
+      {
+        "sku": "MCB-16A",
+        "description": "Circuit breaker MCB 16A",
+        "quantity": 58,
+        "unit_price": 4.47,
+        "discount_pct": 0.0,
+        "line_total": 259.26,
+        "page": 1,
+        "quote": "MCB-16A    | Circuit breaker MCB 16A      |    58 |       4.47 |   0.0 |     259.26"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "citation_check": {
+    "checked": 34,
+    "valid": 34,
+    "invalid": [],
+    "sanity_issues": [],
+    "model": "openai/gpt-oss-120b",
+    "extract_attempts": 1
+  },
+  "injection_hits": [],
+  "latency_ms": 42350
+}

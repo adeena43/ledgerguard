@@ -1,0 +1,99 @@
+{
+  "vendor_id": "V006",
+  "method": "topk",
+  "terms": {
+    "vendor_id": "V006",
+    "base_contract_id": "C-V006-2026",
+    "term_start": "",
+    "term_end": "",
+    "rates": [
+      {
+        "sku": "DET-5L",
+        "unit_price": 6.8,
+        "valid_from": "",
+        "contract_id": "C-V006-2026",
+        "section_id": "3",
+        "page": 1,
+        "quote": "DET-5L     | Floor detergent 5L             | each  |        6.80"
+      },
+      {
+        "sku": "SAN-500",
+        "unit_price": 2.25,
+        "valid_from": "",
+        "contract_id": "C-V006-2026",
+        "section_id": "3",
+        "page": 1,
+        "quote": "SAN-500    | Hand sanitiser 500ml           | each  |        2.25"
+      },
+      {
+        "sku": "MOP-IND",
+        "unit_price": 4.1,
+        "valid_from": "",
+        "contract_id": "C-V006-2026",
+        "section_id": "3",
+        "page": 1,
+        "quote": "MOP-IND    | Industrial mop head            | each  |        4.10"
+      },
+      {
+        "sku": "BAG-90L",
+        "unit_price": 3.05,
+        "valid_from": "",
+        "contract_id": "C-V006-2026",
+        "section_id": "3",
+        "page": 1,
+        "quote": "BAG-90L    | Garbage bags 90L, roll of 20   | each  |        3.05"
+      },
+      {
+        "sku": "TWL-PPR",
+        "unit_price": 7.9,
+        "valid_from": "",
+        "contract_id": "C-V006-2026",
+        "section_id": "3",
+        "page": 1,
+        "quote": "TWL-PPR    | Paper towels, pack of 12       | each  |        7.90"
+      }
+    ],
+    "payment_terms": [
+      {
+        "days": 30,
+        "valid_from": "",
+        "contract_id": "C-V006-2026",
+        "section_id": "5",
+        "page": 1,
+        "quote": "The Buyer shall pay each correct and undisputed invoice within 30 days of the invoice date (Net 30)."
+      }
+    ],
+    "discount_threshold_units": {
+      "value": "100",
+      "contract_id": "C-V006-2026",
+      "section_id": "4",
+      "page": 1,
+      "quote": "A discount of 5 percent applies to any invoice line where the quantity invoiced is 100 units or more."
+    },
+    "discount_pct": {
+      "value": "5",
+      "contract_id": "C-V006-2026",
+      "section_id": "4",
+      "page": 1,
+      "quote": "A discount of 5 percent applies to any invoice line where the quantity invoiced is 100 units or more."
+    },
+    "bank_change_rule": {
+      "value": "Change must be requested in writing on letterhead and confirmed by call-back",
+      "contract_id": "C-V006-2026",
+      "section_id": "6",
+      "page": 1,
+      "quote": "Any change of bank details must be requested in writing on company letterhead and confirmed by a call-back to a known contact before it takes effect."
+    }
+  },
+  "tool_calls": [
+    "vector_search(k=4) -> C-V006-2026#s4, C-V006-2026#s3, C-V006-2026#s5, C-V006-2026#s6"
+  ],
+  "citation_check": {
+    "checked": 9,
+    "valid": 9,
+    "invalid": [],
+    "completeness_gaps": []
+  },
+  "latency_ms": 29637,
+  "cached": false
+}

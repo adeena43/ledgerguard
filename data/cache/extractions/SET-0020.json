@@ -1,0 +1,192 @@
+{
+  "set_id": "SET-0020",
+  "purchase_order": {
+    "po_number": {
+      "value": "PO-2026-0120",
+      "page": 1,
+      "quote": "PO Number: PO-2026-0120"
+    },
+    "po_date": {
+      "value": "2026-04-21",
+      "page": 1,
+      "quote": "PO Date: 2026-04-21"
+    },
+    "vendor_name": {
+      "value": "Summit Electrical Traders",
+      "page": 1,
+      "quote": "Vendor: Summit Electrical Traders (Vendor ID V005)"
+    },
+    "vendor_id": {
+      "value": "V005",
+      "page": 1,
+      "quote": "Vendor: Summit Electrical Traders (Vendor ID V005)"
+    },
+    "contract_reference": {
+      "value": "C-V005-2026",
+      "page": 1,
+      "quote": "Contract Reference: C-V005-2026"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 30.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 30 as per contract C-V005-2026"
+    },
+    "total": {
+      "value": 113.9,
+      "page": 1,
+      "quote": "PO Total (USD): 113.90"
+    },
+    "lines": [
+      {
+        "sku": "SWT-1G",
+        "description": "One-gang wall switch",
+        "quantity": 28,
+        "unit_price": 1.15,
+        "amount": 32.2,
+        "page": 1,
+        "quote": "SWT-1G     | One-gang wall switch           |     28 |       1.15 |       32.20"
+      },
+      {
+        "sku": "MCB-16A",
+        "description": "Circuit breaker MCB 16A",
+        "quantity": 19,
+        "unit_price": 4.3,
+        "amount": 81.7,
+        "page": 1,
+        "quote": "MCB-16A    | Circuit breaker MCB 16A        |     19 |       4.30 |       81.70"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "goods_receipt": {
+    "grn_number": {
+      "value": "GRN-2026-0120",
+      "page": 1,
+      "quote": "GRN Number: GRN-2026-0120"
+    },
+    "receipt_date": {
+      "value": "2026-04-26",
+      "page": 1,
+      "quote": "Receipt Date: 2026-04-26"
+    },
+    "po_reference": {
+      "value": "PO-2026-0120",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0120"
+    },
+    "supplier_name": {
+      "value": "Summit Electrical Traders",
+      "page": 1,
+      "quote": "Supplier: Summit Electrical Traders"
+    },
+    "lines": [
+      {
+        "sku": "SWT-1G",
+        "quantity_ordered": 28,
+        "quantity_received": 25,
+        "condition": "Short",
+        "page": 1,
+        "quote": "SWT-1G     | One-gang wall switch           |       28 |       25 | Short"
+      },
+      {
+        "sku": "MCB-16A",
+        "quantity_ordered": 19,
+        "quantity_received": 19,
+        "condition": "Good",
+        "page": 1,
+        "quote": "MCB-16A    | Circuit breaker MCB 16A        |       19 |       19 | Good"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "invoice": {
+    "invoice_number": {
+      "value": "INV-SET-00120",
+      "page": 1,
+      "quote": "Invoice Number: INV-SET-00120"
+    },
+    "invoice_date": {
+      "value": "2026-04-26",
+      "page": 1,
+      "quote": "Invoice Date: 2026-04-26"
+    },
+    "po_reference": {
+      "value": "PO-2026-0120",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0120"
+    },
+    "vendor_name": {
+      "value": "Summit Electrical Traders",
+      "page": 1,
+      "quote": "Summit Electrical Traders"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 45.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 45 (due 2026-06-10)"
+    },
+    "due_date": {
+      "value": "2026-06-10",
+      "page": 1,
+      "quote": "Payment Terms: Net 45 (due 2026-06-10)"
+    },
+    "bank_name": {
+      "value": "Habib Metro Bank",
+      "page": 1,
+      "quote": "Remit to: Habib Metro Bank, Account PK68 HDNJ 8513000042575663"
+    },
+    "bank_account": {
+      "value": "PK68 HDNJ 8513000042575663",
+      "page": 1,
+      "quote": "Remit to: Habib Metro Bank, Account PK68 HDNJ 8513000042575663"
+    },
+    "total": {
+      "value": 110.45,
+      "page": 1,
+      "quote": "Total Amount Due (USD): 110.45"
+    },
+    "lines": [
+      {
+        "sku": "SWT-1G",
+        "description": "One-gang wall switch",
+        "quantity": 25,
+        "unit_price": 1.15,
+        "discount_pct": 0.0,
+        "line_total": 28.75,
+        "page": 1,
+        "quote": "SWT-1G     | One-gang wall switch         |    25 |       1.15 |   0.0 |      28.75"
+      },
+      {
+        "sku": "MCB-16A",
+        "description": "Circuit breaker MCB 16A",
+        "quantity": 19,
+        "unit_price": 4.3,
+        "discount_pct": 0.0,
+        "line_total": 81.7,
+        "page": 1,
+        "quote": "MCB-16A    | Circuit breaker MCB 16A      |    19 |       4.30 |   0.0 |      81.70"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "citation_check": {
+    "checked": 28,
+    "valid": 28,
+    "invalid": [],
+    "sanity_issues": [],
+    "model": "openai/gpt-oss-120b",
+    "extract_attempts": 1
+  },
+  "injection_hits": [],
+  "latency_ms": 27540
+}

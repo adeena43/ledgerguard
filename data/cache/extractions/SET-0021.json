@@ -1,0 +1,192 @@
+{
+  "set_id": "SET-0021",
+  "purchase_order": {
+    "po_number": {
+      "value": "PO-2026-0121",
+      "page": 1,
+      "quote": "PO Number: PO-2026-0121"
+    },
+    "po_date": {
+      "value": "2026-07-20",
+      "page": 1,
+      "quote": "PO Date: 2026-07-20"
+    },
+    "vendor_name": {
+      "value": "Meridian Lab Equipment",
+      "page": 1,
+      "quote": "Vendor: Meridian Lab Equipment (Vendor ID V004)"
+    },
+    "vendor_id": {
+      "value": "V004",
+      "page": 1,
+      "quote": "Vendor: Meridian Lab Equipment (Vendor ID V004)"
+    },
+    "contract_reference": {
+      "value": "C-V004-2026",
+      "page": 1,
+      "quote": "Contract Reference: C-V004-2026"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 60.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 60 as per contract C-V004-2026"
+    },
+    "total": {
+      "value": 985.45,
+      "page": 1,
+      "quote": "PO Total (USD): 985.45"
+    },
+    "lines": [
+      {
+        "sku": "SLD-STD",
+        "description": "Microscope slides, box of 72",
+        "quantity": 94,
+        "unit_price": 6.3,
+        "amount": 592.2,
+        "page": 1,
+        "quote": "SLD-STD    | Microscope slides, box of 72   |     94 |       6.30 |      592.20"
+      },
+      {
+        "sku": "TIP-200",
+        "description": "Pipette tips 200ul, rack 96",
+        "quantity": 65,
+        "unit_price": 6.05,
+        "amount": 393.25,
+        "page": 1,
+        "quote": "TIP-200    | Pipette tips 200ul, rack 96    |     65 |       6.05 |      393.25"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "goods_receipt": {
+    "grn_number": {
+      "value": "GRN-2026-0121",
+      "page": 1,
+      "quote": "GRN Number: GRN-2026-0121"
+    },
+    "receipt_date": {
+      "value": "2026-07-28",
+      "page": 1,
+      "quote": "Receipt Date: 2026-07-28"
+    },
+    "po_reference": {
+      "value": "PO-2026-0121",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0121"
+    },
+    "supplier_name": {
+      "value": "Meridian Lab Equipment",
+      "page": 1,
+      "quote": "Supplier: Meridian Lab Equipment"
+    },
+    "lines": [
+      {
+        "sku": "SLD-STD",
+        "quantity_ordered": 94,
+        "quantity_received": 94,
+        "condition": "Good",
+        "page": 1,
+        "quote": "SLD-STD    | Microscope slides, box of 72   |       94 |       94 | Good"
+      },
+      {
+        "sku": "TIP-200",
+        "quantity_ordered": 65,
+        "quantity_received": 65,
+        "condition": "Good",
+        "page": 1,
+        "quote": "TIP-200    | Pipette tips 200ul, rack 96    |       65 |       65 | Good"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "invoice": {
+    "invoice_number": {
+      "value": "INV-MLE-00121",
+      "page": 1,
+      "quote": "Invoice Number: INV-MLE-00121"
+    },
+    "invoice_date": {
+      "value": "2026-07-28",
+      "page": 1,
+      "quote": "Invoice Date: 2026-07-28"
+    },
+    "po_reference": {
+      "value": "PO-2026-0121",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0121"
+    },
+    "vendor_name": {
+      "value": "Meridian Lab Equipment",
+      "page": 1,
+      "quote": "Meridian Lab Equipment"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 60.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 60 (due 2026-09-26)"
+    },
+    "due_date": {
+      "value": "2026-09-26",
+      "page": 1,
+      "quote": "Payment Terms: Net 60 (due 2026-09-26)"
+    },
+    "bank_name": {
+      "value": "Habib Metro Bank",
+      "page": 1,
+      "quote": "Remit to: Habib Metro Bank, Account PK77 RERY 6034354453939460"
+    },
+    "bank_account": {
+      "value": "PK77 RERY 6034354453939460",
+      "page": 1,
+      "quote": "Remit to: Habib Metro Bank, Account PK77 RERY 6034354453939460"
+    },
+    "total": {
+      "value": 936.18,
+      "page": 1,
+      "quote": "Total Amount Due (USD): 936.18"
+    },
+    "lines": [
+      {
+        "sku": "SLD-STD",
+        "description": "Microscope slides, box of 72",
+        "quantity": 94,
+        "unit_price": 6.3,
+        "discount_pct": 5.0,
+        "line_total": 562.59,
+        "page": 1,
+        "quote": "SLD-STD    | Microscope slides, box of 72 |    94 |       6.30 |   5.0 |     562.59"
+      },
+      {
+        "sku": "TIP-200",
+        "description": "Pipette tips 200ul, rack 96",
+        "quantity": 65,
+        "unit_price": 6.05,
+        "discount_pct": 5.0,
+        "line_total": 373.59,
+        "page": 1,
+        "quote": "TIP-200    | Pipette tips 200ul, rack 96  |    65 |       6.05 |   5.0 |     373.59"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "citation_check": {
+    "checked": 28,
+    "valid": 28,
+    "invalid": [],
+    "sanity_issues": [],
+    "model": "openai/gpt-oss-120b",
+    "extract_attempts": 1
+  },
+  "injection_hits": [],
+  "latency_ms": 36932
+}

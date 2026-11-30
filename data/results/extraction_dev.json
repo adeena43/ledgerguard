@@ -1,0 +1,35 @@
+{
+  "sets": [
+    "SET-0001",
+    "SET-0002",
+    "SET-0003",
+    "SET-0004",
+    "SET-0005"
+  ],
+  "field_accuracy": {
+    "invoice.invoice_number": 1.0,
+    "invoice.invoice_date": 1.0,
+    "invoice.po_reference": 1.0,
+    "invoice.vendor_name": 1.0,
+    "invoice.payment_terms_days": 1.0,
+    "invoice.due_date": 1.0,
+    "invoice.bank_account": 1.0,
+    "invoice.total": 1.0,
+    "po.po_number": 1.0,
+    "po.po_date": 1.0,
+    "po.vendor_id": 1.0,
+    "po.payment_terms_days": 1.0,
+    "grn.grn_number": 1.0,
+    "grn.receipt_date": 1.0,
+    "invoice.lines.quantity": 1.0,
+    "invoice.lines.unit_price": 1.0,
+    "invoice.lines.discount_pct": 1.0,
+    "invoice.lines.line_total": 1.0,
+    "po.lines.quantity": 1.0,
+    "po.lines.unit_price": 1.0,
+    "grn.lines.quantity_received": 1.0
+  },
+  "overall": 1.0,
+  "citation_validity": 1.0,
+  "mean_latency_s": 55.2866
+}

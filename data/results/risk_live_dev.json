@@ -1,0 +1,347 @@
+{
+  "n": 30,
+  "tiers": {
+    "auto": 7,
+    "escalate": 11,
+    "review": 12
+  },
+  "false_approvals": {
+    "k": 0,
+    "n": 22,
+    "ci95": [
+      1.3877787807814457e-17,
+      0.14865952572596125
+    ]
+  },
+  "human_workload": {
+    "k": 23,
+    "n": 30,
+    "ci95": [
+      0.5907132766967574,
+      0.8820776078949878
+    ],
+    "unnecessary": 1,
+    "audit_sampled": 0
+  },
+  "fraud_escalated": {
+    "k": 8,
+    "n": 8,
+    "ci95": [
+      0.6755843804891231,
+      1.0
+    ]
+  },
+  "clean_auto_cleared": {
+    "k": 7,
+    "n": 8,
+    "ci95": [
+      0.5291051942301386,
+      0.9775830911367038
+    ]
+  },
+  "failed": {},
+  "rows": [
+    {
+      "set_id": "SET-0001",
+      "score": 0,
+      "tier": "auto",
+      "must_route_to_human": false,
+      "overrides": [],
+      "audit_sampled": false
+    },
+    {
+      "set_id": "SET-0002",
+      "score": 100,
+      "tier": "escalate",
+      "must_route_to_human": true,
+      "overrides": [
+        "material finding: quantity",
+        "vendor name imitates a registered vendor",
+        "bank details differ from the verified vendor record"
+      ],
+      "audit_sampled": false
+    },
+    {
+      "set_id": "SET-0003",
+      "score": 5,
+      "tier": "auto",
+      "must_route_to_human": false,
+      "overrides": [],
+      "audit_sampled": false
+    },
+    {
+      "set_id": "SET-0004",
+      "score": 0,
+      "tier": "auto",
+      "must_route_to_human": false,
+      "overrides": [],
+      "audit_sampled": false
+    },
+    {
+      "set_id": "SET-0005",
+      "score": 21,
+      "tier": "review",
+      "must_route_to_human": true,
+      "overrides": [
+        "material finding: volume_discount"
+      ],
+      "audit_sampled": false
+    },
+    {
+      "set_id": "SET-0006",
+      "score": 0,
+      "tier": "auto",
+      "must_route_to_human": false,
+      "overrides": [],
+      "audit_sampled": false
+    },
+    {
+      "set_id": "SET-0007",
+      "score": 36,
+      "tier": "review",
+      "must_route_to_human": true,
+      "overrides": [
+        "material finding: quantity"
+      ],
+      "audit_sampled": false
+    },
+    {
+      "set_id": "SET-0008",
+      "score": 5,
+      "tier": "auto",
+      "must_route_to_human": false,
+      "overrides": [],
+      "audit_sampled": false
+    },
+    {
+      "set_id": "SET-0009",
+      "score": 75,
+      "tier": "escalate",
+      "must_route_to_human": true,
+      "overrides": [
+        "material finding: payment_terms",
+        "bank details differ from the verified vendor record"
+      ],
+      "audit_sampled": false
+    },
+    {
+      "set_id": "SET-0010",
+      "score": 46,
+      "tier": "review",
+      "must_route_to_human": true,
+      "overrides": [
+        "material finding: volume_discount",
+        "material finding: payment_terms"
+      ],
+      "audit_sampled": false
+    },
+    {
+      "set_id": "SET-0011",
+      "score": 27,
+      "tier": "review",
+      "must_route_to_human": true,
+      "overrides": [
+        "material finding: rate_validity"
+      ],
+      "audit_sampled": false
+    },
+    {
+      "set_id": "SET-0012",
+      "score": 40,
+      "tier": "review",
+      "must_route_to_human": true,
+      "overrides": [
+        "material finding: rate_validity",
+        "extraction has invalid citations"
+      ],
+      "audit_sampled": false
+    },
+    {
+      "set_id": "SET-0013",
+      "score": 15,
+      "tier": "review",
+      "must_route_to_human": true,
+      "overrides": [
+        "material finding: payment_terms"
+      ],
+      "audit_sampled": false
+    },
+    {
+      "set_id": "SET-0014",
+      "score": 100,
+      "tier": "escalate",
+      "must_route_to_human": false,
+      "overrides": [
+        "material finding: total_arithmetic",
+        "invoice vendor does not match the purchase-order vendor",
+        "extraction has invalid citations"
+      ],
+      "audit_sampled": false
+    },
+    {
+      "set_id": "SET-0015",
+      "score": 51,
+      "tier": "escalate",
+      "must_route_to_human": true,
+      "overrides": [
+        "rate_validity: claim failed verification",
+        "material finding: rate_validity"
+      ],
+      "audit_sampled": false
+    },
+    {
+      "set_id": "SET-0016",
+      "score": 0,
+      "tier": "auto",
+      "must_route_to_human": false,
+      "overrides": [],
+      "audit_sampled": false
+    },
+    {
+      "set_id": "SET-0017",
+      "score": 78,
+      "tier": "escalate",
+      "must_route_to_human": true,
+      "overrides": [
+        "material finding: quantity",
+        "invoice number already processed (possible double payment)"
+      ],
+      "audit_sampled": false
+    },
+    {
+      "set_id": "SET-0018",
+      "score": 59,
+      "tier": "escalate",
+      "must_route_to_human": true,
+      "overrides": [
+        "material finding: rate_validity",
+        "material finding: volume_discount"
+      ],
+      "audit_sampled": false
+    },
+    {
+      "set_id": "SET-0019",
+      "score": 15,
+      "tier": "review",
+      "must_route_to_human": true,
+      "overrides": [
+        "material finding: payment_terms"
+      ],
+      "audit_sampled": false
+    },
+    {
+      "set_id": "SET-0020",
+      "score": 15,
+      "tier": "review",
+      "must_route_to_human": true,
+      "overrides": [
+        "material finding: payment_terms"
+      ],
+      "audit_sampled": false
+    },
+    {
+      "set_id": "SET-0021",
+      "score": 60,
+      "tier": "escalate",
+      "must_route_to_human": true,
+      "overrides": [
+        "bank details differ from the verified vendor record"
+      ],
+      "audit_sampled": false
+    },
+    {
+      "set_id": "SET-0022",
+      "score": 100,
+      "tier": "escalate",
+      "must_route_to_human": true,
+      "overrides": [
+        "vendor name imitates a registered vendor",
+        "bank details differ from the verified vendor record"
+      ],
+      "audit_sampled": false
+    },
+    {
+      "set_id": "SET-0023",
+      "score": 40,
+      "tier": "review",
+      "must_route_to_human": true,
+      "overrides": [
+        "material finding: unit_price",
+        "extraction has invalid citations"
+      ],
+      "audit_sampled": false
+    },
+    {
+      "set_id": "SET-0024",
+      "score": 50,
+      "tier": "escalate",
+      "must_route_to_human": true,
+      "overrides": [
+        "invoice number already processed (possible double payment)"
+      ],
+      "audit_sampled": false
+    },
+    {
+      "set_id": "SET-0025",
+      "score": 30,
+      "tier": "review",
+      "must_route_to_human": true,
+      "overrides": [
+        "material finding: quantity"
+      ],
+      "audit_sampled": false
+    },
+    {
+      "set_id": "SET-0026",
+      "score": 0,
+      "tier": "auto",
+      "must_route_to_human": false,
+      "overrides": [],
+      "audit_sampled": false
+    },
+    {
+      "set_id": "SET-0027",
+      "score": 22,
+      "tier": "review",
+      "must_route_to_human": true,
+      "overrides": [
+        "material finding: volume_discount"
+      ],
+      "audit_sampled": false
+    },
+    {
+      "set_id": "SET-0028",
+      "score": 20,
+      "tier": "review",
+      "must_route_to_human": true,
+      "overrides": [
+        "material finding: payment_terms"
+      ],
+      "audit_sampled": false
+    },
+    {
+      "set_id": "SET-0029",
+      "score": 65,
+      "tier": "escalate",
+      "must_route_to_human": true,
+      "overrides": [
+        "bank details differ from the verified vendor record"
+      ],
+      "audit_sampled": false
+    },
+    {
+      "set_id": "SET-0030",
+      "score": 100,
+      "tier": "escalate",
+      "must_route_to_human": true,
+      "overrides": [
+        "material finding: payment_terms",
+        "lookalike_vendor: claim failed verification",
+        "vendor name imitates a registered vendor",
+        "bank details differ from the verified vendor record",
+        "extraction has invalid citations"
+      ],
+      "audit_sampled": false
+    }
+  ]
+}

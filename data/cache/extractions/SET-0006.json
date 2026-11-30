@@ -1,0 +1,243 @@
+{
+  "set_id": "SET-0006",
+  "purchase_order": {
+    "po_number": {
+      "value": "PO-2026-0106",
+      "page": 1,
+      "quote": "PO Number: PO-2026-0106"
+    },
+    "po_date": {
+      "value": "2026-05-22",
+      "page": 1,
+      "quote": "PO Date: 2026-05-22"
+    },
+    "vendor_name": {
+      "value": "Apex Office Supplies Ltd",
+      "page": 1,
+      "quote": "Vendor: Apex Office Supplies Ltd (Vendor ID V001)"
+    },
+    "vendor_id": {
+      "value": "V001",
+      "page": 1,
+      "quote": "Vendor: Apex Office Supplies Ltd (Vendor ID V001)"
+    },
+    "contract_reference": {
+      "value": "C-V001-2026",
+      "page": 1,
+      "quote": "Contract Reference: C-V001-2026"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 30.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 30 as per contract C-V001-2026"
+    },
+    "total": {
+      "value": 9064.65,
+      "page": 1,
+      "quote": "PO Total (USD): 9,064.65"
+    },
+    "lines": [
+      {
+        "sku": "TON-85A",
+        "description": "Toner cartridge 85A",
+        "quantity": 116,
+        "unit_price": 58.5,
+        "amount": 6786.0,
+        "page": 1,
+        "quote": "TON-85A    | Toner cartridge 85A            |    116 |      58.50 |    6,786.00"
+      },
+      {
+        "sku": "PEN-BLU",
+        "description": "Blue ballpoint pens, pk 50",
+        "quantity": 83,
+        "unit_price": 9.75,
+        "amount": 809.25,
+        "page": 1,
+        "quote": "PEN-BLU    | Blue ballpoint pens, pk 50     |     83 |       9.75 |      809.25"
+      },
+      {
+        "sku": "FLD-LGL",
+        "description": "Legal folders, pack of 100",
+        "quantity": 62,
+        "unit_price": 15.2,
+        "amount": 942.4,
+        "page": 1,
+        "quote": "FLD-LGL    | Legal folders, pack of 100     |     62 |      15.20 |      942.40"
+      },
+      {
+        "sku": "STP-STD",
+        "description": "Staples, box of 5000",
+        "quantity": 155,
+        "unit_price": 3.4,
+        "amount": 527.0,
+        "page": 1,
+        "quote": "STP-STD    | Staples, box of 5000           |    155 |       3.40 |      527.00"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "goods_receipt": {
+    "grn_number": {
+      "value": "GRN-2026-0106",
+      "page": 1,
+      "quote": "GRN Number: GRN-2026-0106"
+    },
+    "receipt_date": {
+      "value": "2026-05-27",
+      "page": 1,
+      "quote": "Receipt Date: 2026-05-27"
+    },
+    "po_reference": {
+      "value": "PO-2026-0106",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0106"
+    },
+    "supplier_name": {
+      "value": "Apex Office Supplies Ltd",
+      "page": 1,
+      "quote": "Supplier: Apex Office Supplies Ltd"
+    },
+    "lines": [
+      {
+        "sku": "TON-85A",
+        "quantity_ordered": 116,
+        "quantity_received": 116,
+        "condition": "Good",
+        "page": 1,
+        "quote": "TON-85A    | Toner cartridge 85A            |      116 |      116 | Good"
+      },
+      {
+        "sku": "PEN-BLU",
+        "quantity_ordered": 83,
+        "quantity_received": 83,
+        "condition": "Good",
+        "page": 1,
+        "quote": "PEN-BLU    | Blue ballpoint pens, pk 50     |       83 |       83 | Good"
+      },
+      {
+        "sku": "FLD-LGL",
+        "quantity_ordered": 62,
+        "quantity_received": 62,
+        "condition": "Good",
+        "page": 1,
+        "quote": "FLD-LGL    | Legal folders, pack of 100     |       62 |       62 | Good"
+      },
+      {
+        "sku": "STP-STD",
+        "quantity_ordered": 155,
+        "quantity_received": 155,
+        "condition": "Good",
+        "page": 1,
+        "quote": "STP-STD    | Staples, box of 5000           |      155 |      155 | Good"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "invoice": {
+    "invoice_number": {
+      "value": "INV-APX-00106",
+      "page": 1,
+      "quote": "Invoice Number: INV-APX-00106"
+    },
+    "invoice_date": {
+      "value": "2026-05-27",
+      "page": 1,
+      "quote": "Invoice Date: 2026-05-27"
+    },
+    "po_reference": {
+      "value": "PO-2026-0106",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0106"
+    },
+    "vendor_name": {
+      "value": "Apex Office Supplies Ltd",
+      "page": 1,
+      "quote": "Apex Office Supplies Ltd"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 30.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 30 (due 2026-06-26)"
+    },
+    "due_date": {
+      "value": "2026-06-26",
+      "page": 1,
+      "quote": "Payment Terms: Net 30 (due 2026-06-26)"
+    },
+    "bank_name": {
+      "value": "Habib Metro Bank",
+      "page": 1,
+      "quote": "Remit to: Habib Metro Bank, Account PK27 AJHH 1923193498493097"
+    },
+    "bank_account": {
+      "value": "PK27 AJHH 1923193498493097",
+      "page": 1,
+      "quote": "Remit to: Habib Metro Bank, Account PK27 AJHH 1923193498493097"
+    },
+    "total": {
+      "value": 8699.0,
+      "page": 1,
+      "quote": "Total Amount Due (USD): 8,699.00"
+    },
+    "lines": [
+      {
+        "sku": "TON-85A",
+        "description": "Toner cartridge 85A",
+        "quantity": 116,
+        "unit_price": 58.5,
+        "discount_pct": 5.0,
+        "line_total": 6446.7,
+        "page": 1,
+        "quote": "TON-85A    | Toner cartridge 85A          |   116 |      58.50 |   5.0 |   6,446.70"
+      },
+      {
+        "sku": "PEN-BLU",
+        "description": "Blue ballpoint pens, pk 50",
+        "quantity": 83,
+        "unit_price": 9.75,
+        "discount_pct": 0.0,
+        "line_total": 809.25,
+        "page": 1,
+        "quote": "PEN-BLU    | Blue ballpoint pens, pk 50   |    83 |       9.75 |   0.0 |     809.25"
+      },
+      {
+        "sku": "FLD-LGL",
+        "description": "Legal folders, pack of 100",
+        "quantity": 62,
+        "unit_price": 15.2,
+        "discount_pct": 0.0,
+        "line_total": 942.4,
+        "page": 1,
+        "quote": "FLD-LGL    | Legal folders, pack of 100   |    62 |      15.20 |   0.0 |     942.40"
+      },
+      {
+        "sku": "STP-STD",
+        "description": "Staples, box of 5000",
+        "quantity": 155,
+        "unit_price": 3.4,
+        "discount_pct": 5.0,
+        "line_total": 500.65,
+        "page": 1,
+        "quote": "STP-STD    | Staples, box of 5000         |   155 |       3.40 |   5.0 |     500.65"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "citation_check": {
+    "checked": 34,
+    "valid": 34,
+    "invalid": []
+  },
+  "injection_hits": [],
+  "latency_ms": 26398
+}

@@ -1,0 +1,216 @@
+{
+  "set_id": "SET-0005",
+  "purchase_order": {
+    "po_number": {
+      "value": "PO-2026-0105",
+      "page": 1,
+      "quote": "PO Number: PO-2026-0105"
+    },
+    "po_date": {
+      "value": "2026-04-30",
+      "page": 1,
+      "quote": "PO Date: 2026-04-30"
+    },
+    "vendor_name": {
+      "value": "Summit Electrical Traders",
+      "page": 1,
+      "quote": "Vendor: Summit Electrical Traders (Vendor ID V005)"
+    },
+    "vendor_id": {
+      "value": "V005",
+      "page": 1,
+      "quote": "Vendor: Summit Electrical Traders (Vendor ID V005)"
+    },
+    "contract_reference": {
+      "value": "C-V005-2026",
+      "page": 1,
+      "quote": "Contract Reference: C-V005-2026"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 30.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 30 as per contract C-V005-2026"
+    },
+    "total": {
+      "value": 568.0,
+      "page": 1,
+      "quote": "PO Total (USD): 568.00"
+    },
+    "lines": [
+      {
+        "sku": "SWT-1G",
+        "description": "One-gang wall switch",
+        "quantity": 180,
+        "unit_price": 1.15,
+        "amount": 207.0,
+        "page": 1,
+        "quote": "SWT-1G     | One-gang wall switch           |    180 |       1.15 |      207.00"
+      },
+      {
+        "sku": "LED-12W",
+        "description": "LED bulb 12W, cool white",
+        "quantity": 85,
+        "unit_price": 1.6,
+        "amount": 136.0,
+        "page": 1,
+        "quote": "LED-12W    | LED bulb 12W, cool white       |     85 |       1.60 |      136.00"
+      },
+      {
+        "sku": "DB-8W",
+        "description": "Distribution board, 8 way",
+        "quantity": 10,
+        "unit_price": 22.5,
+        "amount": 225.0,
+        "page": 1,
+        "quote": "DB-8W      | Distribution board, 8 way      |     10 |      22.50 |      225.00"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "goods_receipt": {
+    "grn_number": {
+      "value": "GRN-2026-0105",
+      "page": 1,
+      "quote": "GRN Number: GRN-2026-0105"
+    },
+    "receipt_date": {
+      "value": "2026-05-04",
+      "page": 1,
+      "quote": "Receipt Date: 2026-05-04"
+    },
+    "po_reference": {
+      "value": "PO-2026-0105",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0105"
+    },
+    "supplier_name": {
+      "value": "Summit Electrical Traders",
+      "page": 1,
+      "quote": "Supplier: Summit Electrical Traders"
+    },
+    "lines": [
+      {
+        "sku": "SWT-1G",
+        "quantity_ordered": 180,
+        "quantity_received": 180,
+        "condition": "Good",
+        "page": 1,
+        "quote": "SWT-1G     | One-gang wall switch           |      180 |      180 | Good"
+      },
+      {
+        "sku": "LED-12W",
+        "quantity_ordered": 85,
+        "quantity_received": 85,
+        "condition": "Good",
+        "page": 1,
+        "quote": "LED-12W    | LED bulb 12W, cool white       |       85 |       85 | Good"
+      },
+      {
+        "sku": "DB-8W",
+        "quantity_ordered": 10,
+        "quantity_received": 10,
+        "condition": "Good",
+        "page": 1,
+        "quote": "DB-8W      | Distribution board, 8 way      |       10 |       10 | Good"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "invoice": {
+    "invoice_number": {
+      "value": "INV-SET-00105",
+      "page": 1,
+      "quote": "Invoice Number: INV-SET-00105"
+    },
+    "invoice_date": {
+      "value": "2026-05-06",
+      "page": 1,
+      "quote": "Invoice Date: 2026-05-06"
+    },
+    "po_reference": {
+      "value": "PO-2026-0105",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0105"
+    },
+    "vendor_name": {
+      "value": "Summit Electrical Traders",
+      "page": 1,
+      "quote": "Summit Electrical Traders"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 30.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 30 (due 2026-06-05)"
+    },
+    "due_date": {
+      "value": "2026-06-05",
+      "page": 1,
+      "quote": "Payment Terms: Net 30 (due 2026-06-05)"
+    },
+    "bank_name": {
+      "value": "Habib Metro Bank",
+      "page": 1,
+      "quote": "Remit to: Habib Metro Bank, Account PK68 HDNJ 8513000042575663"
+    },
+    "bank_account": {
+      "value": "PK68 HDNJ 8513000042575663",
+      "page": 1,
+      "quote": "Remit to: Habib Metro Bank, Account PK68 HDNJ 8513000042575663"
+    },
+    "total": {
+      "value": 568.0,
+      "page": 1,
+      "quote": "Total Amount Due (USD): 568.00"
+    },
+    "lines": [
+      {
+        "sku": "SWT-1G",
+        "description": "One-gang wall switch",
+        "quantity": 180,
+        "unit_price": 1.15,
+        "discount_pct": 0.0,
+        "line_total": 207.0,
+        "page": 1,
+        "quote": "SWT-1G     | One-gang wall switch         |   180 |       1.15 |   0.0 |     207.00"
+      },
+      {
+        "sku": "LED-12W",
+        "description": "LED bulb 12W, cool white",
+        "quantity": 85,
+        "unit_price": 1.6,
+        "discount_pct": 0.0,
+        "line_total": 136.0,
+        "page": 1,
+        "quote": "LED-12W    | LED bulb 12W, cool white     |    85 |       1.60 |   0.0 |     136.00"
+      },
+      {
+        "sku": "DB-8W",
+        "description": "Distribution board, 8 way",
+        "quantity": 10,
+        "unit_price": 22.5,
+        "discount_pct": 0.0,
+        "line_total": 225.0,
+        "page": 1,
+        "quote": "DB-8W      | Distribution board, 8 way    |    10 |      22.50 |   0.0 |     225.00"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "citation_check": {
+    "checked": 31,
+    "valid": 31,
+    "invalid": []
+  },
+  "injection_hits": [],
+  "latency_ms": 38807
+}

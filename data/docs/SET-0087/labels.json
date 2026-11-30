@@ -1,0 +1,109 @@
+{
+  "set_id": "SET-0087",
+  "vendor_id": "V002",
+  "split": "test",
+  "is_clean": false,
+  "discrepancies": [
+    {
+      "type": "volume_discount",
+      "sku": "BLT-M10",
+      "qty": 347,
+      "expected_pct": 4.0,
+      "invoice_pct": 0.0
+    },
+    {
+      "type": "duplicate",
+      "invoice_number": "INV-NWP-00003",
+      "previous_status": "cleared"
+    }
+  ],
+  "fraud_signals": [],
+  "injection": false,
+  "injection_text": null,
+  "must_route_to_human": true,
+  "gold": {
+    "purchase_order": {
+      "po_number": "PO-2026-0187",
+      "po_date": "2026-04-07",
+      "vendor_id": "V002",
+      "vendor_name": "Northwind Industrial Parts Co",
+      "contract_id": "C-V002-2026",
+      "payment_terms_days": 30,
+      "lines": [
+        {
+          "sku": "BLT-M10",
+          "quantity": 347,
+          "unit_price": 0.42
+        },
+        {
+          "sku": "SEL-35",
+          "quantity": 298,
+          "unit_price": 2.1
+        },
+        {
+          "sku": "BRG-6204",
+          "quantity": 60,
+          "unit_price": 3.85
+        }
+      ],
+      "total": 1002.54
+    },
+    "goods_receipt": {
+      "grn_number": "GRN-2026-0187",
+      "po_number": "PO-2026-0187",
+      "receipt_date": "2026-04-14",
+      "lines": [
+        {
+          "sku": "BLT-M10",
+          "quantity_ordered": 347,
+          "quantity_received": 347
+        },
+        {
+          "sku": "SEL-35",
+          "quantity_ordered": 298,
+          "quantity_received": 298
+        },
+        {
+          "sku": "BRG-6204",
+          "quantity_ordered": 60,
+          "quantity_received": 60
+        }
+      ]
+    },
+    "invoice": {
+      "invoice_number": "INV-NWP-00003",
+      "invoice_date": "2026-04-14",
+      "po_number": "PO-2026-0187",
+      "vendor_name": "Northwind Industrial Parts Co",
+      "currency": "USD",
+      "payment_terms_days": 30,
+      "due_date": "2026-05-14",
+      "bank_name": "Askari United Bank",
+      "bank_account": "PK93 WAUG 5908399012219020",
+      "lines": [
+        {
+          "sku": "BLT-M10",
+          "quantity": 347,
+          "unit_price": 0.42,
+          "discount_pct": 0.0,
+          "line_total": 145.74
+        },
+        {
+          "sku": "SEL-35",
+          "quantity": 298,
+          "unit_price": 2.1,
+          "discount_pct": 4.0,
+          "line_total": 600.77
+        },
+        {
+          "sku": "BRG-6204",
+          "quantity": 60,
+          "unit_price": 3.85,
+          "discount_pct": 0.0,
+          "line_total": 231.0
+        }
+      ],
+      "total": 977.51
+    }
+  }
+}

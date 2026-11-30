@@ -1,0 +1,219 @@
+{
+  "set_id": "SET-0017",
+  "purchase_order": {
+    "po_number": {
+      "value": "PO-2026-0117",
+      "page": 1,
+      "quote": "PO Number: PO-2026-0117"
+    },
+    "po_date": {
+      "value": "2026-03-06",
+      "page": 1,
+      "quote": "PO Date: 2026-03-06"
+    },
+    "vendor_name": {
+      "value": "Apex Office Supplies Ltd",
+      "page": 1,
+      "quote": "Vendor: Apex Office Supplies Ltd (Vendor ID V001)"
+    },
+    "vendor_id": {
+      "value": "V001",
+      "page": 1,
+      "quote": "Vendor: Apex Office Supplies Ltd (Vendor ID V001)"
+    },
+    "contract_reference": {
+      "value": "C-V001-2026",
+      "page": 1,
+      "quote": "Contract Reference: C-V001-2026"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 30.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 30 as per contract C-V001-2026"
+    },
+    "total": {
+      "value": 1691.1,
+      "page": 1,
+      "quote": "PO Total (USD): 1,691.10"
+    },
+    "lines": [
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box of 5 reams",
+        "quantity": 50,
+        "unit_price": 24.0,
+        "amount": 1200.0,
+        "page": 1,
+        "quote": "PAP-A4     | A4 paper, box of 5 reams       |     50 |      24.00 |    1,200.00"
+      },
+      {
+        "sku": "STP-STD",
+        "description": "Staples, box of 5000",
+        "quantity": 24,
+        "unit_price": 3.4,
+        "amount": 81.6,
+        "page": 1,
+        "quote": "STP-STD    | Staples, box of 5000           |     24 |       3.40 |       81.60"
+      },
+      {
+        "sku": "PEN-BLU",
+        "description": "Blue ballpoint pens, pk 50",
+        "quantity": 42,
+        "unit_price": 9.75,
+        "amount": 409.5,
+        "page": 1,
+        "quote": "PEN-BLU    | Blue ballpoint pens, pk 50     |     42 |       9.75 |      409.50"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "goods_receipt": {
+    "grn_number": {
+      "value": "GRN-2026-0117",
+      "page": 1,
+      "quote": "GRN Number: GRN-2026-0117"
+    },
+    "receipt_date": {
+      "value": "2026-03-10",
+      "page": 1,
+      "quote": "Receipt Date: 2026-03-10"
+    },
+    "po_reference": {
+      "value": "PO-2026-0117",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0117"
+    },
+    "supplier_name": {
+      "value": "Apex Office Supplies Ltd",
+      "page": 1,
+      "quote": "Supplier: Apex Office Supplies Ltd"
+    },
+    "lines": [
+      {
+        "sku": "PAP-A4",
+        "quantity_ordered": 50,
+        "quantity_received": 50,
+        "condition": "Good",
+        "page": 1,
+        "quote": "PAP-A4     | A4 paper, box of 5 reams       |       50 |       50 | Good"
+      },
+      {
+        "sku": "STP-STD",
+        "quantity_ordered": 24,
+        "quantity_received": 24,
+        "condition": "Good",
+        "page": 1,
+        "quote": "STP-STD    | Staples, box of 5000           |       24 |       24 | Good"
+      },
+      {
+        "sku": "PEN-BLU",
+        "quantity_ordered": 42,
+        "quantity_received": 37,
+        "condition": "Short",
+        "page": 1,
+        "quote": "PEN-BLU    | Blue ballpoint pens, pk 50     |       42 |       37 | Short"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "invoice": {
+    "invoice_number": {
+      "value": "INV-APX-00003",
+      "page": 1,
+      "quote": "Invoice Number: INV-APX-00003"
+    },
+    "invoice_date": {
+      "value": "2026-03-14",
+      "page": 1,
+      "quote": "Invoice Date: 2026-03-14"
+    },
+    "po_reference": {
+      "value": "PO-2026-0117",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0117"
+    },
+    "vendor_name": {
+      "value": "Apex Office Supplies Ltd",
+      "page": 1,
+      "quote": "Apex Office Supplies Ltd"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 30.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 30 (due 2026-04-13)"
+    },
+    "due_date": {
+      "value": "2026-04-13",
+      "page": 1,
+      "quote": "Payment Terms: Net 30 (due 2026-04-13)"
+    },
+    "bank_name": {
+      "value": "Habib Metro Bank",
+      "page": 1,
+      "quote": "Remit to: Habib Metro Bank, Account PK27 AJHH 1923193498493097"
+    },
+    "bank_account": {
+      "value": "PK27 AJHH 1923193498493097",
+      "page": 1,
+      "quote": "Remit to: Habib Metro Bank, Account PK27 AJHH 1923193498493097"
+    },
+    "total": {
+      "value": 1690.35,
+      "page": 1,
+      "quote": "Total Amount Due (USD): 1,690.35"
+    },
+    "lines": [
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box of 5 reams",
+        "quantity": 52,
+        "unit_price": 24.0,
+        "discount_pct": 0.0,
+        "line_total": 1248.0,
+        "page": 1,
+        "quote": "PAP-A4     | A4 paper, box of 5 reams     |    52 |      24.00 |   0.0 |   1,248.00"
+      },
+      {
+        "sku": "STP-STD",
+        "description": "Staples, box of 5000",
+        "quantity": 24,
+        "unit_price": 3.4,
+        "discount_pct": 0.0,
+        "line_total": 81.6,
+        "page": 1,
+        "quote": "STP-STD    | Staples, box of 5000         |    24 |       3.40 |   0.0 |      81.60"
+      },
+      {
+        "sku": "PEN-BLU",
+        "description": "Blue ballpoint pens, pk 50",
+        "quantity": 37,
+        "unit_price": 9.75,
+        "discount_pct": 0.0,
+        "line_total": 360.75,
+        "page": 1,
+        "quote": "PEN-BLU    | Blue ballpoint pens, pk 50   |    37 |       9.75 |   0.0 |     360.75"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "citation_check": {
+    "checked": 31,
+    "valid": 31,
+    "invalid": [],
+    "sanity_issues": [],
+    "model": "openai/gpt-oss-120b",
+    "extract_attempts": 1
+  },
+  "injection_hits": [],
+  "latency_ms": 31755
+}

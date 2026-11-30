@@ -1,0 +1,182 @@
+{
+  "vendor_id": "V002",
+  "method": "agent",
+  "terms": {
+    "vendor_id": "V002",
+    "base_contract_id": "C-V002-2026",
+    "term_start": "2026-01-01",
+    "term_end": "2026-12-31",
+    "rates": [
+      {
+        "sku": "BRG-6204",
+        "unit_price": 3.85,
+        "valid_from": "2026-01-01",
+        "contract_id": "C-V002-2026",
+        "section_id": "3",
+        "page": 1,
+        "quote": "SKU        | Description                    | Unit  |  Unit Price"
+      },
+      {
+        "sku": "BLT-M10",
+        "unit_price": 0.42,
+        "valid_from": "2026-01-01",
+        "contract_id": "C-V002-2026",
+        "section_id": "3",
+        "page": 1,
+        "quote": "SKU        | Description                    | Unit  |  Unit Price"
+      },
+      {
+        "sku": "NUT-M10",
+        "unit_price": 0.11,
+        "valid_from": "2026-01-01",
+        "contract_id": "C-V002-2026",
+        "section_id": "3",
+        "page": 1,
+        "quote": "SKU        | Description                    | Unit  |  Unit Price"
+      },
+      {
+        "sku": "SEL-35",
+        "unit_price": 2.1,
+        "valid_from": "2026-01-01",
+        "contract_id": "C-V002-2026",
+        "section_id": "3",
+        "page": 1,
+        "quote": "SKU        | Description                    | Unit  |  Unit Price"
+      },
+      {
+        "sku": "BLT-V45",
+        "unit_price": 6.75,
+        "valid_from": "2026-01-01",
+        "contract_id": "C-V002-2026",
+        "section_id": "3",
+        "page": 1,
+        "quote": "SKU        | Description                    | Unit  |  Unit Price"
+      },
+      {
+        "sku": "BRG-6204",
+        "unit_price": 3.39,
+        "valid_from": "2026-07-01",
+        "contract_id": "C-V002-2026-A1",
+        "section_id": "2",
+        "page": 1,
+        "quote": "SKU        | Description                    |  Old Price |  New Price"
+      },
+      {
+        "sku": "BLT-M10",
+        "unit_price": 0.44,
+        "valid_from": "2026-07-01",
+        "contract_id": "C-V002-2026-A1",
+        "section_id": "2",
+        "page": 1,
+        "quote": "SKU        | Description                    |  Old Price |  New Price"
+      }
+    ],
+    "payment_terms": [
+      {
+        "days": 30,
+        "valid_from": "2026-01-01",
+        "contract_id": "C-V002-2026",
+        "section_id": "5",
+        "page": 1,
+        "quote": "The Buyer shall pay each correct and undisputed invoice within 30 days of the invoice date (Net 30)."
+      },
+      {
+        "days": 45,
+        "valid_from": "2026-07-01",
+        "contract_id": "C-V002-2026-A1",
+        "section_id": "3",
+        "page": 1,
+        "quote": "From 2026-07-01, Section 5 of the Agreement is amended so that the Buyer shall pay each correct invoice within 45 days of the invoice date (Net 45)."
+      }
+    ],
+    "discount_threshold_units": {
+      "value": "200",
+      "contract_id": "C-V002-2026",
+      "section_id": "4",
+      "page": 1,
+      "quote": "A discount of 4 percent applies to any invoice line where the quantity invoiced is 200 units or more."
+    },
+    "discount_pct": {
+      "value": "4",
+      "contract_id": "C-V002-2026",
+      "section_id": "4",
+      "page": 1,
+      "quote": "A discount of 4 percent applies to any invoice line where the quantity invoiced is 200 units or more."
+    },
+    "bank_change_rule": {
+      "value": "Any change of bank details must be requested in writing on company letterhead and confirmed by a call-back to a known contact before it takes effect.",
+      "contract_id": "C-V002-2026",
+      "section_id": "6",
+      "page": 1,
+      "quote": "Any change of bank details must be requested in writing on company letterhead and confirmed by a call-back to a known contact before it takes effect."
+    }
+  },
+  "tool_calls": [
+    "list_contracts(=)",
+    "read_clause(contract_id=C-V002-2026, section_id=2)",
+    "read_clause(contract_id=C-V002-2026, section_id=3)",
+    "read_clause(contract_id=C-V002-2026, section_id=4)",
+    "read_clause(contract_id=C-V002-2026, section_id=5)",
+    "topup:read_clause(contract_id=C-V002-2026, section_id=6)",
+    "topup:read_clause(contract_id=C-V002-2026-A1, section_id=2)",
+    "topup:read_clause(contract_id=C-V002-2026-A1, section_id=3)"
+  ],
+  "citation_check": {
+    "checked": 12,
+    "valid": 5,
+    "invalid": [
+      {
+        "field": "rate BRG-6204@2026-01-01",
+        "contract_id": "C-V002-2026",
+        "page": 1,
+        "quote": "SKU        | Description                    | Unit  |  Unit Price",
+        "error": "value(s) [3.85] not in quote"
+      },
+      {
+        "field": "rate BLT-M10@2026-01-01",
+        "contract_id": "C-V002-2026",
+        "page": 1,
+        "quote": "SKU        | Description                    | Unit  |  Unit Price",
+        "error": "value(s) [0.42] not in quote"
+      },
+      {
+        "field": "rate NUT-M10@2026-01-01",
+        "contract_id": "C-V002-2026",
+        "page": 1,
+        "quote": "SKU        | Description                    | Unit  |  Unit Price",
+        "error": "value(s) [0.11] not in quote"
+      },
+      {
+        "field": "rate SEL-35@2026-01-01",
+        "contract_id": "C-V002-2026",
+        "page": 1,
+        "quote": "SKU        | Description                    | Unit  |  Unit Price",
+        "error": "value(s) [2.1] not in quote"
+      },
+      {
+        "field": "rate BLT-V45@2026-01-01",
+        "contract_id": "C-V002-2026",
+        "page": 1,
+        "quote": "SKU        | Description                    | Unit  |  Unit Price",
+        "error": "value(s) [6.75] not in quote"
+      },
+      {
+        "field": "rate BRG-6204@2026-07-01",
+        "contract_id": "C-V002-2026-A1",
+        "page": 1,
+        "quote": "SKU        | Description                    |  Old Price |  New Price",
+        "error": "value(s) [3.39] not in quote"
+      },
+      {
+        "field": "rate BLT-M10@2026-07-01",
+        "contract_id": "C-V002-2026-A1",
+        "page": 1,
+        "quote": "SKU        | Description                    |  Old Price |  New Price",
+        "error": "value(s) [0.44] not in quote"
+      }
+    ],
+    "completeness_gaps": []
+  },
+  "latency_ms": 35845,
+  "cached": false
+}

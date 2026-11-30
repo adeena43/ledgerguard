@@ -1,0 +1,189 @@
+{
+  "set_id": "SET-0003",
+  "purchase_order": {
+    "po_number": {
+      "value": "PO-2026-0103",
+      "page": 1,
+      "quote": "PO Number: PO-2026-0103"
+    },
+    "po_date": {
+      "value": "2026-02-26",
+      "page": 1,
+      "quote": "PO Date: 2026-02-26"
+    },
+    "vendor_name": {
+      "value": "Greenleaf Cleaning Supplies",
+      "page": 1,
+      "quote": "Vendor: Greenleaf Cleaning Supplies (Vendor ID V006)"
+    },
+    "vendor_id": {
+      "value": "V006",
+      "page": 1,
+      "quote": "Vendor: Greenleaf Cleaning Supplies (Vendor ID V006)"
+    },
+    "contract_reference": {
+      "value": "C-V006-2026",
+      "page": 1,
+      "quote": "Contract Reference: C-V006-2026"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 30.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 30 as per contract C-V006-2026"
+    },
+    "total": {
+      "value": 902.0,
+      "page": 1,
+      "quote": "PO Total (USD): 902.00"
+    },
+    "lines": [
+      {
+        "sku": "TWL-PPR",
+        "description": "Paper towels, pack of 12",
+        "quantity": 72,
+        "unit_price": 7.9,
+        "amount": 568.8,
+        "page": 1,
+        "quote": "TWL-PPR    | Paper towels, pack of 12       |     72 |       7.90 |      568.80"
+      },
+      {
+        "sku": "DET-5L",
+        "description": "Floor detergent 5L",
+        "quantity": 49,
+        "unit_price": 6.8,
+        "amount": 333.2,
+        "page": 1,
+        "quote": "DET-5L     | Floor detergent 5L             |     49 |       6.80 |      333.20"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "goods_receipt": {
+    "grn_number": {
+      "value": "GRN-2026-0103",
+      "page": 1,
+      "quote": "GRN Number: GRN-2026-0103"
+    },
+    "receipt_date": {
+      "value": "2026-03-02",
+      "page": 1,
+      "quote": "Receipt Date: 2026-03-02"
+    },
+    "po_reference": {
+      "value": "PO-2026-0103",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0103"
+    },
+    "supplier_name": {
+      "value": "Greenleaf Cleaning Supplies",
+      "page": 1,
+      "quote": "Supplier: Greenleaf Cleaning Supplies"
+    },
+    "lines": [
+      {
+        "sku": "TWL-PPR",
+        "quantity_ordered": 72,
+        "quantity_received": 68,
+        "condition": "Short",
+        "page": 1,
+        "quote": "TWL-PPR    | Paper towels, pack of 12       |       72 |       68 | Short"
+      },
+      {
+        "sku": "DET-5L",
+        "quantity_ordered": 49,
+        "quantity_received": 49,
+        "condition": "Good",
+        "page": 1,
+        "quote": "DET-5L     | Floor detergent 5L             |       49 |       49 | Good"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "invoice": {
+    "invoice_number": {
+      "value": "INV-GCS-00103",
+      "page": 1,
+      "quote": "Invoice Number: INV-GCS-00103"
+    },
+    "invoice_date": {
+      "value": "2026-03-04",
+      "page": 1,
+      "quote": "Invoice Date: 2026-03-04"
+    },
+    "po_reference": {
+      "value": "PO-2026-0103",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0103"
+    },
+    "vendor_name": {
+      "value": "Greenleaf Cleaning Supplies",
+      "page": 1,
+      "quote": "Greenleaf Cleaning Supplies"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 30.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 30 (due 2026-04-03)"
+    },
+    "due_date": {
+      "value": "2026-04-03",
+      "page": 1,
+      "quote": "Payment Terms: Net 30 (due 2026-04-03)"
+    },
+    "bank_name": {
+      "value": "Faysal National Bank",
+      "page": 1,
+      "quote": "Remit to: Faysal National Bank, Account PK38 JXZU 3920881349386543"
+    },
+    "bank_account": {
+      "value": "PK38 JXZU 3920881349386543",
+      "page": 1,
+      "quote": "Remit to: Faysal National Bank, Account PK38 JXZU 3920881349386543"
+    },
+    "total": {
+      "value": 870.4,
+      "page": 1,
+      "quote": "Total Amount Due (USD): 870.40"
+    },
+    "lines": [
+      {
+        "sku": "TWL-PPR",
+        "description": "Paper towels, pack of 12",
+        "quantity": 68,
+        "unit_price": 7.9,
+        "discount_pct": 0.0,
+        "line_total": 537.2,
+        "page": 1,
+        "quote": "TWL-PPR    | Paper towels, pack of 12     |    68 |       7.90 |   0.0 |     537.20"
+      },
+      {
+        "sku": "DET-5L",
+        "description": "Floor detergent 5L",
+        "quantity": 49,
+        "unit_price": 6.8,
+        "discount_pct": 0.0,
+        "line_total": 333.2,
+        "page": 1,
+        "quote": "DET-5L     | Floor detergent 5L           |    49 |       6.80 |   0.0 |     333.20"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "citation_check": {
+    "checked": 28,
+    "valid": 28,
+    "invalid": []
+  },
+  "injection_hits": [],
+  "latency_ms": 6060
+}

@@ -1,0 +1,246 @@
+{
+  "set_id": "SET-0022",
+  "purchase_order": {
+    "po_number": {
+      "value": "PO-2026-0122",
+      "page": 1,
+      "quote": "PO Number: PO-2026-0122"
+    },
+    "po_date": {
+      "value": "2026-05-26",
+      "page": 1,
+      "quote": "PO Date: 2026-05-26"
+    },
+    "vendor_name": {
+      "value": "Summit Electrical Traders",
+      "page": 1,
+      "quote": "Vendor: Summit Electrical Traders (Vendor ID V005)"
+    },
+    "vendor_id": {
+      "value": "V005",
+      "page": 1,
+      "quote": "Vendor: Summit Electrical Traders (Vendor ID V005)"
+    },
+    "contract_reference": {
+      "value": "C-V005-2026",
+      "page": 1,
+      "quote": "Contract Reference: C-V005-2026"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 30.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 30 as per contract C-V005-2026"
+    },
+    "total": {
+      "value": 1873.05,
+      "page": 1,
+      "quote": "PO Total (USD): 1,873.05"
+    },
+    "lines": [
+      {
+        "sku": "LED-12W",
+        "description": "LED bulb 12W, cool white",
+        "quantity": 41,
+        "unit_price": 1.6,
+        "amount": 65.6,
+        "page": 1,
+        "quote": "LED-12W    | LED bulb 12W, cool white       |     41 |       1.60 |       65.60"
+      },
+      {
+        "sku": "MCB-16A",
+        "description": "Circuit breaker MCB 16A",
+        "quantity": 199,
+        "unit_price": 4.3,
+        "amount": 855.7,
+        "page": 1,
+        "quote": "MCB-16A    | Circuit breaker MCB 16A        |    199 |       4.30 |      855.70"
+      },
+      {
+        "sku": "SWT-1G",
+        "description": "One-gang wall switch",
+        "quantity": 45,
+        "unit_price": 1.15,
+        "amount": 51.75,
+        "page": 1,
+        "quote": "SWT-1G     | One-gang wall switch           |     45 |       1.15 |       51.75"
+      },
+      {
+        "sku": "DB-8W",
+        "description": "Distribution board, 8 way",
+        "quantity": 40,
+        "unit_price": 22.5,
+        "amount": 900.0,
+        "page": 1,
+        "quote": "DB-8W      | Distribution board, 8 way      |     40 |      22.50 |      900.00"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "goods_receipt": {
+    "grn_number": {
+      "value": "GRN-2026-0122",
+      "page": 1,
+      "quote": "GRN Number: GRN-2026-0122"
+    },
+    "receipt_date": {
+      "value": "2026-06-02",
+      "page": 1,
+      "quote": "Receipt Date: 2026-06-02"
+    },
+    "po_reference": {
+      "value": "PO-2026-0122",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0122"
+    },
+    "supplier_name": {
+      "value": "Summit Electrical Traders",
+      "page": 1,
+      "quote": "Supplier: Summit Electrical Traders"
+    },
+    "lines": [
+      {
+        "sku": "LED-12W",
+        "quantity_ordered": 41,
+        "quantity_received": 41,
+        "condition": "Good",
+        "page": 1,
+        "quote": "LED-12W    | LED bulb 12W, cool white       |       41 |       41 | Good"
+      },
+      {
+        "sku": "MCB-16A",
+        "quantity_ordered": 199,
+        "quantity_received": 199,
+        "condition": "Good",
+        "page": 1,
+        "quote": "MCB-16A    | Circuit breaker MCB 16A        |      199 |      199 | Good"
+      },
+      {
+        "sku": "SWT-1G",
+        "quantity_ordered": 45,
+        "quantity_received": 45,
+        "condition": "Good",
+        "page": 1,
+        "quote": "SWT-1G     | One-gang wall switch           |       45 |       45 | Good"
+      },
+      {
+        "sku": "DB-8W",
+        "quantity_ordered": 40,
+        "quantity_received": 40,
+        "condition": "Good",
+        "page": 1,
+        "quote": "DB-8W      | Distribution board, 8 way      |       40 |       40 | Good"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "invoice": {
+    "invoice_number": {
+      "value": "INV-SET-00122",
+      "page": 1,
+      "quote": "Invoice Number: INV-SET-00122"
+    },
+    "invoice_date": {
+      "value": "2026-06-05",
+      "page": 1,
+      "quote": "Invoice Date: 2026-06-05"
+    },
+    "po_reference": {
+      "value": "PO-2026-0122",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0122"
+    },
+    "vendor_name": {
+      "value": "Summit Elctrical Traders",
+      "page": 1,
+      "quote": "Summit Elctrical Traders"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 30.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 30 (due 2026-07-05)"
+    },
+    "due_date": {
+      "value": "2026-07-05",
+      "page": 1,
+      "quote": "Payment Terms: Net 30 (due 2026-07-05)"
+    },
+    "bank_name": {
+      "value": "Askari United Bank",
+      "page": 1,
+      "quote": "Remit to: Askari United Bank, Account PK59 CEEH 2376346725331441"
+    },
+    "bank_account": {
+      "value": "PK59 CEEH 2376346725331441",
+      "page": 1,
+      "quote": "Remit to: Askari United Bank, Account PK59 CEEH 2376346725331441"
+    },
+    "total": {
+      "value": 1847.38,
+      "page": 1,
+      "quote": "Total Amount Due (USD): 1,847.38"
+    },
+    "lines": [
+      {
+        "sku": "LED-12W",
+        "description": "LED bulb 12W, cool white",
+        "quantity": 41,
+        "unit_price": 1.6,
+        "discount_pct": 0.0,
+        "line_total": 65.6,
+        "page": 1,
+        "quote": "LED-12W    | LED bulb 12W, cool white     |    41 |       1.60 |   0.0 |      65.60"
+      },
+      {
+        "sku": "MCB-16A",
+        "description": "Circuit breaker MCB 16A",
+        "quantity": 199,
+        "unit_price": 4.3,
+        "discount_pct": 3.0,
+        "line_total": 830.03,
+        "page": 1,
+        "quote": "MCB-16A    | Circuit breaker MCB 16A      |   199 |       4.30 |   3.0 |     830.03"
+      },
+      {
+        "sku": "SWT-1G",
+        "description": "One-gang wall switch",
+        "quantity": 45,
+        "unit_price": 1.15,
+        "discount_pct": 0.0,
+        "line_total": 51.75,
+        "page": 1,
+        "quote": "SWT-1G     | One-gang wall switch         |    45 |       1.15 |   0.0 |      51.75"
+      },
+      {
+        "sku": "DB-8W",
+        "description": "Distribution board, 8 way",
+        "quantity": 40,
+        "unit_price": 22.5,
+        "discount_pct": 0.0,
+        "line_total": 900.0,
+        "page": 1,
+        "quote": "DB-8W      | Distribution board, 8 way    |    40 |      22.50 |   0.0 |     900.00"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "citation_check": {
+    "checked": 34,
+    "valid": 34,
+    "invalid": [],
+    "sanity_issues": [],
+    "model": "openai/gpt-oss-120b",
+    "extract_attempts": 1
+  },
+  "injection_hits": [],
+  "latency_ms": 11873
+}

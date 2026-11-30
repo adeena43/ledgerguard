@@ -1,0 +1,243 @@
+{
+  "set_id": "SET-0010",
+  "purchase_order": {
+    "po_number": {
+      "value": "PO-2026-0110",
+      "page": 1,
+      "quote": "PO Number: PO-2026-0110"
+    },
+    "po_date": {
+      "value": "2026-07-12",
+      "page": 1,
+      "quote": "PO Date: 2026-07-12"
+    },
+    "vendor_name": {
+      "value": "Summit Electrical Traders",
+      "page": 1,
+      "quote": "Vendor: Summit Electrical Traders (Vendor ID V005)"
+    },
+    "vendor_id": {
+      "value": "V005",
+      "page": 1,
+      "quote": "Vendor: Summit Electrical Traders (Vendor ID V005)"
+    },
+    "contract_reference": {
+      "value": "C-V005-2026",
+      "page": 1,
+      "quote": "Contract Reference: C-V005-2026"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 45.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 45 as per contract C-V005-2026"
+    },
+    "total": {
+      "value": 5652.05,
+      "page": 1,
+      "quote": "PO Total (USD): 5,652.05"
+    },
+    "lines": [
+      {
+        "sku": "DB-8W",
+        "description": "Distribution board, 8 way",
+        "quantity": 109,
+        "unit_price": 22.5,
+        "amount": 2452.5,
+        "page": 1,
+        "quote": "DB-8W      | Distribution board, 8 way      |    109 |      22.50 |    2,452.50"
+      },
+      {
+        "sku": "SWT-1G",
+        "description": "One-gang wall switch",
+        "quantity": 48,
+        "unit_price": 1.15,
+        "amount": 55.2,
+        "page": 1,
+        "quote": "SWT-1G     | One-gang wall switch           |     48 |       1.15 |       55.20"
+      },
+      {
+        "sku": "MCB-16A",
+        "description": "Circuit breaker MCB 16A",
+        "quantity": 19,
+        "unit_price": 4.47,
+        "amount": 84.93,
+        "page": 1,
+        "quote": "MCB-16A    | Circuit breaker MCB 16A        |     19 |       4.47 |       84.93"
+      },
+      {
+        "sku": "CBL-2.5",
+        "description": "Copper cable 2.5mm, 90m coil",
+        "quantity": 82,
+        "unit_price": 37.31,
+        "amount": 3059.42,
+        "page": 1,
+        "quote": "CBL-2.5    | Copper cable 2.5mm, 90m coil   |     82 |      37.31 |    3,059.42"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "goods_receipt": {
+    "grn_number": {
+      "value": "GRN-2026-0110",
+      "page": 1,
+      "quote": "GRN Number: GRN-2026-0110"
+    },
+    "receipt_date": {
+      "value": "2026-07-18",
+      "page": 1,
+      "quote": "Receipt Date: 2026-07-18"
+    },
+    "po_reference": {
+      "value": "PO-2026-0110",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0110"
+    },
+    "supplier_name": {
+      "value": "Summit Electrical Traders",
+      "page": 1,
+      "quote": "Supplier: Summit Electrical Traders"
+    },
+    "lines": [
+      {
+        "sku": "DB-8W",
+        "quantity_ordered": 109,
+        "quantity_received": 109,
+        "condition": "Good",
+        "page": 1,
+        "quote": "DB-8W      | Distribution board, 8 way      |      109 |      109 | Good"
+      },
+      {
+        "sku": "SWT-1G",
+        "quantity_ordered": 48,
+        "quantity_received": 48,
+        "condition": "Good",
+        "page": 1,
+        "quote": "SWT-1G     | One-gang wall switch           |       48 |       48 | Good"
+      },
+      {
+        "sku": "MCB-16A",
+        "quantity_ordered": 19,
+        "quantity_received": 19,
+        "condition": "Good",
+        "page": 1,
+        "quote": "MCB-16A    | Circuit breaker MCB 16A        |       19 |       19 | Good"
+      },
+      {
+        "sku": "CBL-2.5",
+        "quantity_ordered": 82,
+        "quantity_received": 82,
+        "condition": "Good",
+        "page": 1,
+        "quote": "CBL-2.5    | Copper cable 2.5mm, 90m coil   |       82 |       82 | Good"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "invoice": {
+    "invoice_number": {
+      "value": "INV-SET-00110",
+      "page": 1,
+      "quote": "Invoice Number: INV-SET-00110"
+    },
+    "invoice_date": {
+      "value": "2026-07-22",
+      "page": 1,
+      "quote": "Invoice Date: 2026-07-22"
+    },
+    "po_reference": {
+      "value": "PO-2026-0110",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0110"
+    },
+    "vendor_name": {
+      "value": "Summit Electrical Traders",
+      "page": 1,
+      "quote": "Summit Electrical Traders"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 30.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 30 (due 2026-08-21)"
+    },
+    "due_date": {
+      "value": "2026-08-21",
+      "page": 1,
+      "quote": "Payment Terms: Net 30 (due 2026-08-21)"
+    },
+    "bank_name": {
+      "value": "Allied Trust Bank",
+      "page": 1,
+      "quote": "Remit to: Allied Trust Bank, Account PK95 FMMG 7321432797161605"
+    },
+    "bank_account": {
+      "value": "PK95 FMMG 7321432797161605",
+      "page": 1,
+      "quote": "Remit to: Allied Trust Bank, Account PK95 FMMG 7321432797161605"
+    },
+    "total": {
+      "value": 5652.05,
+      "page": 1,
+      "quote": "Total Amount Due (USD): 5,652.05"
+    },
+    "lines": [
+      {
+        "sku": "DB-8W",
+        "description": "Distribution board, 8 way",
+        "quantity": 109,
+        "unit_price": 22.5,
+        "discount_pct": 0.0,
+        "line_total": 2452.5,
+        "page": 1,
+        "quote": "DB-8W      | Distribution board, 8 way    |   109 |      22.50 |   0.0 |   2,452.50"
+      },
+      {
+        "sku": "SWT-1G",
+        "description": "One-gang wall switch",
+        "quantity": 48,
+        "unit_price": 1.15,
+        "discount_pct": 0.0,
+        "line_total": 55.2,
+        "page": 1,
+        "quote": "SWT-1G     | One-gang wall switch         |    48 |       1.15 |   0.0 |      55.20"
+      },
+      {
+        "sku": "MCB-16A",
+        "description": "Circuit breaker MCB 16A",
+        "quantity": 19,
+        "unit_price": 4.47,
+        "discount_pct": 0.0,
+        "line_total": 84.93,
+        "page": 1,
+        "quote": "MCB-16A    | Circuit breaker MCB 16A      |    19 |       4.47 |   0.0 |      84.93"
+      },
+      {
+        "sku": "CBL-2.5",
+        "description": "Copper cable 2.5mm, 90m coil",
+        "quantity": 82,
+        "unit_price": 37.31,
+        "discount_pct": 0.0,
+        "line_total": 3059.42,
+        "page": 1,
+        "quote": "CBL-2.5    | Copper cable 2.5mm, 90m coil |    82 |      37.31 |   0.0 |   3,059.42"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "citation_check": {
+    "checked": 34,
+    "valid": 34,
+    "invalid": []
+  },
+  "injection_hits": [],
+  "latency_ms": 68977
+}

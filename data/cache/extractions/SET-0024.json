@@ -1,0 +1,246 @@
+{
+  "set_id": "SET-0024",
+  "purchase_order": {
+    "po_number": {
+      "value": "PO-2026-0124",
+      "page": 1,
+      "quote": "PO Number: PO-2026-0124"
+    },
+    "po_date": {
+      "value": "2026-05-21",
+      "page": 1,
+      "quote": "PO Date: 2026-05-21"
+    },
+    "vendor_name": {
+      "value": "Crescent Packaging Solutions",
+      "page": 1,
+      "quote": "Vendor: Crescent Packaging Solutions (Vendor ID V003)"
+    },
+    "vendor_id": {
+      "value": "V003",
+      "page": 1,
+      "quote": "Vendor: Crescent Packaging Solutions (Vendor ID V003)"
+    },
+    "contract_reference": {
+      "value": "C-V003-2026",
+      "page": 1,
+      "quote": "Contract Reference: C-V003-2026"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 45.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 45 as per contract C-V003-2026"
+    },
+    "total": {
+      "value": 4815.3,
+      "page": 1,
+      "quote": "PO Total (USD): 4,815.30"
+    },
+    "lines": [
+      {
+        "sku": "WRP-500",
+        "description": "Stretch wrap roll 500mm",
+        "quantity": 274,
+        "unit_price": 14.9,
+        "amount": 4082.6,
+        "page": 1,
+        "quote": "WRP-500    | Stretch wrap roll 500mm        |    274 |      14.90 |    4,082.60"
+      },
+      {
+        "sku": "BOX-M",
+        "description": "Corrugated box, medium",
+        "quantity": 117,
+        "unit_price": 1.45,
+        "amount": 169.65,
+        "page": 1,
+        "quote": "BOX-M      | Corrugated box, medium         |    117 |       1.45 |      169.65"
+      },
+      {
+        "sku": "TAP-48",
+        "description": "Packing tape 48mm x 100m",
+        "quantity": 269,
+        "unit_price": 1.8,
+        "amount": 484.2,
+        "page": 1,
+        "quote": "TAP-48     | Packing tape 48mm x 100m       |    269 |       1.80 |      484.20"
+      },
+      {
+        "sku": "BOX-S",
+        "description": "Corrugated box, small",
+        "quantity": 83,
+        "unit_price": 0.95,
+        "amount": 78.85,
+        "page": 1,
+        "quote": "BOX-S      | Corrugated box, small          |     83 |       0.95 |       78.85"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "goods_receipt": {
+    "grn_number": {
+      "value": "GRN-2026-0124",
+      "page": 1,
+      "quote": "GRN Number: GRN-2026-0124"
+    },
+    "receipt_date": {
+      "value": "2026-05-27",
+      "page": 1,
+      "quote": "Receipt Date: 2026-05-27"
+    },
+    "po_reference": {
+      "value": "PO-2026-0124",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0124"
+    },
+    "supplier_name": {
+      "value": "Crescent Packaging Solutions",
+      "page": 1,
+      "quote": "Supplier: Crescent Packaging Solutions"
+    },
+    "lines": [
+      {
+        "sku": "WRP-500",
+        "quantity_ordered": 274,
+        "quantity_received": 270,
+        "condition": "Short",
+        "page": 1,
+        "quote": "WRP-500    | Stretch wrap roll 500mm        |      274 |      270 | Short"
+      },
+      {
+        "sku": "BOX-M",
+        "quantity_ordered": 117,
+        "quantity_received": 117,
+        "condition": "Good",
+        "page": 1,
+        "quote": "BOX-M      | Corrugated box, medium         |      117 |      117 | Good"
+      },
+      {
+        "sku": "TAP-48",
+        "quantity_ordered": 269,
+        "quantity_received": 269,
+        "condition": "Good",
+        "page": 1,
+        "quote": "TAP-48     | Packing tape 48mm x 100m       |      269 |      269 | Good"
+      },
+      {
+        "sku": "BOX-S",
+        "quantity_ordered": 83,
+        "quantity_received": 78,
+        "condition": "Short",
+        "page": 1,
+        "quote": "BOX-S      | Corrugated box, small          |       83 |       78 | Short"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "invoice": {
+    "invoice_number": {
+      "value": "INV-CPS-00003",
+      "page": 1,
+      "quote": "Invoice Number: INV-CPS-00003"
+    },
+    "invoice_date": {
+      "value": "2026-05-31",
+      "page": 1,
+      "quote": "Invoice Date: 2026-05-31"
+    },
+    "po_reference": {
+      "value": "PO-2026-0124",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0124"
+    },
+    "vendor_name": {
+      "value": "Crescent Packaging Solutions",
+      "page": 1,
+      "quote": "Crescent Packaging Solutions"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 45.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 45 (due 2026-07-15)"
+    },
+    "due_date": {
+      "value": "2026-07-15",
+      "page": 1,
+      "quote": "Payment Terms: Net 45 (due 2026-07-15)"
+    },
+    "bank_name": {
+      "value": "Meezan Commercial Bank",
+      "page": 1,
+      "quote": "Remit to: Meezan Commercial Bank, Account PK29 ZPLJ 9621808469069179"
+    },
+    "bank_account": {
+      "value": "PK29 ZPLJ 9621808469069179",
+      "page": 1,
+      "quote": "Remit to: Meezan Commercial Bank, Account PK29 ZPLJ 9621808469069179"
+    },
+    "total": {
+      "value": 4480.52,
+      "page": 1,
+      "quote": "Total Amount Due (USD): 4,480.52"
+    },
+    "lines": [
+      {
+        "sku": "WRP-500",
+        "description": "Stretch wrap roll 500mm",
+        "quantity": 270,
+        "unit_price": 14.9,
+        "discount_pct": 6.0,
+        "line_total": 3781.62,
+        "page": 1,
+        "quote": "WRP-500    | Stretch wrap roll 500mm      |   270 |      14.90 |   6.0 |   3,781.62"
+      },
+      {
+        "sku": "BOX-M",
+        "description": "Corrugated box, medium",
+        "quantity": 117,
+        "unit_price": 1.45,
+        "discount_pct": 0.0,
+        "line_total": 169.65,
+        "page": 1,
+        "quote": "BOX-M      | Corrugated box, medium       |   117 |       1.45 |   0.0 |     169.65"
+      },
+      {
+        "sku": "TAP-48",
+        "description": "Packing tape 48mm x 100m",
+        "quantity": 269,
+        "unit_price": 1.8,
+        "discount_pct": 6.0,
+        "line_total": 455.15,
+        "page": 1,
+        "quote": "TAP-48     | Packing tape 48mm x 100m     |   269 |       1.80 |   6.0 |     455.15"
+      },
+      {
+        "sku": "BOX-S",
+        "description": "Corrugated box, small",
+        "quantity": 78,
+        "unit_price": 0.95,
+        "discount_pct": 0.0,
+        "line_total": 74.1,
+        "page": 1,
+        "quote": "BOX-S      | Corrugated box, small        |    78 |       0.95 |   0.0 |      74.10"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "citation_check": {
+    "checked": 34,
+    "valid": 34,
+    "invalid": [],
+    "sanity_issues": [],
+    "model": "openai/gpt-oss-120b",
+    "extract_attempts": 1
+  },
+  "injection_hits": [],
+  "latency_ms": 15634
+}

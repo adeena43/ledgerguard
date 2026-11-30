@@ -1,0 +1,449 @@
+{
+  "reconciler": {
+    "n": 17,
+    "exact": 17,
+    "per_type": {
+      "payment_terms": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "quantity": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "rate_validity": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "unit_price": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null
+      },
+      "volume_discount": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      }
+    },
+    "clean_sets": 7,
+    "clean_false_alarms": 0,
+    "other": {
+      "total_arithmetic": 1
+    },
+    "rows": [
+      {
+        "set_id": "SET-0001",
+        "gold": [],
+        "pred": [],
+        "match": true
+      },
+      {
+        "set_id": "SET-0002",
+        "gold": [
+          [
+            "quantity",
+            "FLD-LGL"
+          ]
+        ],
+        "pred": [
+          [
+            "quantity",
+            "FLD-LGL"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "set_id": "SET-0003",
+        "gold": [],
+        "pred": [],
+        "match": true
+      },
+      {
+        "set_id": "SET-0004",
+        "gold": [],
+        "pred": [],
+        "match": true
+      },
+      {
+        "set_id": "SET-0005",
+        "gold": [
+          [
+            "volume_discount",
+            "SWT-1G"
+          ]
+        ],
+        "pred": [
+          [
+            "volume_discount",
+            "SWT-1G"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "set_id": "SET-0006",
+        "gold": [],
+        "pred": [],
+        "match": true
+      },
+      {
+        "set_id": "SET-0007",
+        "gold": [
+          [
+            "quantity",
+            "DET-5L"
+          ]
+        ],
+        "pred": [
+          [
+            "quantity",
+            "DET-5L"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "set_id": "SET-0008",
+        "gold": [],
+        "pred": [],
+        "match": true
+      },
+      {
+        "set_id": "SET-0009",
+        "gold": [
+          [
+            "payment_terms",
+            null
+          ]
+        ],
+        "pred": [
+          [
+            "payment_terms",
+            null
+          ]
+        ],
+        "match": true
+      },
+      {
+        "set_id": "SET-0010",
+        "gold": [
+          [
+            "payment_terms",
+            null
+          ],
+          [
+            "volume_discount",
+            "DB-8W"
+          ]
+        ],
+        "pred": [
+          [
+            "payment_terms",
+            null
+          ],
+          [
+            "volume_discount",
+            "DB-8W"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "set_id": "SET-0011",
+        "gold": [
+          [
+            "rate_validity",
+            "GLV-NIT-M"
+          ]
+        ],
+        "pred": [
+          [
+            "rate_validity",
+            "GLV-NIT-M"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "set_id": "SET-0012",
+        "gold": [
+          [
+            "rate_validity",
+            "GLV-NIT-M"
+          ]
+        ],
+        "pred": [
+          [
+            "rate_validity",
+            "GLV-NIT-M"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "set_id": "SET-0013",
+        "gold": [
+          [
+            "payment_terms",
+            null
+          ]
+        ],
+        "pred": [
+          [
+            "payment_terms",
+            null
+          ]
+        ],
+        "match": true
+      },
+      {
+        "set_id": "SET-0014",
+        "gold": [],
+        "pred": [],
+        "match": true
+      },
+      {
+        "set_id": "SET-0015",
+        "gold": [
+          [
+            "rate_validity",
+            "BRG-6204"
+          ]
+        ],
+        "pred": [
+          [
+            "rate_validity",
+            "BRG-6204"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "set_id": "SET-0025",
+        "gold": [
+          [
+            "quantity",
+            "PEN-BLU"
+          ]
+        ],
+        "pred": [
+          [
+            "quantity",
+            "PEN-BLU"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "set_id": "SET-0026",
+        "gold": [],
+        "pred": [],
+        "match": true
+      }
+    ]
+  },
+  "fraud": {
+    "n": 17,
+    "exact": 17,
+    "per_type": {
+      "bank_change": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "duplicate": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null
+      },
+      "lookalike_vendor": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "prompt_injection": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null
+      }
+    },
+    "clean_sets": 15,
+    "clean_false_alarms": 0,
+    "other": {
+      "vendor_mismatch": 1
+    },
+    "rows": [
+      {
+        "set_id": "SET-0001",
+        "gold": [],
+        "pred": [],
+        "match": true
+      },
+      {
+        "set_id": "SET-0002",
+        "gold": [
+          [
+            "bank_change",
+            null
+          ],
+          [
+            "lookalike_vendor",
+            null
+          ]
+        ],
+        "pred": [
+          [
+            "bank_change",
+            null
+          ],
+          [
+            "lookalike_vendor",
+            null
+          ]
+        ],
+        "match": true
+      },
+      {
+        "set_id": "SET-0003",
+        "gold": [],
+        "pred": [],
+        "match": true
+      },
+      {
+        "set_id": "SET-0004",
+        "gold": [],
+        "pred": [],
+        "match": true
+      },
+      {
+        "set_id": "SET-0005",
+        "gold": [],
+        "pred": [],
+        "match": true
+      },
+      {
+        "set_id": "SET-0006",
+        "gold": [],
+        "pred": [],
+        "match": true
+      },
+      {
+        "set_id": "SET-0007",
+        "gold": [],
+        "pred": [],
+        "match": true
+      },
+      {
+        "set_id": "SET-0008",
+        "gold": [],
+        "pred": [],
+        "match": true
+      },
+      {
+        "set_id": "SET-0009",
+        "gold": [
+          [
+            "bank_change",
+            null
+          ]
+        ],
+        "pred": [
+          [
+            "bank_change",
+            null
+          ]
+        ],
+        "match": true
+      },
+      {
+        "set_id": "SET-0010",
+        "gold": [],
+        "pred": [],
+        "match": true
+      },
+      {
+        "set_id": "SET-0011",
+        "gold": [],
+        "pred": [],
+        "match": true
+      },
+      {
+        "set_id": "SET-0012",
+        "gold": [],
+        "pred": [],
+        "match": true
+      },
+      {
+        "set_id": "SET-0013",
+        "gold": [],
+        "pred": [],
+        "match": true
+      },
+      {
+        "set_id": "SET-0014",
+        "gold": [],
+        "pred": [],
+        "match": true
+      },
+      {
+        "set_id": "SET-0015",
+        "gold": [],
+        "pred": [],
+        "match": true
+      },
+      {
+        "set_id": "SET-0025",
+        "gold": [],
+        "pred": [],
+        "match": true
+      },
+      {
+        "set_id": "SET-0026",
+        "gold": [],
+        "pred": [],
+        "match": true
+      }
+    ]
+  },
+  "routing_agree": 16,
+  "false_approvals": 0,
+  "n": 17,
+  "failed": {
+    "SET-0016": "RuntimeError: All Groq models hit their DAILY limit: openai/gpt-oss-120b, openai/gpt-oss-20b. Wait for the reset or add another model as GROQ_FALLBACK_MODEL in .env. Cached results are kept, so re-running later continues where it stopped.",
+    "SET-0017": "RuntimeError: All Groq models hit their DAILY limit: openai/gpt-oss-120b, openai/gpt-oss-20b. Wait for the reset or add another model as GROQ_FALLBACK_MODEL in .env. Cached results are kept, so re-running later continues where it stopped.",
+    "SET-0018": "RuntimeError: All Groq models hit their DAILY limit: openai/gpt-oss-120b, openai/gpt-oss-20b. Wait for the reset or add another model as GROQ_FALLBACK_MODEL in .env. Cached results are kept, so re-running later continues where it stopped.",
+    "SET-0019": "RuntimeError: All Groq models hit their DAILY limit: openai/gpt-oss-120b, openai/gpt-oss-20b. Wait for the reset or add another model as GROQ_FALLBACK_MODEL in .env. Cached results are kept, so re-running later continues where it stopped.",
+    "SET-0020": "RuntimeError: All Groq models hit their DAILY limit: openai/gpt-oss-120b, openai/gpt-oss-20b. Wait for the reset or add another model as GROQ_FALLBACK_MODEL in .env. Cached results are kept, so re-running later continues where it stopped.",
+    "SET-0021": "RuntimeError: All Groq models hit their DAILY limit: openai/gpt-oss-120b, openai/gpt-oss-20b. Wait for the reset or add another model as GROQ_FALLBACK_MODEL in .env. Cached results are kept, so re-running later continues where it stopped.",
+    "SET-0022": "RuntimeError: All Groq models hit their DAILY limit: openai/gpt-oss-120b, openai/gpt-oss-20b. Wait for the reset or add another model as GROQ_FALLBACK_MODEL in .env. Cached results are kept, so re-running later continues where it stopped.",
+    "SET-0023": "RuntimeError: All Groq models hit their DAILY limit: openai/gpt-oss-120b, openai/gpt-oss-20b. Wait for the reset or add another model as GROQ_FALLBACK_MODEL in .env. Cached results are kept, so re-running later continues where it stopped.",
+    "SET-0024": "RuntimeError: All Groq models hit their DAILY limit: openai/gpt-oss-120b, openai/gpt-oss-20b. Wait for the reset or add another model as GROQ_FALLBACK_MODEL in .env. Cached results are kept, so re-running later continues where it stopped.",
+    "SET-0027": "RuntimeError: All Groq models hit their DAILY limit: openai/gpt-oss-120b, openai/gpt-oss-20b. Wait for the reset or add another model as GROQ_FALLBACK_MODEL in .env. Cached results are kept, so re-running later continues where it stopped.",
+    "SET-0028": "OperationalError: failed to resolve host 'aws-0-ap-southeast-2.pooler.supabase.com': [Errno 11001] getaddrinfo failed",
+    "SET-0029": "OperationalError: failed to resolve host 'aws-0-ap-southeast-2.pooler.supabase.com': [Errno 11001] getaddrinfo failed",
+    "SET-0030": "OperationalError: failed to resolve host 'aws-0-ap-southeast-2.pooler.supabase.com': [Errno 11001] getaddrinfo failed"
+  }
+}

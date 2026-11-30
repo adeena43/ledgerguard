@@ -1,0 +1,246 @@
+{
+  "set_id": "SET-0029",
+  "purchase_order": {
+    "po_number": {
+      "value": "PO-2026-0129",
+      "page": 1,
+      "quote": "PO Number: PO-2026-0129"
+    },
+    "po_date": {
+      "value": "2026-06-04",
+      "page": 1,
+      "quote": "PO Date: 2026-06-04"
+    },
+    "vendor_name": {
+      "value": "Northwind Industrial Parts Co",
+      "page": 1,
+      "quote": "Vendor: Northwind Industrial Parts Co (Vendor ID V002)"
+    },
+    "vendor_id": {
+      "value": "V002",
+      "page": 1,
+      "quote": "Vendor: Northwind Industrial Parts Co (Vendor ID V002)"
+    },
+    "contract_reference": {
+      "value": "C-V002-2026",
+      "page": 1,
+      "quote": "Contract Reference: C-V002-2026"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 30.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 30 as per contract C-V002-2026"
+    },
+    "total": {
+      "value": 1312.07,
+      "page": 1,
+      "quote": "PO Total (USD): 1,312.07"
+    },
+    "lines": [
+      {
+        "sku": "BLT-V45",
+        "description": "V-belt A45",
+        "quantity": 171,
+        "unit_price": 6.75,
+        "amount": 1154.25,
+        "page": 1,
+        "quote": "BLT-V45    | V-belt A45                     |    171 |       6.75 |    1,154.25"
+      },
+      {
+        "sku": "SEL-35",
+        "description": "Oil seal 35x52x7",
+        "quantity": 42,
+        "unit_price": 2.1,
+        "amount": 88.2,
+        "page": 1,
+        "quote": "SEL-35     | Oil seal 35x52x7               |     42 |       2.10 |       88.20"
+      },
+      {
+        "sku": "BLT-M10",
+        "description": "Hex bolt M10 x 50mm, zinc",
+        "quantity": 138,
+        "unit_price": 0.42,
+        "amount": 57.96,
+        "page": 1,
+        "quote": "BLT-M10    | Hex bolt M10 x 50mm, zinc      |    138 |       0.42 |       57.96"
+      },
+      {
+        "sku": "NUT-M10",
+        "description": "Hex nut M10, zinc",
+        "quantity": 106,
+        "unit_price": 0.11,
+        "amount": 11.66,
+        "page": 1,
+        "quote": "NUT-M10    | Hex nut M10, zinc              |    106 |       0.11 |       11.66"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "goods_receipt": {
+    "grn_number": {
+      "value": "GRN-2026-0129",
+      "page": 1,
+      "quote": "GRN Number: GRN-2026-0129"
+    },
+    "receipt_date": {
+      "value": "2026-06-12",
+      "page": 1,
+      "quote": "Receipt Date: 2026-06-12"
+    },
+    "po_reference": {
+      "value": "PO-2026-0129",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0129"
+    },
+    "supplier_name": {
+      "value": "Northwind Industrial Parts Co",
+      "page": 1,
+      "quote": "Supplier: Northwind Industrial Parts Co"
+    },
+    "lines": [
+      {
+        "sku": "BLT-V45",
+        "quantity_ordered": 171,
+        "quantity_received": 171,
+        "condition": "Good",
+        "page": 1,
+        "quote": "BLT-V45    | V-belt A45                     |      171 |      171 | Good"
+      },
+      {
+        "sku": "SEL-35",
+        "quantity_ordered": 42,
+        "quantity_received": 42,
+        "condition": "Good",
+        "page": 1,
+        "quote": "SEL-35     | Oil seal 35x52x7               |       42 |       42 | Good"
+      },
+      {
+        "sku": "BLT-M10",
+        "quantity_ordered": 138,
+        "quantity_received": 138,
+        "condition": "Good",
+        "page": 1,
+        "quote": "BLT-M10    | Hex bolt M10 x 50mm, zinc      |      138 |      138 | Good"
+      },
+      {
+        "sku": "NUT-M10",
+        "quantity_ordered": 106,
+        "quantity_received": 98,
+        "condition": "Short",
+        "page": 1,
+        "quote": "NUT-M10    | Hex nut M10, zinc              |      106 |       98 | Short"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "invoice": {
+    "invoice_number": {
+      "value": "INV-NWP-00129",
+      "page": 1,
+      "quote": "Invoice Number: INV-NWP-00129"
+    },
+    "invoice_date": {
+      "value": "2026-06-14",
+      "page": 1,
+      "quote": "Invoice Date: 2026-06-14"
+    },
+    "po_reference": {
+      "value": "PO-2026-0129",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0129"
+    },
+    "vendor_name": {
+      "value": "Northwind Industrial Parts Co",
+      "page": 1,
+      "quote": "Northwind Industrial Parts Co"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 30.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 30 (due 2026-07-14)"
+    },
+    "due_date": {
+      "value": "2026-07-14",
+      "page": 1,
+      "quote": "Payment Terms: Net 30 (due 2026-07-14)"
+    },
+    "bank_name": {
+      "value": "Allied Trust Bank",
+      "page": 1,
+      "quote": "Remit to: Allied Trust Bank, Account PK43 FSGM 3518939651306054"
+    },
+    "bank_account": {
+      "value": "PK43 FSGM 3518939651306054",
+      "page": 1,
+      "quote": "Remit to: Allied Trust Bank, Account PK43 FSGM 3518939651306054"
+    },
+    "total": {
+      "value": 1311.19,
+      "page": 1,
+      "quote": "Total Amount Due (USD): 1,311.19"
+    },
+    "lines": [
+      {
+        "sku": "BLT-V45",
+        "description": "V-belt A45",
+        "quantity": 171,
+        "unit_price": 6.75,
+        "discount_pct": 0.0,
+        "line_total": 1154.25,
+        "page": 1,
+        "quote": "BLT-V45    | V-belt A45                   |   171 |       6.75 |   0.0 |   1,154.25"
+      },
+      {
+        "sku": "SEL-35",
+        "description": "Oil seal 35x52x7",
+        "quantity": 42,
+        "unit_price": 2.1,
+        "discount_pct": 0.0,
+        "line_total": 88.2,
+        "page": 1,
+        "quote": "SEL-35     | Oil seal 35x52x7             |    42 |       2.10 |   0.0 |      88.20"
+      },
+      {
+        "sku": "BLT-M10",
+        "description": "Hex bolt M10 x 50mm, zinc",
+        "quantity": 138,
+        "unit_price": 0.42,
+        "discount_pct": 0.0,
+        "line_total": 57.96,
+        "page": 1,
+        "quote": "BLT-M10    | Hex bolt M10 x 50mm, zinc    |   138 |       0.42 |   0.0 |      57.96"
+      },
+      {
+        "sku": "NUT-M10",
+        "description": "Hex nut M10, zinc",
+        "quantity": 98,
+        "unit_price": 0.11,
+        "discount_pct": 0.0,
+        "line_total": 10.78,
+        "page": 1,
+        "quote": "NUT-M10    | Hex nut M10, zinc            |    98 |       0.11 |   0.0 |      10.78"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "citation_check": {
+    "checked": 34,
+    "valid": 34,
+    "invalid": [],
+    "sanity_issues": [],
+    "model": "openai/gpt-oss-120b",
+    "extract_attempts": 1
+  },
+  "injection_hits": [],
+  "latency_ms": 7975
+}

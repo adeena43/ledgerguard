@@ -1,0 +1,15 @@
+.env
+.streamlit/secrets.toml
+.venv
+**/__pycache__
+.pytest_cache
+data/outbox
+data/logs
+data/docs/UPL-*
+test_kit
+ledgerguard/ui
+ledgerguard/scripts
+ledgerguard/ledgerguard
+ledgerguard/test_kit
+.git
+data/cache/extractions/UPL-*

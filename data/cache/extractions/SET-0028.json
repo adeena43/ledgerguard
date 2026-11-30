@@ -1,0 +1,216 @@
+{
+  "set_id": "SET-0028",
+  "purchase_order": {
+    "po_number": {
+      "value": "PO-2026-0128",
+      "page": 1,
+      "quote": "PO Number: PO-2026-0128"
+    },
+    "po_date": {
+      "value": "2026-02-16",
+      "page": 1,
+      "quote": "PO Date: 2026-02-16"
+    },
+    "vendor_name": {
+      "value": "Greenleaf Cleaning Supplies",
+      "page": 1,
+      "quote": "Vendor: Greenleaf Cleaning Supplies (Vendor ID V006)"
+    },
+    "vendor_id": {
+      "value": "V006",
+      "page": 1,
+      "quote": "Vendor: Greenleaf Cleaning Supplies (Vendor ID V006)"
+    },
+    "contract_reference": {
+      "value": "C-V006-2026",
+      "page": 1,
+      "quote": "Contract Reference: C-V006-2026"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 30.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 30 as per contract C-V006-2026"
+    },
+    "total": {
+      "value": 1649.85,
+      "page": 1,
+      "quote": "PO Total (USD): 1,649.85"
+    },
+    "lines": [
+      {
+        "sku": "TWL-PPR",
+        "description": "Paper towels, pack of 12",
+        "quantity": 74,
+        "unit_price": 7.9,
+        "amount": 584.6,
+        "page": 1,
+        "quote": "TWL-PPR    | Paper towels, pack of 12       |     74 |       7.90 |      584.60"
+      },
+      {
+        "sku": "BAG-90L",
+        "description": "Garbage bags 90L, roll of 20",
+        "quantity": 153,
+        "unit_price": 3.05,
+        "amount": 466.65,
+        "page": 1,
+        "quote": "BAG-90L    | Garbage bags 90L, roll of 20   |    153 |       3.05 |      466.65"
+      },
+      {
+        "sku": "MOP-IND",
+        "description": "Industrial mop head",
+        "quantity": 146,
+        "unit_price": 4.1,
+        "amount": 598.6,
+        "page": 1,
+        "quote": "MOP-IND    | Industrial mop head            |    146 |       4.10 |      598.60"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "goods_receipt": {
+    "grn_number": {
+      "value": "GRN-2026-0128",
+      "page": 1,
+      "quote": "GRN Number: GRN-2026-0128"
+    },
+    "receipt_date": {
+      "value": "2026-02-23",
+      "page": 1,
+      "quote": "Receipt Date: 2026-02-23"
+    },
+    "po_reference": {
+      "value": "PO-2026-0128",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0128"
+    },
+    "supplier_name": {
+      "value": "Greenleaf Cleaning Supplies",
+      "page": 1,
+      "quote": "Supplier: Greenleaf Cleaning Supplies"
+    },
+    "lines": [
+      {
+        "sku": "TWL-PPR",
+        "quantity_ordered": 74,
+        "quantity_received": 74,
+        "condition": "Good",
+        "page": 1,
+        "quote": "TWL-PPR    | Paper towels, pack of 12       |       74 |       74 | Good"
+      },
+      {
+        "sku": "BAG-90L",
+        "quantity_ordered": 153,
+        "quantity_received": 153,
+        "condition": "Good",
+        "page": 1,
+        "quote": "BAG-90L    | Garbage bags 90L, roll of 20   |      153 |      153 | Good"
+      },
+      {
+        "sku": "MOP-IND",
+        "quantity_ordered": 146,
+        "quantity_received": 146,
+        "condition": "Good",
+        "page": 1,
+        "quote": "MOP-IND    | Industrial mop head            |      146 |      146 | Good"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "invoice": {
+    "invoice_number": {
+      "value": "INV-GCS-00128",
+      "page": 1,
+      "quote": "Invoice Number: INV-GCS-00128"
+    },
+    "invoice_date": {
+      "value": "2026-02-23",
+      "page": 1,
+      "quote": "Invoice Date: 2026-02-23"
+    },
+    "po_reference": {
+      "value": "PO-2026-0128",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0128"
+    },
+    "vendor_name": {
+      "value": "Greenleaf Cleaning Supplies",
+      "page": 1,
+      "quote": "Greenleaf Cleaning Supplies"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 90.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 90 (due 2026-05-24)"
+    },
+    "due_date": {
+      "value": "2026-05-24",
+      "page": 1,
+      "quote": "Payment Terms: Net 90 (due 2026-05-24)"
+    },
+    "bank_name": {
+      "value": "Faysal National Bank",
+      "page": 1,
+      "quote": "Remit to: Faysal National Bank, Account PK38 JXZU 3920881349386543"
+    },
+    "bank_account": {
+      "value": "PK38 JXZU 3920881349386543",
+      "page": 1,
+      "quote": "Remit to: Faysal National Bank, Account PK38 JXZU 3920881349386543"
+    },
+    "total": {
+      "value": 1596.59,
+      "page": 1,
+      "quote": "Total Amount Due (USD): 1,596.59"
+    },
+    "lines": [
+      {
+        "sku": "TWL-PPR",
+        "description": "Paper towels, pack of 12",
+        "quantity": 74,
+        "unit_price": 7.9,
+        "discount_pct": 0.0,
+        "line_total": 584.6,
+        "page": 1,
+        "quote": "TWL-PPR    | Paper towels, pack of 12     |    74 |       7.90 |   0.0 |     584.60"
+      },
+      {
+        "sku": "BAG-90L",
+        "description": "Garbage bags 90L, roll of 20",
+        "quantity": 153,
+        "unit_price": 3.05,
+        "discount_pct": 5.0,
+        "line_total": 443.32,
+        "page": 1,
+        "quote": "BAG-90L    | Garbage bags 90L, roll of 20 |   153 |       3.05 |   5.0 |     443.32"
+      },
+      {
+        "sku": "MOP-IND",
+        "description": "Industrial mop head",
+        "quantity": 146,
+        "unit_price": 4.1,
+        "discount_pct": 5.0,
+        "line_total": 568.67,
+        "page": 1,
+        "quote": "MOP-IND    | Industrial mop head          |   146 |       4.10 |   5.0 |     568.67"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "citation_check": {
+    "checked": 31,
+    "valid": 31,
+    "invalid": []
+  },
+  "injection_hits": [],
+  "latency_ms": 34252
+}

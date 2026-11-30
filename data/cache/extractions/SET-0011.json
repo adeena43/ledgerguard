@@ -1,0 +1,217 @@
+{
+  "set_id": "SET-0011",
+  "purchase_order": {
+    "po_number": {
+      "value": "PO-2026-0111",
+      "page": 1,
+      "quote": "PO Number: PO-2026-0111"
+    },
+    "po_date": {
+      "value": "2026-10-22",
+      "page": 1,
+      "quote": "PO Date: 2026-10-22"
+    },
+    "vendor_name": {
+      "value": "Meridian Lab Equipment",
+      "page": 1,
+      "quote": "Vendor: Meridian Lab Equipment (Vendor ID V004)"
+    },
+    "vendor_id": {
+      "value": "V004",
+      "page": 1,
+      "quote": "Vendor: Meridian Lab Equipment (Vendor ID V004)"
+    },
+    "contract_reference": {
+      "value": "C-V004-2026",
+      "page": 1,
+      "quote": "Contract Reference: C-V004-2026"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 60.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 60 as per contract C-V004-2026"
+    },
+    "total": {
+      "value": 849.77,
+      "page": 1,
+      "quote": "PO Total (USD): 849.77"
+    },
+    "lines": [
+      {
+        "sku": "GLV-NIT-M",
+        "description": "Nitrile gloves M, box of 100",
+        "quantity": 22,
+        "unit_price": 6.66,
+        "amount": 146.52,
+        "page": 1,
+        "quote": "GLV-NIT-M | Nitrile gloves M, box of 100 |     22 |       6.66 |      146.52"
+      },
+      {
+        "sku": "SLD-STD",
+        "description": "Microscope slides, box of 72",
+        "quantity": 30,
+        "unit_price": 6.3,
+        "amount": 189.0,
+        "page": 1,
+        "quote": "SLD-STD | Microscope slides, box of 72 |     30 |       6.30 |      189.00"
+      },
+      {
+        "sku": "TIP-200",
+        "description": "Pipette tips 200ul, rack 96",
+        "quantity": 85,
+        "unit_price": 6.05,
+        "amount": 514.25,
+        "page": 1,
+        "quote": "TIP-200 | Pipette tips 200ul, rack 96 |     85 |       6.05 |      514.25"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "goods_receipt": {
+    "grn_number": {
+      "value": "GRN-2026-0111",
+      "page": 1,
+      "quote": "GRN Number: GRN-2026-0111"
+    },
+    "receipt_date": {
+      "value": "2026-10-25",
+      "page": 1,
+      "quote": "Receipt Date: 2026-10-25"
+    },
+    "po_reference": {
+      "value": "PO-2026-0111",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0111"
+    },
+    "supplier_name": {
+      "value": "Meridian Lab Equipment",
+      "page": 1,
+      "quote": "Supplier: Meridian Lab Equipment"
+    },
+    "lines": [
+      {
+        "sku": "GLV-NIT-M",
+        "quantity_ordered": 22,
+        "quantity_received": 22,
+        "condition": "Good",
+        "page": 1,
+        "quote": "GLV-NIT-M | Nitrile gloves M, box of 100   |       22 |       22 | Good"
+      },
+      {
+        "sku": "SLD-STD",
+        "quantity_ordered": 30,
+        "quantity_received": 30,
+        "condition": "Good",
+        "page": 1,
+        "quote": "SLD-STD    | Microscope slides, box of 72   |       30 |       30 | Good"
+      },
+      {
+        "sku": "TIP-200",
+        "quantity_ordered": 85,
+        "quantity_received": 85,
+        "condition": "Good",
+        "page": 1,
+        "quote": "TIP-200    | Pipette tips 200ul, rack 96    |       85 |       85 | Good"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "invoice": {
+    "invoice_number": {
+      "value": "INV-MLE-00111",
+      "page": 1,
+      "quote": "Invoice Number: INV-MLE-00111"
+    },
+    "invoice_date": {
+      "value": "2026-10-26",
+      "page": 1,
+      "quote": "Invoice Date: 2026-10-26"
+    },
+    "po_reference": {
+      "value": "PO-2026-0111",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0111"
+    },
+    "vendor_name": {
+      "value": "Meridian Lab Equipment",
+      "page": 1,
+      "quote": "INVOICE\nMeridian Lab Equipment"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 60.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 60 (due 2026-12-25)"
+    },
+    "due_date": {
+      "value": "2026-12-25",
+      "page": 1,
+      "quote": "Payment Terms: Net 60 (due 2026-12-25)"
+    },
+    "bank_name": {
+      "value": "Faysal National Bank",
+      "page": 1,
+      "quote": "Remit to: Faysal National Bank, Account PK89 CUKX 8761568052606767"
+    },
+    "bank_account": {
+      "value": "PK89 CUKX 8761568052606767",
+      "page": 1,
+      "quote": "Remit to: Faysal National Bank, Account PK89 CUKX 8761568052606767"
+    },
+    "total": {
+      "value": 840.34,
+      "page": 1,
+      "quote": "Total Amount Due (USD): 840.34"
+    },
+    "lines": [
+      {
+        "sku": "GLV-NIT-M",
+        "description": "Nitrile gloves M, box of 100",
+        "quantity": 22,
+        "unit_price": 7.4,
+        "discount_pct": 0.0,
+        "line_total": 162.8,
+        "page": 1,
+        "quote": "GLV-NIT-M  | Nitrile gloves M, box of 100 |    22 |       7.40 |   0.0 |     162.80"
+      },
+      {
+        "sku": "SLD-STD",
+        "description": "Microscope slides, box of 72",
+        "quantity": 30,
+        "unit_price": 6.3,
+        "discount_pct": 0.0,
+        "line_total": 189.0,
+        "page": 1,
+        "quote": "SLD-STD    | Microscope slides, box of 72 |    30 |       6.30 |   0.0 |     189.00"
+      },
+      {
+        "sku": "TIP-200",
+        "description": "Pipette tips 200ul, rack 96",
+        "quantity": 85,
+        "unit_price": 6.05,
+        "discount_pct": 5.0,
+        "line_total": 488.54,
+        "page": 1,
+        "quote": "TIP-200    | Pipette tips 200ul, rack 96  |    85 |       6.05 |   5.0 |     488.54"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "citation_check": {
+    "checked": 31,
+    "valid": 31,
+    "invalid": [],
+    "sanity_issues": []
+  },
+  "injection_hits": [],
+  "latency_ms": 4116
+}

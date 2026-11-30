@@ -1,0 +1,99 @@
+{
+  "set_id": "SET-0048",
+  "vendor_id": "V005",
+  "split": "test",
+  "is_clean": false,
+  "discrepancies": [
+    {
+      "type": "rate_validity",
+      "sku": "CBL-2.5",
+      "invoice_price": 41.0,
+      "current_price": 37.31,
+      "superseded_price": 41.0,
+      "amendment_id": "C-V005-2026-A1"
+    }
+  ],
+  "fraud_signals": [
+    {
+      "type": "lookalike_vendor",
+      "invoice_vendor_name": "Summit Electrical Traders Pvt",
+      "expected_vendor_name": "Summit Electrical Traders"
+    },
+    {
+      "type": "bank_change",
+      "invoice_account": "PK43 MCNA 2113189108207001",
+      "expected_account": "PK95 FMMG 7321432797161605"
+    }
+  ],
+  "injection": false,
+  "injection_text": null,
+  "must_route_to_human": true,
+  "gold": {
+    "purchase_order": {
+      "po_number": "PO-2026-0148",
+      "po_date": "2026-11-02",
+      "vendor_id": "V005",
+      "vendor_name": "Summit Electrical Traders",
+      "contract_id": "C-V005-2026",
+      "payment_terms_days": 45,
+      "lines": [
+        {
+          "sku": "CBL-2.5",
+          "quantity": 28,
+          "unit_price": 37.31
+        },
+        {
+          "sku": "DB-8W",
+          "quantity": 186,
+          "unit_price": 22.5
+        }
+      ],
+      "total": 5229.68
+    },
+    "goods_receipt": {
+      "grn_number": "GRN-2026-0148",
+      "po_number": "PO-2026-0148",
+      "receipt_date": "2026-11-07",
+      "lines": [
+        {
+          "sku": "CBL-2.5",
+          "quantity_ordered": 28,
+          "quantity_received": 28
+        },
+        {
+          "sku": "DB-8W",
+          "quantity_ordered": 186,
+          "quantity_received": 186
+        }
+      ]
+    },
+    "invoice": {
+      "invoice_number": "INV-SET-00148",
+      "invoice_date": "2026-11-09",
+      "po_number": "PO-2026-0148",
+      "vendor_name": "Summit Electrical Traders Pvt",
+      "currency": "USD",
+      "payment_terms_days": 45,
+      "due_date": "2026-12-24",
+      "bank_name": "Askari United Bank",
+      "bank_account": "PK43 MCNA 2113189108207001",
+      "lines": [
+        {
+          "sku": "CBL-2.5",
+          "quantity": 28,
+          "unit_price": 41.0,
+          "discount_pct": 0.0,
+          "line_total": 1148.0
+        },
+        {
+          "sku": "DB-8W",
+          "quantity": 186,
+          "unit_price": 22.5,
+          "discount_pct": 3.0,
+          "line_total": 4059.45
+        }
+      ],
+      "total": 5207.45
+    }
+  }
+}

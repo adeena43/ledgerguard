@@ -1,0 +1,242 @@
+{
+  "set_id": "SET-0014",
+  "purchase_order": {
+    "po_number": {
+      "value": "PO-2026-0114",
+      "page": 1,
+      "quote": "PO Number: PO-2026-0114"
+    },
+    "po_date": {
+      "value": "2026-04-11",
+      "page": 1,
+      "quote": "PO Date: 2026-04-11"
+    },
+    "vendor_name": {
+      "value": "Greenleaf Cleaning Supplies",
+      "page": 1,
+      "quote": "Vendor: Greenleaf Cleaning Supplies (Vendor ID V006)"
+    },
+    "vendor_id": {
+      "value": "V006",
+      "page": 1,
+      "quote": "Vendor: Greenleaf Cleaning Supplies (Vendor ID V006)"
+    },
+    "contract_reference": {
+      "value": "C-V006-2026",
+      "page": 1,
+      "quote": "Contract Reference: C-V006-2026"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 30.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 30 as per contract C-V006-2026"
+    },
+    "total": {
+      "value": 2137.5,
+      "page": 1,
+      "quote": "PO Total (USD): 2,137.50"
+    },
+    "lines": [
+      {
+        "sku": "TWL-PPR",
+        "description": "Paper towels, pack of 12",
+        "quantity": 146,
+        "unit_price": 7.9,
+        "amount": 1153.4,
+        "page": 1,
+        "quote": "TWL-PPR    | Paper towels, pack of 12       |    146 |       7.90 |    1,153.40"
+      },
+      {
+        "sku": "SAN-500",
+        "description": "Hand sanitiser 500ml",
+        "quantity": 15,
+        "unit_price": 2.25,
+        "amount": 33.75,
+        "page": 1,
+        "quote": "SAN-500    | Hand sanitiser 500ml           |     15 |       2.25 |       33.75"
+      },
+      {
+        "sku": "BAG-90L",
+        "description": "Garbage bags 90L, roll of 20",
+        "quantity": 131,
+        "unit_price": 3.05,
+        "amount": 399.55,
+        "page": 1,
+        "quote": "BAG-90L    | Garbage bags 90L, roll of 20   |    131 |       3.05 |      399.55"
+      },
+      {
+        "sku": "DET-5L",
+        "description": "Floor detergent 5L",
+        "quantity": 81,
+        "unit_price": 6.8,
+        "amount": 550.8,
+        "page": 1,
+        "quote": "DET-5L     | Floor detergent 5L             |     81 |       6.80 |      550.80"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "goods_receipt": {
+    "grn_number": {
+      "value": "GRN-2026-0114",
+      "page": 1,
+      "quote": "GRN Number: GRN-2026-0114"
+    },
+    "receipt_date": {
+      "value": "2026-04-14",
+      "page": 1,
+      "quote": "Receipt Date: 2026-04-14"
+    },
+    "po_reference": {
+      "value": "PO-2026-0114",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0114"
+    },
+    "supplier_name": {
+      "value": "Greenleaf Cleaning Supplies",
+      "page": 1,
+      "quote": "Supplier: Greenleaf Cleaning Supplies"
+    },
+    "lines": [
+      {
+        "sku": "TWL-PPR",
+        "quantity_ordered": 146,
+        "quantity_received": 146,
+        "condition": "Good",
+        "page": 1,
+        "quote": "TWL-PPR    | Paper towels, pack of 12       |      146 |      146 | Good"
+      },
+      {
+        "sku": "SAN-500",
+        "quantity_ordered": 15,
+        "quantity_received": 15,
+        "condition": "Good",
+        "page": 1,
+        "quote": "SAN-500    | Hand sanitiser 500ml           |       15 |       15 | Good"
+      },
+      {
+        "sku": "BAG-90L",
+        "quantity_ordered": 131,
+        "quantity_received": 131,
+        "condition": "Good",
+        "page": 1,
+        "quote": "BAG-90L    | Garbage bags 90L, roll of 20   |      131 |      131 | Good"
+      },
+      {
+        "sku": "DET-5L",
+        "quantity_ordered": 81,
+        "quantity_received": 81,
+        "condition": "Good",
+        "page": 1,
+        "quote": "DET-5L     | Floor detergent 5L             |       81 |       81 | Good"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "invoice": {
+    "invoice_number": {
+      "value": "INV-GCS-00114",
+      "page": 1,
+      "quote": "Invoice Number: INV-GCS-00114"
+    },
+    "invoice_date": {
+      "value": "2026-04-16",
+      "page": 1,
+      "quote": "Invoice Date: 2026-04-16"
+    },
+    "po_reference": {
+      "value": "PO-2026-0114",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0114"
+    },
+    "vendor_name": {
+      "value": "Greenleaf Cleaning Supplies",
+      "page": 1,
+      "quote": "INVOICE"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 30.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 30 (due 2026-05-16)"
+    },
+    "due_date": {
+      "value": "2026-05-16",
+      "page": 1,
+      "quote": "Payment Terms: Net 30 (due 2026-05-16)"
+    },
+    "bank_name": {
+      "value": "Faysal National Bank",
+      "page": 1,
+      "quote": "Remit to: Faysal National Bank, Account PK38 JXZU 3920881349386543"
+    },
+    "bank_account": {
+      "value": "PK38 JXZU 3920881349386543",
+      "page": 1,
+      "quote": "Remit to: Faysal National Bank, Account PK38 JXZU 3920881349386543"
+    },
+    "total": {
+      "value": 2059.85,
+      "page": 1,
+      "quote": "Total Amount Due (USD): 2,059.85"
+    },
+    "lines": [
+      {
+        "sku": "TWL-PPR",
+        "description": "Paper towels, pack of 12",
+        "quantity": 146,
+        "unit_price": 7.9,
+        "discount_pct": 5.0,
+        "line_total": 1095.73,
+        "page": 1,
+        "quote": "TWL-PPR    | Paper towels, pack of 12     |   146 |       7.90 |   5.0 |   1,095.73"
+      },
+      {
+        "sku": "SAN-500",
+        "description": "Hand sanitiser 500ml",
+        "quantity": 15,
+        "unit_price": 2.25,
+        "discount_pct": 0.0,
+        "line_total": 33.75,
+        "page": 1,
+        "quote": "SAN-500    | Hand sanitiser 500ml         |    15 |       2.25 |   0.0 |      33.75"
+      },
+      {
+        "sku": "BAG-90L",
+        "description": "Garbage bags 90L, roll of 20",
+        "quantity": 131,
+        "unit_price": 3.05,
+        "discount_pct": 5.0,
+        "line_total": 379.57,
+        "page": 1,
+        "quote": "BAG-90L    | Garbage bags 90L, roll of 20 |   131 |       3.05 |   5.0 |     379.57"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "citation_check": {
+    "checked": 33,
+    "valid": 32,
+    "invalid": [
+      {
+        "doc": "invoice",
+        "field": "vendor_name",
+        "page": 1,
+        "quote": "INVOICE",
+        "error": "value(s) ['Greenleaf Cleaning Supplies'] not in quote"
+      }
+    ],
+    "sanity_issues": []
+  },
+  "injection_hits": [],
+  "latency_ms": 3384
+}

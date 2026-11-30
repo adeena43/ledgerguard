@@ -1,0 +1,189 @@
+{
+  "set_id": "SET-0008",
+  "purchase_order": {
+    "po_number": {
+      "value": "PO-2026-0108",
+      "page": 1,
+      "quote": "PO Number: PO-2026-0108"
+    },
+    "po_date": {
+      "value": "2026-05-19",
+      "page": 1,
+      "quote": "PO Date: 2026-05-19"
+    },
+    "vendor_name": {
+      "value": "Greenleaf Cleaning Supplies",
+      "page": 1,
+      "quote": "Vendor: Greenleaf Cleaning Supplies (Vendor ID V006)"
+    },
+    "vendor_id": {
+      "value": "V006",
+      "page": 1,
+      "quote": "Vendor: Greenleaf Cleaning Supplies (Vendor ID V006)"
+    },
+    "contract_reference": {
+      "value": "C-V006-2026",
+      "page": 1,
+      "quote": "Contract Reference: C-V006-2026"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 30.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 30 as per contract C-V006-2026"
+    },
+    "total": {
+      "value": 177.8,
+      "page": 1,
+      "quote": "PO Total (USD): 177.80"
+    },
+    "lines": [
+      {
+        "sku": "SAN-500",
+        "description": "Hand sanitiser 500ml",
+        "quantity": 37,
+        "unit_price": 2.25,
+        "amount": 83.25,
+        "page": 1,
+        "quote": "SAN-500    | Hand sanitiser 500ml           |     37 |       2.25 |       83.25"
+      },
+      {
+        "sku": "BAG-90L",
+        "description": "Garbage bags 90L, roll of 20",
+        "quantity": 31,
+        "unit_price": 3.05,
+        "amount": 94.55,
+        "page": 1,
+        "quote": "BAG-90L    | Garbage bags 90L, roll of 20   |     31 |       3.05 |       94.55"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "goods_receipt": {
+    "grn_number": {
+      "value": "GRN-2026-0108",
+      "page": 1,
+      "quote": "GRN Number: GRN-2026-0108"
+    },
+    "receipt_date": {
+      "value": "2026-05-22",
+      "page": 1,
+      "quote": "Receipt Date: 2026-05-22"
+    },
+    "po_reference": {
+      "value": "PO-2026-0108",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0108"
+    },
+    "supplier_name": {
+      "value": "Greenleaf Cleaning Supplies",
+      "page": 1,
+      "quote": "Supplier: Greenleaf Cleaning Supplies"
+    },
+    "lines": [
+      {
+        "sku": "SAN-500",
+        "quantity_ordered": 37,
+        "quantity_received": 37,
+        "condition": "Good",
+        "page": 1,
+        "quote": "SAN-500    | Hand sanitiser 500ml           |       37 |       37 | Good"
+      },
+      {
+        "sku": "BAG-90L",
+        "quantity_ordered": 31,
+        "quantity_received": 31,
+        "condition": "Good",
+        "page": 1,
+        "quote": "BAG-90L    | Garbage bags 90L, roll of 20   |       31 |       31 | Good"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "invoice": {
+    "invoice_number": {
+      "value": "INV-GCS-00108",
+      "page": 1,
+      "quote": "Invoice Number: INV-GCS-00108"
+    },
+    "invoice_date": {
+      "value": "2026-05-22",
+      "page": 1,
+      "quote": "Invoice Date: 2026-05-22"
+    },
+    "po_reference": {
+      "value": "PO-2026-0108",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0108"
+    },
+    "vendor_name": {
+      "value": "Greenleaf Cleaning Supplies",
+      "page": 1,
+      "quote": "Greenleaf Cleaning Supplies"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 30.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 30 (due 2026-06-21)"
+    },
+    "due_date": {
+      "value": "2026-06-21",
+      "page": 1,
+      "quote": "Payment Terms: Net 30 (due 2026-06-21)"
+    },
+    "bank_name": {
+      "value": "Faysal National Bank",
+      "page": 1,
+      "quote": "Remit to: Faysal National Bank, Account PK38 JXZU 3920881349386543"
+    },
+    "bank_account": {
+      "value": "PK38 JXZU 3920881349386543",
+      "page": 1,
+      "quote": "Remit to: Faysal National Bank, Account PK38 JXZU 3920881349386543"
+    },
+    "total": {
+      "value": 177.8,
+      "page": 1,
+      "quote": "Total Amount Due (USD): 177.80"
+    },
+    "lines": [
+      {
+        "sku": "SAN-500",
+        "description": "Hand sanitiser 500ml",
+        "quantity": 37,
+        "unit_price": 2.25,
+        "discount_pct": 0.0,
+        "line_total": 83.25,
+        "page": 1,
+        "quote": "SAN-500    | Hand sanitiser 500ml         |    37 |       2.25 |   0.0 |      83.25"
+      },
+      {
+        "sku": "BAG-90L",
+        "description": "Garbage bags 90L, roll of 20",
+        "quantity": 31,
+        "unit_price": 3.05,
+        "discount_pct": 0.0,
+        "line_total": 94.55,
+        "page": 1,
+        "quote": "BAG-90L    | Garbage bags 90L, roll of 20 |    31 |       3.05 |   0.0 |      94.55"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "citation_check": {
+    "checked": 28,
+    "valid": 28,
+    "invalid": []
+  },
+  "injection_hits": [],
+  "latency_ms": 21373
+}

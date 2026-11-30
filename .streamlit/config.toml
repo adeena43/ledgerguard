@@ -1,0 +1,15 @@
+[server]
+maxUploadSize = 20          # MB; ledgerguard.ingest also enforces 15 MB per PDF
+runOnSave = false
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+# "Treasury" theme (fonts, navy sidebar and cards are added by ui/theme.py)
+base = "light"
+primaryColor = "#2F5BD3"
+backgroundColor = "#F4F6FA"
+secondaryBackgroundColor = "#EAEFF6"   # inputs, uploader: visible on white cards
+textColor = "#0F1B2D"
+font = "sans serif"

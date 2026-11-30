@@ -1,0 +1,140 @@
+{
+  "vendor_id": "V005",
+  "method": "topk",
+  "terms": {
+    "vendor_id": "V005",
+    "base_contract_id": "C-V005-2026",
+    "term_start": "",
+    "term_end": "",
+    "rates": [
+      {
+        "sku": "CBL-2.5",
+        "unit_price": 41.0,
+        "valid_from": "",
+        "contract_id": "C-V005-2026",
+        "section_id": "3 PRICING",
+        "page": 1,
+        "quote": "CBL-2.5    | Copper cable 2.5mm, 90m coil   | each  |       41.00"
+      },
+      {
+        "sku": "MCB-16A",
+        "unit_price": 4.3,
+        "valid_from": "",
+        "contract_id": "C-V005-2026",
+        "section_id": "3 PRICING",
+        "page": 1,
+        "quote": "MCB-16A    | Circuit breaker MCB 16A        | each  |        4.30"
+      },
+      {
+        "sku": "SWT-1G",
+        "unit_price": 1.15,
+        "valid_from": "",
+        "contract_id": "C-V005-2026",
+        "section_id": "3 PRICING",
+        "page": 1,
+        "quote": "SWT-1G     | One-gang wall switch           | each  |        1.15"
+      },
+      {
+        "sku": "LED-12W",
+        "unit_price": 1.6,
+        "valid_from": "",
+        "contract_id": "C-V005-2026",
+        "section_id": "3 PRICING",
+        "page": 1,
+        "quote": "LED-12W    | LED bulb 12W, cool white       | each  |        1.60"
+      },
+      {
+        "sku": "DB-8W",
+        "unit_price": 22.5,
+        "valid_from": "",
+        "contract_id": "C-V005-2026",
+        "section_id": "3 PRICING",
+        "page": 1,
+        "quote": "DB-8W      | Distribution board, 8 way      | each  |       22.50"
+      },
+      {
+        "sku": "CBL-2.5",
+        "unit_price": 37.31,
+        "valid_from": "2026-07-01",
+        "contract_id": "C-V005-2026-A1",
+        "section_id": "2 AMENDED PRICING",
+        "page": 1,
+        "quote": "CBL-2.5    | Copper cable 2.5mm, 90m coil   |      41.00 |      37.31"
+      },
+      {
+        "sku": "MCB-16A",
+        "unit_price": 4.47,
+        "valid_from": "2026-07-01",
+        "contract_id": "C-V005-2026-A1",
+        "section_id": "2 AMENDED PRICING",
+        "page": 1,
+        "quote": "MCB-16A    | Circuit breaker MCB 16A        |       4.30 |       4.47"
+      }
+    ],
+    "payment_terms": [
+      {
+        "days": 30,
+        "valid_from": "",
+        "contract_id": "C-V005-2026",
+        "section_id": "5",
+        "page": 0,
+        "quote": "Net 30"
+      },
+      {
+        "days": 45,
+        "valid_from": "2026-07-01",
+        "contract_id": "C-V005-2026-A1",
+        "section_id": "3 AMENDED PAYMENT TERMS",
+        "page": 1,
+        "quote": "From 2026-07-01, Section 5 of the Agreement is amended so that the Buyer shall pay each correct invoice within 45 days of the invoice date (Net 45)."
+      }
+    ],
+    "discount_threshold_units": {
+      "value": "100",
+      "contract_id": "C-V005-2026",
+      "section_id": "4 VOLUME DISCOUNTS",
+      "page": 1,
+      "quote": "A discount of 3 percent applies to any invoice line where the quantity invoiced is 100 units or more."
+    },
+    "discount_pct": {
+      "value": "3",
+      "contract_id": "C-V005-2026",
+      "section_id": "4 VOLUME DISCOUNTS",
+      "page": 1,
+      "quote": "A discount of 3 percent applies to any invoice line where the quantity invoiced is 100 units or more."
+    },
+    "bank_change_rule": {
+      "value": "",
+      "contract_id": "C-V005-2026",
+      "section_id": "",
+      "page": 0,
+      "quote": ""
+    }
+  },
+  "tool_calls": [
+    "vector_search(k=4) -> C-V005-2026#s4, C-V005-2026#s3, C-V005-2026-A1#s2, C-V005-2026-A1#s3"
+  ],
+  "citation_check": {
+    "checked": 12,
+    "valid": 10,
+    "invalid": [
+      {
+        "field": "terms@",
+        "contract_id": "C-V005-2026",
+        "page": 0,
+        "quote": "Net 30",
+        "error": "quote not on page 0 (it is on page 1)"
+      },
+      {
+        "field": "bank_change_rule",
+        "contract_id": "C-V005-2026",
+        "page": 0,
+        "quote": "",
+        "error": "empty quote"
+      }
+    ],
+    "completeness_gaps": []
+  },
+  "latency_ms": 38736,
+  "cached": false
+}

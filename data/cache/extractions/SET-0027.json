@@ -1,0 +1,246 @@
+{
+  "set_id": "SET-0027",
+  "purchase_order": {
+    "po_number": {
+      "value": "PO-2026-0127",
+      "page": 1,
+      "quote": "PO Number: PO-2026-0127"
+    },
+    "po_date": {
+      "value": "2026-05-10",
+      "page": 1,
+      "quote": "PO Date: 2026-05-10"
+    },
+    "vendor_name": {
+      "value": "Meridian Lab Equipment",
+      "page": 1,
+      "quote": "Vendor: Meridian Lab Equipment (Vendor ID V004)"
+    },
+    "vendor_id": {
+      "value": "V004",
+      "page": 1,
+      "quote": "Vendor: Meridian Lab Equipment (Vendor ID V004)"
+    },
+    "contract_reference": {
+      "value": "C-V004-2026",
+      "page": 1,
+      "quote": "Contract Reference: C-V004-2026"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 60.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 60 as per contract C-V004-2026"
+    },
+    "total": {
+      "value": 872.5,
+      "page": 1,
+      "quote": "PO Total (USD): 872.50"
+    },
+    "lines": [
+      {
+        "sku": "ETH-1L",
+        "description": "Ethanol 70 percent, 1 litre",
+        "quantity": 56,
+        "unit_price": 4.95,
+        "amount": 277.2,
+        "page": 1,
+        "quote": "ETH-1L     | Ethanol 70 percent, 1 litre    |     56 |       4.95 |      277.20"
+      },
+      {
+        "sku": "GLV-NIT-M",
+        "description": "Nitrile gloves M, box of 100",
+        "quantity": 34,
+        "unit_price": 7.4,
+        "amount": 251.6,
+        "page": 1,
+        "quote": "GLV-NIT-M  | Nitrile gloves M, box of 100   |     34 |       7.40 |      251.60"
+      },
+      {
+        "sku": "SLD-STD",
+        "description": "Microscope slides, box of 72",
+        "quantity": 27,
+        "unit_price": 6.3,
+        "amount": 170.1,
+        "page": 1,
+        "quote": "SLD-STD    | Microscope slides, box of 72   |     27 |       6.30 |      170.10"
+      },
+      {
+        "sku": "TIP-200",
+        "description": "Pipette tips 200ul, rack 96",
+        "quantity": 31,
+        "unit_price": 5.6,
+        "amount": 173.6,
+        "page": 1,
+        "quote": "TIP-200    | Pipette tips 200ul, rack 96    |     31 |       5.60 |      173.60"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "goods_receipt": {
+    "grn_number": {
+      "value": "GRN-2026-0127",
+      "page": 1,
+      "quote": "GRN Number: GRN-2026-0127"
+    },
+    "receipt_date": {
+      "value": "2026-05-15",
+      "page": 1,
+      "quote": "Receipt Date: 2026-05-15"
+    },
+    "po_reference": {
+      "value": "PO-2026-0127",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0127"
+    },
+    "supplier_name": {
+      "value": "Meridian Lab Equipment",
+      "page": 1,
+      "quote": "Supplier: Meridian Lab Equipment"
+    },
+    "lines": [
+      {
+        "sku": "ETH-1L",
+        "quantity_ordered": 56,
+        "quantity_received": 56,
+        "condition": "Good",
+        "page": 1,
+        "quote": "ETH-1L     | Ethanol 70 percent, 1 litre    |       56 |       56 | Good"
+      },
+      {
+        "sku": "GLV-NIT-M",
+        "quantity_ordered": 34,
+        "quantity_received": 34,
+        "condition": "Good",
+        "page": 1,
+        "quote": "GLV-NIT-M  | Nitrile gloves M, box of 100   |       34 |       34 | Good"
+      },
+      {
+        "sku": "SLD-STD",
+        "quantity_ordered": 27,
+        "quantity_received": 27,
+        "condition": "Good",
+        "page": 1,
+        "quote": "SLD-STD    | Microscope slides, box of 72   |       27 |       27 | Good"
+      },
+      {
+        "sku": "TIP-200",
+        "quantity_ordered": 31,
+        "quantity_received": 31,
+        "condition": "Good",
+        "page": 1,
+        "quote": "TIP-200    | Pipette tips 200ul, rack 96    |       31 |       31 | Good"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "invoice": {
+    "invoice_number": {
+      "value": "INV-MLE-00127",
+      "page": 1,
+      "quote": "Invoice Number: INV-MLE-00127"
+    },
+    "invoice_date": {
+      "value": "2026-05-16",
+      "page": 1,
+      "quote": "Invoice Date: 2026-05-16"
+    },
+    "po_reference": {
+      "value": "PO-2026-0127",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0127"
+    },
+    "vendor_name": {
+      "value": "Meridian Lab Equipment",
+      "page": 1,
+      "quote": "Meridian Lab Equipment"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 60.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 60 (due 2026-07-15)"
+    },
+    "due_date": {
+      "value": "2026-07-15",
+      "page": 1,
+      "quote": "Payment Terms: Net 60 (due 2026-07-15)"
+    },
+    "bank_name": {
+      "value": "Faysal National Bank",
+      "page": 1,
+      "quote": "Remit to: Faysal National Bank, Account PK89 CUKX 8761568052606767"
+    },
+    "bank_account": {
+      "value": "PK89 CUKX 8761568052606767",
+      "page": 1,
+      "quote": "Remit to: Faysal National Bank, Account PK89 CUKX 8761568052606767"
+    },
+    "total": {
+      "value": 872.5,
+      "page": 1,
+      "quote": "Total Amount Due (USD): 872.50"
+    },
+    "lines": [
+      {
+        "sku": "ETH-1L",
+        "description": "Ethanol 70 percent, 1 litre",
+        "quantity": 56,
+        "unit_price": 4.95,
+        "discount_pct": 0.0,
+        "line_total": 277.2,
+        "page": 1,
+        "quote": "ETH-1L     | Ethanol 70 percent, 1 litre  |    56 |       4.95 |   0.0 |     277.20"
+      },
+      {
+        "sku": "GLV-NIT-M",
+        "description": "Nitrile gloves M, box of 100",
+        "quantity": 34,
+        "unit_price": 7.4,
+        "discount_pct": 0.0,
+        "line_total": 251.6,
+        "page": 1,
+        "quote": "GLV-NIT-M  | Nitrile gloves M, box of 100 |    34 |       7.40 |   0.0 |     251.60"
+      },
+      {
+        "sku": "SLD-STD",
+        "description": "Microscope slides, box of 72",
+        "quantity": 27,
+        "unit_price": 6.3,
+        "discount_pct": 0.0,
+        "line_total": 170.1,
+        "page": 1,
+        "quote": "SLD-STD    | Microscope slides, box of 72 |    27 |       6.30 |   0.0 |     170.10"
+      },
+      {
+        "sku": "TIP-200",
+        "description": "Pipette tips 200ul, rack 96",
+        "quantity": 31,
+        "unit_price": 5.6,
+        "discount_pct": 0.0,
+        "line_total": 173.6,
+        "page": 1,
+        "quote": "TIP-200    | Pipette tips 200ul, rack 96  |    31 |       5.60 |   0.0 |     173.60"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "citation_check": {
+    "checked": 34,
+    "valid": 34,
+    "invalid": [],
+    "sanity_issues": [],
+    "model": "openai/gpt-oss-120b",
+    "extract_attempts": 1
+  },
+  "injection_hits": [],
+  "latency_ms": 6551
+}

@@ -1,0 +1,124 @@
+{
+  "vendor_id": "V004",
+  "method": "agent",
+  "terms": {
+    "vendor_id": "V004",
+    "base_contract_id": "C-V004-2026",
+    "term_start": "2026-01-01",
+    "term_end": "2026-12-31",
+    "rates": [
+      {
+        "sku": "GLV-NIT-M",
+        "unit_price": 7.4,
+        "valid_from": "2026-01-01",
+        "contract_id": "C-V004-2026",
+        "section_id": "3",
+        "page": 1,
+        "quote": "GLV-NIT-M | Nitrile gloves M, box of 100 | each |        7.40"
+      },
+      {
+        "sku": "TIP-200",
+        "unit_price": 5.6,
+        "valid_from": "2026-01-01",
+        "contract_id": "C-V004-2026",
+        "section_id": "3",
+        "page": 1,
+        "quote": "TIP-200 | Pipette tips 200ul, rack 96 | each |        5.60"
+      },
+      {
+        "sku": "TUB-15",
+        "unit_price": 11.25,
+        "valid_from": "2026-01-01",
+        "contract_id": "C-V004-2026",
+        "section_id": "3",
+        "page": 1,
+        "quote": "TUB-15 | Centrifuge tubes 15ml, pk 50 | each |       11.25"
+      },
+      {
+        "sku": "SLD-STD",
+        "unit_price": 6.3,
+        "valid_from": "2026-01-01",
+        "contract_id": "C-V004-2026",
+        "section_id": "3",
+        "page": 1,
+        "quote": "SLD-STD | Microscope slides, box of 72 | each |        6.30"
+      },
+      {
+        "sku": "ETH-1L",
+        "unit_price": 4.95,
+        "valid_from": "2026-01-01",
+        "contract_id": "C-V004-2026",
+        "section_id": "3",
+        "page": 1,
+        "quote": "ETH-1L | Ethanol 70 percent, 1 litre | each |        4.95"
+      },
+      {
+        "sku": "GLV-NIT-M",
+        "unit_price": 6.66,
+        "valid_from": "2026-07-01",
+        "contract_id": "C-V004-2026-A1",
+        "section_id": "2",
+        "page": 1,
+        "quote": "GLV-NIT-M | Nitrile gloves M, box of 100 |       7.40 |       6.66"
+      },
+      {
+        "sku": "TIP-200",
+        "unit_price": 6.05,
+        "valid_from": "2026-07-01",
+        "contract_id": "C-V004-2026-A1",
+        "section_id": "2",
+        "page": 1,
+        "quote": "TIP-200 | Pipette tips 200ul, rack 96 |       5.60 |       6.05"
+      }
+    ],
+    "payment_terms": [
+      {
+        "days": 60,
+        "valid_from": "2026-01-01",
+        "contract_id": "C-V004-2026",
+        "section_id": "5",
+        "page": 1,
+        "quote": "The Buyer shall pay each correct and undisputed invoice within 60 days of the invoice date (Net 60)."
+      }
+    ],
+    "discount_threshold_units": {
+      "value": "50",
+      "contract_id": "C-V004-2026",
+      "section_id": "4",
+      "page": 1,
+      "quote": "A discount of 5 percent applies to any invoice line where the quantity invoiced is 50 units or more."
+    },
+    "discount_pct": {
+      "value": "5",
+      "contract_id": "C-V004-2026",
+      "section_id": "4",
+      "page": 1,
+      "quote": "A discount of 5 percent applies to any invoice line where the quantity invoiced is 50 units or more."
+    },
+    "bank_change_rule": {
+      "value": "Any change of bank details must be requested in writing on company letterhead and confirmed by a call-back to a known contact before it takes effect.",
+      "contract_id": "C-V004-2026",
+      "section_id": "6",
+      "page": 1,
+      "quote": "Any change of bank details must be requested in writing on company letterhead and confirmed by a call-back to a known contact before it takes effect."
+    }
+  },
+  "tool_calls": [
+    "list_contracts(vendor_id=V004)",
+    "read_clause(contract_id=C-V004-2026, section_id=2)",
+    "read_clause(contract_id=C-V004-2026, section_id=3)",
+    "read_clause(contract_id=C-V004-2026, section_id=4)",
+    "topup:read_clause(contract_id=C-V004-2026, section_id=5)",
+    "topup:read_clause(contract_id=C-V004-2026, section_id=6)",
+    "topup:read_clause(contract_id=C-V004-2026-A1, section_id=2)",
+    "topup:read_clause(contract_id=C-V004-2026-A1, section_id=3)"
+  ],
+  "citation_check": {
+    "checked": 11,
+    "valid": 11,
+    "invalid": [],
+    "completeness_gaps": []
+  },
+  "latency_ms": 49702,
+  "cached": false
+}

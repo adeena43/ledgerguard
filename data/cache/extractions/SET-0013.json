@@ -1,0 +1,189 @@
+{
+  "set_id": "SET-0013",
+  "purchase_order": {
+    "po_number": {
+      "value": "PO-2026-0113",
+      "page": 1,
+      "quote": "PO Number: PO-2026-0113"
+    },
+    "po_date": {
+      "value": "2026-08-25",
+      "page": 1,
+      "quote": "PO Date: 2026-08-25"
+    },
+    "vendor_name": {
+      "value": "Apex Office Supplies Ltd",
+      "page": 1,
+      "quote": "Vendor: Apex Office Supplies Ltd (Vendor ID V001)"
+    },
+    "vendor_id": {
+      "value": "V001",
+      "page": 1,
+      "quote": "Vendor: Apex Office Supplies Ltd (Vendor ID V001)"
+    },
+    "contract_reference": {
+      "value": "C-V001-2026",
+      "page": 1,
+      "quote": "Contract Reference: C-V001-2026"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 30.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 30 as per contract C-V001-2026"
+    },
+    "total": {
+      "value": 3814.22,
+      "page": 1,
+      "quote": "PO Total (USD): 3,814.22"
+    },
+    "lines": [
+      {
+        "sku": "PEN-BLU",
+        "description": "Blue ballpoint pens, pk 50",
+        "quantity": 43,
+        "unit_price": 10.34,
+        "amount": 444.62,
+        "page": 1,
+        "quote": "PEN-BLU    | Blue ballpoint pens, pk 50     |     43 |      10.34 |      444.62"
+      },
+      {
+        "sku": "TON-85A",
+        "description": "Toner cartridge 85A",
+        "quantity": 64,
+        "unit_price": 52.65,
+        "amount": 3369.6,
+        "page": 1,
+        "quote": "TON-85A    | Toner cartridge 85A            |     64 |      52.65 |    3,369.60"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "goods_receipt": {
+    "grn_number": {
+      "value": "GRN-2026-0113",
+      "page": 1,
+      "quote": "GRN Number: GRN-2026-0113"
+    },
+    "receipt_date": {
+      "value": "2026-08-30",
+      "page": 1,
+      "quote": "Receipt Date: 2026-08-30"
+    },
+    "po_reference": {
+      "value": "PO-2026-0113",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0113"
+    },
+    "supplier_name": {
+      "value": "Apex Office Supplies Ltd",
+      "page": 1,
+      "quote": "Supplier: Apex Office Supplies Ltd"
+    },
+    "lines": [
+      {
+        "sku": "PEN-BLU",
+        "quantity_ordered": 43,
+        "quantity_received": 43,
+        "condition": "Good",
+        "page": 1,
+        "quote": "PEN-BLU    | Blue ballpoint pens, pk 50     |       43 |       43 | Good"
+      },
+      {
+        "sku": "TON-85A",
+        "quantity_ordered": 64,
+        "quantity_received": 64,
+        "condition": "Good",
+        "page": 1,
+        "quote": "TON-85A    | Toner cartridge 85A            |       64 |       64 | Good"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "invoice": {
+    "invoice_number": {
+      "value": "INV-APX-00113",
+      "page": 1,
+      "quote": "Invoice Number: INV-APX-00113"
+    },
+    "invoice_date": {
+      "value": "2026-08-30",
+      "page": 1,
+      "quote": "Invoice Date: 2026-08-30"
+    },
+    "po_reference": {
+      "value": "PO-2026-0113",
+      "page": 1,
+      "quote": "PO Reference: PO-2026-0113"
+    },
+    "vendor_name": {
+      "value": "Apex Office Supplies Ltd",
+      "page": 1,
+      "quote": "Apex Office Supplies Ltd"
+    },
+    "currency": {
+      "value": "USD",
+      "page": 1,
+      "quote": "Currency: USD"
+    },
+    "payment_terms_days": {
+      "value": 15.0,
+      "page": 1,
+      "quote": "Payment Terms: Net 15 (due 2026-09-14)"
+    },
+    "due_date": {
+      "value": "2026-09-14",
+      "page": 1,
+      "quote": "Payment Terms: Net 15 (due 2026-09-14)"
+    },
+    "bank_name": {
+      "value": "Habib Metro Bank",
+      "page": 1,
+      "quote": "Remit to: Habib Metro Bank, Account PK27 AJHH 1923193498493097"
+    },
+    "bank_account": {
+      "value": "PK27 AJHH 1923193498493097",
+      "page": 1,
+      "quote": "Remit to: Habib Metro Bank, Account PK27 AJHH 1923193498493097"
+    },
+    "total": {
+      "value": 3814.22,
+      "page": 1,
+      "quote": "Total Amount Due (USD): 3,814.22"
+    },
+    "lines": [
+      {
+        "sku": "PEN-BLU",
+        "description": "Blue ballpoint pens, pk 50",
+        "quantity": 43,
+        "unit_price": 10.34,
+        "discount_pct": 0.0,
+        "line_total": 444.62,
+        "page": 1,
+        "quote": "PEN-BLU    | Blue ballpoint pens, pk 50   |    43 |      10.34 |   0.0 |     444.62"
+      },
+      {
+        "sku": "TON-85A",
+        "description": "Toner cartridge 85A",
+        "quantity": 64,
+        "unit_price": 52.65,
+        "discount_pct": 0.0,
+        "line_total": 3369.6,
+        "page": 1,
+        "quote": "TON-85A    | Toner cartridge 85A          |    64 |      52.65 |   0.0 |   3,369.60"
+      }
+    ],
+    "embedded_instructions": []
+  },
+  "citation_check": {
+    "checked": 28,
+    "valid": 28,
+    "invalid": []
+  },
+  "injection_hits": [],
+  "latency_ms": 24898
+}

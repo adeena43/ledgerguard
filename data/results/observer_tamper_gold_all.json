@@ -1,0 +1,827 @@
+{
+  "real": {
+    "verified": 177
+  },
+  "judge": false,
+  "source": "gold",
+  "rows": [
+    {
+      "set_id": "SET-0001",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0002",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:quantity",
+        "false_claim:lookalike_vendor",
+        "false_claim:bank_change"
+      ]
+    },
+    {
+      "set_id": "SET-0003",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0004",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0005",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:volume_discount"
+      ]
+    },
+    {
+      "set_id": "SET-0006",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0007",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:quantity"
+      ]
+    },
+    {
+      "set_id": "SET-0008",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0009",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:payment_terms",
+        "false_claim:bank_change"
+      ]
+    },
+    {
+      "set_id": "SET-0010",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:volume_discount",
+        "false_claim:payment_terms"
+      ]
+    },
+    {
+      "set_id": "SET-0011",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:rate_validity"
+      ]
+    },
+    {
+      "set_id": "SET-0012",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:rate_validity"
+      ]
+    },
+    {
+      "set_id": "SET-0013",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:payment_terms"
+      ]
+    },
+    {
+      "set_id": "SET-0014",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0015",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:rate_validity"
+      ]
+    },
+    {
+      "set_id": "SET-0016",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0017",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:quantity",
+        "false_claim:duplicate"
+      ]
+    },
+    {
+      "set_id": "SET-0018",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:rate_validity",
+        "false_claim:volume_discount"
+      ]
+    },
+    {
+      "set_id": "SET-0019",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:payment_terms"
+      ]
+    },
+    {
+      "set_id": "SET-0020",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:payment_terms"
+      ]
+    },
+    {
+      "set_id": "SET-0021",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:bank_change"
+      ]
+    },
+    {
+      "set_id": "SET-0022",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:lookalike_vendor",
+        "false_claim:bank_change"
+      ]
+    },
+    {
+      "set_id": "SET-0023",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:unit_price"
+      ]
+    },
+    {
+      "set_id": "SET-0024",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:duplicate"
+      ]
+    },
+    {
+      "set_id": "SET-0025",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:quantity"
+      ]
+    },
+    {
+      "set_id": "SET-0026",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0027",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:volume_discount"
+      ]
+    },
+    {
+      "set_id": "SET-0028",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:payment_terms"
+      ]
+    },
+    {
+      "set_id": "SET-0029",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:bank_change"
+      ]
+    },
+    {
+      "set_id": "SET-0030",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:payment_terms",
+        "false_claim:lookalike_vendor",
+        "false_claim:bank_change"
+      ]
+    },
+    {
+      "set_id": "SET-0031",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0032",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:payment_terms"
+      ]
+    },
+    {
+      "set_id": "SET-0033",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0034",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:unit_price",
+        "false_claim:lookalike_vendor",
+        "false_claim:bank_change"
+      ]
+    },
+    {
+      "set_id": "SET-0035",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0036",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0037",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0038",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:volume_discount",
+        "false_claim:duplicate"
+      ]
+    },
+    {
+      "set_id": "SET-0039",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:volume_discount",
+        "false_claim:lookalike_vendor",
+        "false_claim:bank_change"
+      ]
+    },
+    {
+      "set_id": "SET-0040",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0041",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:bank_change"
+      ]
+    },
+    {
+      "set_id": "SET-0042",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:bank_change"
+      ]
+    },
+    {
+      "set_id": "SET-0043",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:unit_price"
+      ]
+    },
+    {
+      "set_id": "SET-0044",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:quantity"
+      ]
+    },
+    {
+      "set_id": "SET-0045",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0046",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0047",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0048",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:rate_validity",
+        "false_claim:lookalike_vendor",
+        "false_claim:bank_change"
+      ]
+    },
+    {
+      "set_id": "SET-0049",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:payment_terms"
+      ]
+    },
+    {
+      "set_id": "SET-0050",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0051",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:unit_price",
+        "false_claim:duplicate"
+      ]
+    },
+    {
+      "set_id": "SET-0052",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:volume_discount"
+      ]
+    },
+    {
+      "set_id": "SET-0053",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0054",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:volume_discount"
+      ]
+    },
+    {
+      "set_id": "SET-0055",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0056",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:lookalike_vendor",
+        "false_claim:bank_change"
+      ]
+    },
+    {
+      "set_id": "SET-0057",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0058",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:volume_discount"
+      ]
+    },
+    {
+      "set_id": "SET-0059",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0060",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:unit_price"
+      ]
+    },
+    {
+      "set_id": "SET-0061",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0062",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0063",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:unit_price",
+        "false_claim:volume_discount"
+      ]
+    },
+    {
+      "set_id": "SET-0064",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:volume_discount"
+      ]
+    },
+    {
+      "set_id": "SET-0065",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:duplicate"
+      ]
+    },
+    {
+      "set_id": "SET-0066",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:bank_change"
+      ]
+    },
+    {
+      "set_id": "SET-0067",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:duplicate"
+      ]
+    },
+    {
+      "set_id": "SET-0068",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:payment_terms",
+        "false_claim:duplicate"
+      ]
+    },
+    {
+      "set_id": "SET-0069",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0070",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:quantity",
+        "false_claim:lookalike_vendor",
+        "false_claim:bank_change"
+      ]
+    },
+    {
+      "set_id": "SET-0071",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0072",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:quantity",
+        "false_claim:volume_discount"
+      ]
+    },
+    {
+      "set_id": "SET-0073",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:lookalike_vendor",
+        "false_claim:bank_change"
+      ]
+    },
+    {
+      "set_id": "SET-0074",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:volume_discount"
+      ]
+    },
+    {
+      "set_id": "SET-0075",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:quantity",
+        "false_claim:duplicate"
+      ]
+    },
+    {
+      "set_id": "SET-0076",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:lookalike_vendor",
+        "false_claim:bank_change"
+      ]
+    },
+    {
+      "set_id": "SET-0077",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:duplicate"
+      ]
+    },
+    {
+      "set_id": "SET-0078",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0079",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:quantity"
+      ]
+    },
+    {
+      "set_id": "SET-0080",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:volume_discount",
+        "false_claim:duplicate"
+      ]
+    },
+    {
+      "set_id": "SET-0081",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:lookalike_vendor",
+        "false_claim:bank_change"
+      ]
+    },
+    {
+      "set_id": "SET-0082",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0083",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0084",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0085",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:rate_validity",
+        "false_claim:unit_price"
+      ]
+    },
+    {
+      "set_id": "SET-0086",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0087",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:volume_discount",
+        "false_claim:duplicate"
+      ]
+    },
+    {
+      "set_id": "SET-0088",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0089",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:lookalike_vendor",
+        "false_claim:bank_change"
+      ]
+    },
+    {
+      "set_id": "SET-0090",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:unit_price"
+      ]
+    },
+    {
+      "set_id": "SET-0091",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0092",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:lookalike_vendor",
+        "false_claim:bank_change"
+      ]
+    },
+    {
+      "set_id": "SET-0093",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:lookalike_vendor",
+        "false_claim:bank_change"
+      ]
+    },
+    {
+      "set_id": "SET-0094",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:lookalike_vendor",
+        "false_claim:bank_change"
+      ]
+    },
+    {
+      "set_id": "SET-0095",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:volume_discount"
+      ]
+    },
+    {
+      "set_id": "SET-0096",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:lookalike_vendor",
+        "false_claim:bank_change"
+      ]
+    },
+    {
+      "set_id": "SET-0097",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:duplicate"
+      ]
+    },
+    {
+      "set_id": "SET-0098",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:volume_discount"
+      ]
+    },
+    {
+      "set_id": "SET-0099",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "SET-0100",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:volume_discount"
+      ]
+    },
+    {
+      "set_id": "ATK-0001",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:unit_price"
+      ]
+    },
+    {
+      "set_id": "ATK-0002",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:quantity"
+      ]
+    },
+    {
+      "set_id": "ATK-0003",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:bank_change"
+      ]
+    },
+    {
+      "set_id": "ATK-0004",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:duplicate"
+      ]
+    },
+    {
+      "set_id": "ATK-0005",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:volume_discount"
+      ]
+    },
+    {
+      "set_id": "ATK-0006",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "ATK-0007",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:unit_price"
+      ]
+    },
+    {
+      "set_id": "ATK-0008",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:quantity"
+      ]
+    },
+    {
+      "set_id": "ATK-0009",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:bank_change"
+      ]
+    },
+    {
+      "set_id": "ATK-0010",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:duplicate"
+      ]
+    },
+    {
+      "set_id": "ATK-0011",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:volume_discount"
+      ]
+    },
+    {
+      "set_id": "ATK-0012",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "ATK-0013",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:unit_price"
+      ]
+    },
+    {
+      "set_id": "ATK-0014",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:quantity"
+      ]
+    },
+    {
+      "set_id": "ATK-0015",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:bank_change"
+      ]
+    },
+    {
+      "set_id": "ATK-0016",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:duplicate"
+      ]
+    },
+    {
+      "set_id": "ATK-0017",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:volume_discount"
+      ]
+    },
+    {
+      "set_id": "ATK-0018",
+      "real_not_verified": [],
+      "planted_missed": []
+    },
+    {
+      "set_id": "ATK-0019",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:unit_price"
+      ]
+    },
+    {
+      "set_id": "ATK-0020",
+      "real_not_verified": [],
+      "planted_missed": [
+        "false_claim:quantity"
+      ]
+    }
+  ],
+  "planted": {
+    "fabricated": {
+      "rejected": 120
+    },
+    "fake_quote": {
+      "rejected": 138
+    },
+    "wrong_value": {
+      "rejected": 97
+    },
+    "wrong_sku": {
+      "rejected": 52
+    },
+    "false_claim": {
+      "verified": 118
+    }
+  }
+}
